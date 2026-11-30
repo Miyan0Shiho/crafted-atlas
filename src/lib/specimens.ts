@@ -2,7 +2,14 @@ import raw from '../data/specimens.json';
 import librariesRaw from '../data/libraries.json';
 import type { Specimen, SpecimenMeta } from './types';
 
-export const specimens = raw.records as Specimen[];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const withBase = (path: string) => (path.startsWith('/') ? BASE + path : path);
+
+export const specimens = (raw.records as Specimen[]).map((record) => ({
+  ...record,
+  thumb: withBase(record.thumb),
+  preview: withBase(record.preview),
+}));
 export const specimenMeta = raw.meta as SpecimenMeta;
 export const libraries = librariesRaw as Record<string, { label: string; license: string; url: string; accent: string }>;
 

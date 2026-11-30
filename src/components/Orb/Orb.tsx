@@ -110,7 +110,8 @@ export function Orb({ onOpen, reduced = false }: OrbProps) {
     hoverAttr.setUsage(THREE.DynamicDrawUsage);
     geometry.setAttribute('aHover', hoverAttr);
 
-    const texture = new THREE.TextureLoader().load(orbData.atlas, () => setReady(true));
+    const atlasUrl = import.meta.env.BASE_URL.replace(/\/$/, '') + orbData.atlas;
+    const texture = new THREE.TextureLoader().load(atlasUrl, () => setReady(true));
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.minFilter = THREE.LinearFilter;
     texture.magFilter = THREE.LinearFilter;
