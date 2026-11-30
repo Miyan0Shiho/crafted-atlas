@@ -37,6 +37,7 @@ export function SpecimenPage() {
   }
 
   const isCrafted = specimen.origin === 'crafted';
+  const displayTitle = isCrafted ? specimen.title : specimen.en;
   const meta = (familyMeta as any[]).find((item) => item.id === specimen.family);
   const lib = specimen.library ? libraries[specimen.library] : null;
   const related = specimens.filter((record) => record.category === specimen.category && record.id !== specimen.id).slice(0, 4);
@@ -87,8 +88,8 @@ export function SpecimenPage() {
                   <span>·</span>
                   <span>{specimen.license}</span>
                 </div>
-                <h1 className={styles.title}>{specimen.title}</h1>
-                <p className={styles.en}>{specimen.en}</p>
+                <h1 className={styles.title}>{displayTitle}</h1>
+                <p className={styles.en}>{isCrafted ? specimen.en : specimen.categoryTitle + ' / ' + specimen.libraryLabel}</p>
               </div>
               <div className={styles.headMeta}>
                 <p>{specimen.note}</p>
