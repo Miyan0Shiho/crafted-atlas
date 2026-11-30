@@ -1,0 +1,48 @@
+{
+  "id": "cards-media-card",
+  "title": "媒体卡",
+  "en": "Media Card",
+  "category": "cards",
+  "categoryTitle": "卡片",
+  "description": "图像、视频和声音的封面与播放状态。",
+  "behaviors": [
+    {
+      "key": "image",
+      "label": "图像"
+    },
+    {
+      "key": "video",
+      "label": "视频"
+    },
+    {
+      "key": "audio",
+      "label": "音频"
+    },
+    {
+      "key": "gallery",
+      "label": "画廊"
+    },
+    {
+      "key": "cover",
+      "label": "封面"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "卡片",
+    "媒体"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "crafted": {
+    "total": 270,
+    "passed": 270,
+    "failed": []
+  },
+  "source": {
+    "total": 730,
+    "passed": 697,
+    "failed": [
+      {
+        "id": "cult-ui--analytics-chart",
+        "reason": "390x844: horizontal overflow 473 > 390"
+      },
+      {
+        "id": "cult-ui--apple-keyboard",
+        "reason": "390x844: horizontal overflow 513 > 390"
+      },
+      {
+        "id": "cult-ui--apple-pro-display-xdr",
+        "reason": "390x844: horizontal overflow 398 > 390"
+      },
+      {
+        "id": "cult-ui--apple-watch-ultra",
+        "reason": "390x844: horizontal overflow 393 > 390"
+      },
+      {
+        "id": "cult-ui--code-block",
+        "reason": "390x844: horizontal overflow 428 > 390"
+      },
+      {
+        "id": "cult-ui--fluid-ai-workloads",
+        "reason": "390x844: horizontal overflow 443 > 390"
+      },
+      {
+        "id": "cult-ui--globe",
+        "reason": "390x844: horizontal overflow 536 > 390"
+      },
+      {
+        "id": "cult-ui--halo-search",
+        "reason": "390x844: horizontal overflow 396 > 390"
+      },
+      {
+        "id": "cult-ui--illustration-fluid-rendering",
+        "reason": "390x844: horizontal overflow 436 > 390"
+      },
+      {
+        "id": "cult-ui--illustration-globe-vercel",
+        "reason": "390x844: horizontal overflow 483 > 390"
+      },
+      {
+        "id": "cult-ui--illustration-graph",
+        "reason": "390x844: horizontal overflow 437 > 390"
+      },
+      {
+        "id": "cult-ui--merging-bubbles",
+        "reason": "390x844: horizontal overflow 419 > 390"
+      },
+      {
+        "id": "cult-ui--metal-button",
+        "reason": "390x844: horizontal overflow 399 > 390"
+      },
+      {
+        "id": "cult-ui--mock-browser-window",
+        "reason": "390x844: horizontal overflow 392 > 390"
+      },
+      {
+        "id": "cult-ui--morph-surface",
+        "reason": "390x844: horizontal overflow 459 > 390"
+      },
+      {
+        "id": "cult-ui--squiggle-arrow",
+        "reason": "390x844: horizontal overflow 593 > 390"
+      },
+      {
+        "id": "cult-ui--tabs-illustration-vercel",
+        "reason": "390x844: horizontal overflow 707 > 390"
+      },
+      {
+        "id": "cult-ui--youtube-video-player",
+        "reason": "390x844: horizontal overflow 627 > 390"
+      },
+      {
+        "id": "kokonut--morphic-navbar",
+        "reason": "390x844: horizontal overflow 396 > 390"
+      },
+      {
+        "id": "magicui--warp-background",
+        "reason": "390x844: horizontal overflow 436 > 390"
+      },
+      {
+        "id": "motif--diff",
+        "reason": "390x844: status=error; NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.\n    at removeChildFromContainer (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:11160:123)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at commitDeletionEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7456:7)\n    at recursivelyTraverseMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7582:5)\n    at commitMutationEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7714:6)\n    at flushMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9129:7)\n    at commitRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9087:390)\n    at completeRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9052:5)\n    at completeRootWhenReady (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8553:4)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8525:8)\n390x844: pageerror: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.\n    at removeChildFromContainer (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:11160:123)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at commitDeletionEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7456:7)\n    at recursivelyTraverseMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7582:5)\n    at commitMutationEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7714:6)\n    at flushMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9129:7)\n    at commitRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9087:390)\n    at completeRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9052:5)\n    at completeRootWhenReady (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8553:4)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8525:8)"
+      },
+      {
+        "id": "motif--flow-edge",
+        "reason": "390x844: horizontal overflow 511 > 390"
+      },
+      {
+        "id": "motion-primitives--carousel",
+        "reason": "390x844: horizontal overflow 419 > 390"
+      },
+      {
+        "id": "reactbits--model-viewer",
+        "reason": "1280x800: status=error; Error: Could not load /samples/sculpture.glb: Unexpected token '<', \"<!doctype \"... is not valid JSON\n    at http://127.0.0.1:4179/node_modules/.vite/deps/react-three-fiber.esm-CiIBFgYF.js?v=0c781bd9:1275:52\n    at _onError (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14950:17)\n    at Object.onLoad (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14967:5)\n    at http://127.0.0.1:4179/node_modules/.vite/deps/three.module-BjM0FLkO.js?v=0c781bd9:30923:35 | Error: Could not load /samples/sculpture.glb: Unexpected token '<', \"<!doctype \"... is not valid JSON\n    at http://127.0.0.1:4179/node_modules/.vite/deps/react-three-fiber.esm-CiIBFgYF.js?v=0c781bd9:1275:52\n    at _onError (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14950:17)\n    at Object.onLoad (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14967:5)\n    at http://127.0.0.1:4179/node_modules/.vite/deps/three.module-BjM0FLkO.js?v=0c781bd9:30923:35\n1280x800: pageerror: Error: Could not load /samples/sculpture.glb: Unexpected token '<', \"<!doctype \"... is not valid JSON\n    at http://127.0.0.1:4179/node_modules/.vite/deps/react-three-fiber.esm-CiIBFgYF.js?v=0c781bd9:1275:52\n    at _onError (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14950:17)\n    at Object.onLoad (http://127.0.0.1:4179/node_modules/.vite/deps/@react-three_drei.js?v=0c781bd9:14967:5)\n    at http://127.0.0.1:4179/node_modules/.vite/deps/three.module-BjM0FLkO.js?v=0c781bd9:30923:35"
+      },
+      {
+        "id": "reactbits--pixel-trail",
+        "reason": "390x844: status=error; ResizeObserver loop completed with undelivered notifications. | ResizeObserver loop completed with undelivered notifications. | ResizeObserver loop completed with undelivered notifications. | ResizeObserver loop completed with undelivered notifications. | ResizeObserver loop completed with undelivered notifications."
+      },
+      {
+        "id": "reactbits--ribbons",
+        "reason": "390x844: status=error; ResizeObserver loop completed with undelivered notifications. | ResizeObserver loop completed with undelivered notifications."
+      },
+      {
+        "id": "smoothui--contribution-graph",
+        "reason": "390x844: horizontal overflow 584 > 390"
+      },
+      {
+        "id": "smoothui--exposure-slider",
+        "reason": "390x844: horizontal overflow 462 > 390"
+      },
+      {
+        "id": "smoothui--fade-through",
+        "reason": "390x844: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at FadeThrough (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/fade-through/index.tsx:40:11)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)\n1280x800: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at FadeThrough (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/fade-through/index.tsx:40:11)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)"
+      },
+      {
+        "id": "smoothui--meter",
+        "reason": "390x844: status=error; NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.\n    at removeChildFromContainer (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:11160:123)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at commitDeletionEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7456:7)\n    at recursivelyTraverseMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7582:5)\n    at commitMutationEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7714:6)\n    at flushMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9129:7)\n    at commitRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9087:390)\n    at completeRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9052:5)\n    at completeRootWhenReady (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8553:4)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8525:8) | NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.\n    at removeChildFromContainer (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:11160:123)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at commitDeletionEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7456:7)\n    at recursivelyTraverseMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7582:5)\n    at commitMutationEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7714:6)\n    at flushMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9129:7)\n    at commitRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9087:390)\n    at completeRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9052:5)\n    at completeRootWhenReady (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8553:4)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8525:8)\n390x844: pageerror: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.\n    at removeChildFromContainer (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:11160:123)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at commitDeletionEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7456:7)\n    at recursivelyTraverseMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7582:5)\n    at commitMutationEffectsOnFiber (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:7714:6)\n    at flushMutationEffects (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9129:7)\n    at commitRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9087:390)\n    at completeRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:9052:5)\n    at completeRootWhenReady (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8553:4)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8525:8)"
+      },
+      {
+        "id": "smoothui--shared-axis-x",
+        "reason": "390x844: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisX (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-x/index.tsx:34:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)\n1280x800: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisX (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-x/index.tsx:34:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)"
+      },
+      {
+        "id": "smoothui--shared-axis-y",
+        "reason": "390x844: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisY (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-y/index.tsx:23:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)\n1280x800: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisY (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-y/index.tsx:23:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)"
+      },
+      {
+        "id": "smoothui--shared-axis-z",
+        "reason": "390x844: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisZ (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-z/index.tsx:34:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)\n1280x800: status=error; TypeError: Cannot read properties of undefined (reading 'length')\n    at SharedAxisZ (http://127.0.0.1:4179/preview/library/vendor/smoothui/components/smoothui/shared-axis-z/index.tsx:34:24)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:13895:12)\n    at renderWithHooks (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:4153:19)\n    at updateFunctionComponent (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:5528:16)\n    at beginWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:6144:20)\n    at runWithFiberInDEV (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:697:66)\n    at performUnitOfWork (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8901:92)\n    at workLoopSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8797:37)\n    at renderRootSync (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8781:6)\n    at performWorkOnRoot (http://127.0.0.1:4179/node_modules/.vite/deps/client-m6ejGxIx.js?v=0c781bd9:8468:27)"
+      }
+    ]
+  }
+}

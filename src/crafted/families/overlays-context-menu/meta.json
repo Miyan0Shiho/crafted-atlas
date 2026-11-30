@@ -1,0 +1,48 @@
+{
+  "id": "overlays-context-menu",
+  "title": "右键菜单",
+  "en": "Context Menu",
+  "category": "overlays",
+  "categoryTitle": "弹层",
+  "description": "在当前对象上直接长出动作，不离开视线。",
+  "behaviors": [
+    {
+      "key": "list",
+      "label": "列表"
+    },
+    {
+      "key": "radial",
+      "label": "径向"
+    },
+    {
+      "key": "preview",
+      "label": "预览"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "gesture",
+      "label": "手势"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "菜单",
+    "上下文"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "overlays-popover",
+  "title": "浮层",
+  "en": "Popover",
+  "category": "overlays",
+  "categoryTitle": "弹层",
+  "description": "贴着触发点出现的小表面，不能遮住它解释的东西。",
+  "behaviors": [
+    {
+      "key": "tooltip",
+      "label": "提示"
+    },
+    {
+      "key": "menu",
+      "label": "菜单"
+    },
+    {
+      "key": "preview",
+      "label": "预览"
+    },
+    {
+      "key": "form",
+      "label": "表单"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "浮层",
+    "弹层"
+  ]
+}

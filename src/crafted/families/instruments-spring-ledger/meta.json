@@ -1,0 +1,48 @@
+{
+  "id": "instruments-spring-ledger",
+  "title": "弹簧账本",
+  "en": "Spring Ledger",
+  "category": "instruments",
+  "categoryTitle": "仪器",
+  "description": "拖拽排序、打断、回弹，顺序在手里有重量。",
+  "behaviors": [
+    {
+      "key": "drag",
+      "label": "拖拽"
+    },
+    {
+      "key": "reorder",
+      "label": "重排"
+    },
+    {
+      "key": "settle",
+      "label": "稳定"
+    },
+    {
+      "key": "interrupt",
+      "label": "打断"
+    },
+    {
+      "key": "keyboard",
+      "label": "键盘"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "旗舰",
+    "动效"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "feedback-progress",
+  "title": "进度",
+  "en": "Progress",
+  "category": "feedback",
+  "categoryTitle": "反馈",
+  "description": "让等待有形状：确定、不确定、分段和步骤。",
+  "behaviors": [
+    {
+      "key": "bar",
+      "label": "条"
+    },
+    {
+      "key": "ring",
+      "label": "环"
+    },
+    {
+      "key": "segments",
+      "label": "分段"
+    },
+    {
+      "key": "indeterminate",
+      "label": "不确定"
+    },
+    {
+      "key": "steps",
+      "label": "步骤"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "进度",
+    "反馈"
+  ]
+}

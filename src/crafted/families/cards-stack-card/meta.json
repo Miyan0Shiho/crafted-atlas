@@ -1,0 +1,48 @@
+{
+  "id": "cards-stack-card",
+  "title": "堆叠卡",
+  "en": "Stack Card",
+  "category": "cards",
+  "categoryTitle": "卡片",
+  "description": "一叠卡片的重心、层级和翻页手感。",
+  "behaviors": [
+    {
+      "key": "deck",
+      "label": "牌堆"
+    },
+    {
+      "key": "fan",
+      "label": "扇形"
+    },
+    {
+      "key": "swipe",
+      "label": "滑动"
+    },
+    {
+      "key": "expand",
+      "label": "展开"
+    },
+    {
+      "key": "carousel",
+      "label": "轮播"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "卡片",
+    "堆叠"
+  ]
+}

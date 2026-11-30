@@ -1,0 +1,48 @@
+{
+  "id": "instruments-glass-lens",
+  "title": "玻璃切片",
+  "en": "Glass Lens",
+  "category": "instruments",
+  "categoryTitle": "仪器",
+  "description": "拖一枚镜片越过文字，折射和放大同时发生。",
+  "behaviors": [
+    {
+      "key": "lens",
+      "label": "镜片"
+    },
+    {
+      "key": "sweep",
+      "label": "扫光"
+    },
+    {
+      "key": "split",
+      "label": "分裂"
+    },
+    {
+      "key": "grid",
+      "label": "网格"
+    },
+    {
+      "key": "magnify",
+      "label": "放大"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "旗舰",
+    "材质"
+  ]
+}

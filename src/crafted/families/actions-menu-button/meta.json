@@ -1,0 +1,48 @@
+{
+  "id": "actions-menu-button",
+  "title": "菜单按钮",
+  "en": "Menu Button",
+  "category": "actions",
+  "categoryTitle": "操作",
+  "description": "一个按钮展开成一组动作，展开本身也要有方向。",
+  "behaviors": [
+    {
+      "key": "dropdown",
+      "label": "下拉"
+    },
+    {
+      "key": "split",
+      "label": "分裂"
+    },
+    {
+      "key": "radial",
+      "label": "径向"
+    },
+    {
+      "key": "longpress",
+      "label": "长按"
+    },
+    {
+      "key": "command",
+      "label": "命令"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "菜单",
+    "操作"
+  ]
+}

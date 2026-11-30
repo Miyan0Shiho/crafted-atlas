@@ -1,0 +1,48 @@
+{
+  "id": "type-marquee",
+  "title": "跑马灯",
+  "en": "Marquee",
+  "category": "type",
+  "categoryTitle": "文字",
+  "description": "无限滚动的一条线，速度就是语气。",
+  "behaviors": [
+    {
+      "key": "horizontal",
+      "label": "横向"
+    },
+    {
+      "key": "vertical",
+      "label": "纵向"
+    },
+    {
+      "key": "3d",
+      "label": "3D"
+    },
+    {
+      "key": "pause",
+      "label": "暂停"
+    },
+    {
+      "key": "velocity",
+      "label": "速度"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "文字",
+    "动效"
+  ]
+}

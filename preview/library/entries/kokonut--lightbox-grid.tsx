@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/kokonut/components/kokonutui/lightbox-grid.tsx";
+
+export {componentModule};
+export const metadata={"id": "kokonut--lightbox-grid", "lib": "kokonut", "name": "lightbox-grid", "entryName": "lightbox-grid", "title": "lightbox-grid", "description": "", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/kokonut/components/kokonutui/lightbox-grid.tsx", "exports": ["LightboxGrid"], "interfaces": [{"name": "LightboxGridProps", "required": []}, {"name": "ViewerProps", "required": [["images", "LightboxImage[]"], ["index", "number"], ["rect", "Rect"], ["x", "MotionValue<number>"], ["y", "MotionValue<number>"], ["scale", "MotionValue<number>"], ["clip", "MotionValue<string>"], ["alpha", "MotionValue<number>"], ["fade", "MotionValue<number>"], ["settled", "boolean"], ["onClose", "(velocity?: { x: number"], ["onStep", "(direction: 1 | -1) => void"]]}]};

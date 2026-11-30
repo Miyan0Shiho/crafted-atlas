@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/toast/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--toast", "lib": "smoothui", "name": "toast", "entryName": "toast", "title": "Toast", "description": "Toast notifications for SmoothUI built on Base UI Toast manager with Motion polish. Base-only.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/toast/index.tsx", "exports": ["toastManager", "toast", "ToastIcon", "ToastProvider", "ToastViewport", "ToastRoot", "ToastContent", "ToastTitle", "ToastDescription", "ToastAction", "ToastClose", "ToastList", "Toaster"], "interfaces": [{"name": "ToastOptions", "required": []}, {"name": "ToasterProps", "required": []}]};

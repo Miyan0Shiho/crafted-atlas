@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/dialog/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--dialog", "lib": "smoothui", "name": "dialog", "entryName": "dialog", "title": "Dialog", "description": "Animated Dialog and AlertDialog components for SmoothUI.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/dialog/index.tsx", "exports": ["DialogHeader", "DialogFooter", "DialogTitle", "DialogDescription", "DialogTrigger", "DialogClose", "AlertDialogHeader", "AlertDialogFooter", "AlertDialogTitle", "AlertDialogDescription", "AlertDialogTrigger", "AlertDialogAction", "AlertDialogCancel", "Dialog", "AlertDialog"], "interfaces": [{"name": "DialogProps", "required": []}, {"name": "AlertDialogProps", "required": []}]};

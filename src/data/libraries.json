@@ -1,0 +1,44 @@
+{
+  "reactbits": {
+    "label": "React Bits",
+    "license": "MIT + Commons Clause",
+    "url": "https://reactbits.dev",
+    "accent": "#ff4a1c"
+  },
+  "cult-ui": {
+    "label": "Cult UI",
+    "license": "MIT",
+    "url": "https://www.cult-ui.com",
+    "accent": "#111111"
+  },
+  "smoothui": {
+    "label": "SmoothUI",
+    "license": "MIT",
+    "url": "https://smoothui.dev",
+    "accent": "#2b6cff"
+  },
+  "magicui": {
+    "label": "Magic UI",
+    "license": "MIT",
+    "url": "https://magicui.design",
+    "accent": "#7c3aed"
+  },
+  "kokonut": {
+    "label": "Kokonut UI",
+    "license": "MIT",
+    "url": "https://kokonutui.com",
+    "accent": "#0f766e"
+  },
+  "motion-primitives": {
+    "label": "Motion Primitives",
+    "license": "MIT",
+    "url": "https://motion-primitives.com",
+    "accent": "#111111"
+  },
+  "motif": {
+    "label": "Motif",
+    "license": "MIT",
+    "url": "https://motif.sweetretry.com",
+    "accent": "#b45309"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "actions-action-group",
+  "title": "操作组",
+  "en": "Action Group",
+  "category": "actions",
+  "categoryTitle": "操作",
+  "description": "多个动作如何在同一组里排优先级，而不是挤成一排。",
+  "behaviors": [
+    {
+      "key": "inline",
+      "label": "内联"
+    },
+    {
+      "key": "floating",
+      "label": "浮动"
+    },
+    {
+      "key": "stack",
+      "label": "堆叠"
+    },
+    {
+      "key": "dock",
+      "label": "停靠"
+    },
+    {
+      "key": "context",
+      "label": "上下文"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "操作组",
+    "工具栏"
+  ]
+}

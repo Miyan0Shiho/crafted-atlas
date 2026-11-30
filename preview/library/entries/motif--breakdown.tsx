@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/breakdown.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--breakdown", "lib": "motif", "name": "breakdown", "entryName": "breakdown", "title": "Breakdown", "description": "A whole cut into its parts: one bar, each cut as wide as its share, and a legend that names every part and its amount.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/motif/ui/motif/breakdown.tsx", "category": "agent", "exports": ["breakdownColors", "useBreakdown", "Breakdown", "BreakdownBar", "BreakdownLegend"], "interfaces": [{"name": "BreakdownProps", "required": [["children", "ReactNode"], ["colors", "Record<string, string>"], ["items", "BreakdownDatum[]"]]}, {"name": "BreakdownBarProps", "required": []}, {"name": "BreakdownLegendProps", "required": []}]};

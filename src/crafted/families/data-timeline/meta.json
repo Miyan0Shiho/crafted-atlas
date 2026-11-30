@@ -1,0 +1,48 @@
+{
+  "id": "data-timeline",
+  "title": "时间线",
+  "en": "Timeline",
+  "category": "data",
+  "categoryTitle": "数据",
+  "description": "把事件排成可以被读的顺序，而不是一列日志。",
+  "behaviors": [
+    {
+      "key": "vertical",
+      "label": "纵向"
+    },
+    {
+      "key": "horizontal",
+      "label": "横向"
+    },
+    {
+      "key": "grouped",
+      "label": "分组"
+    },
+    {
+      "key": "scrub",
+      "label": "拖拽"
+    },
+    {
+      "key": "media",
+      "label": "媒体"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "时间线",
+    "数据"
+  ]
+}

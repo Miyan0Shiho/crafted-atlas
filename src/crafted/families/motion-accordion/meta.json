@@ -1,0 +1,48 @@
+{
+  "id": "motion-accordion",
+  "title": "手风琴",
+  "en": "Accordion",
+  "category": "motion",
+  "categoryTitle": "动效",
+  "description": "展开与收起之间的高度、内容和焦点。",
+  "behaviors": [
+    {
+      "key": "height",
+      "label": "高度"
+    },
+    {
+      "key": "grid",
+      "label": "网格"
+    },
+    {
+      "key": "spring",
+      "label": "弹簧"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "reveal",
+      "label": "揭示"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "动效",
+    "折叠"
+  ]
+}

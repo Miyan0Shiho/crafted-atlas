@@ -1,0 +1,48 @@
+{
+  "id": "actions-toggle",
+  "title": "开关",
+  "en": "Toggle",
+  "category": "actions",
+  "categoryTitle": "操作",
+  "description": "两态之间的位移，不是颜色跳变。",
+  "behaviors": [
+    {
+      "key": "switch",
+      "label": "开关"
+    },
+    {
+      "key": "check",
+      "label": "勾选"
+    },
+    {
+      "key": "segmented",
+      "label": "分段"
+    },
+    {
+      "key": "hold",
+      "label": "长按"
+    },
+    {
+      "key": "flip",
+      "label": "翻转"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "开关",
+    "状态"
+  ]
+}

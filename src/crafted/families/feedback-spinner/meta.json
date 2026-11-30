@@ -1,0 +1,48 @@
+{
+  "id": "feedback-spinner",
+  "title": "加载",
+  "en": "Spinner",
+  "category": "feedback",
+  "categoryTitle": "反馈",
+  "description": "转动、呼吸、绕行，加载也要有性格。",
+  "behaviors": [
+    {
+      "key": "orbit",
+      "label": "轨道"
+    },
+    {
+      "key": "dots",
+      "label": "点"
+    },
+    {
+      "key": "line",
+      "label": "线"
+    },
+    {
+      "key": "morph",
+      "label": "形变"
+    },
+    {
+      "key": "progress",
+      "label": "进度"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "加载",
+    "反馈"
+  ]
+}

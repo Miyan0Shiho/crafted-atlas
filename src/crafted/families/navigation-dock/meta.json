@@ -1,0 +1,48 @@
+{
+  "id": "navigation-dock",
+  "title": "停靠栏",
+  "en": "Dock",
+  "category": "navigation",
+  "categoryTitle": "导航",
+  "description": "把一组入口放在屏幕边缘，靠近时才放大。",
+  "behaviors": [
+    {
+      "key": "icons",
+      "label": "图标"
+    },
+    {
+      "key": "labels",
+      "label": "标签"
+    },
+    {
+      "key": "magnification",
+      "label": "放大"
+    },
+    {
+      "key": "stack",
+      "label": "堆叠"
+    },
+    {
+      "key": "mobile",
+      "label": "移动"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "chrome",
+      "label": "镀铬",
+      "en": "Chrome",
+      "note": "银灰渐变与硬高光，像一件仪器。"
+    }
+  ],
+  "tags": [
+    "Dock",
+    "导航"
+  ]
+}

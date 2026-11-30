@@ -1,0 +1,26 @@
+.footer {
+  background: var(--void);
+  color: var(--paper);
+  padding: clamp(40px, 6vw, 72px) var(--gutter) 28px;
+}
+.top {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.brand { display: inline-flex; align-items: center; gap: 9px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.15em; }
+.mark { color: var(--signal); font-size: 18px; }
+.note { color: rgba(244, 239, 228, 0.58); font-size: 12px; line-height: 1.8; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: flex-end; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; }
+.links a { opacity: 0.62; border-bottom: 1px solid transparent; }
+.links a:hover { opacity: 1; border-color: var(--signal); }
+.rule { max-width: var(--max); margin: 36px auto 18px; height: 1px; background: var(--line-dark); }
+.bottom { max-width: var(--max); margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.08em; color: rgba(244, 239, 228, 0.42); text-transform: uppercase; }
+@media (max-width: 900px) {
+  .top { grid-template-columns: 1fr; gap: 20px; }
+  .links { justify-content: flex-start; }
+  .bottom { flex-direction: column; }
+}

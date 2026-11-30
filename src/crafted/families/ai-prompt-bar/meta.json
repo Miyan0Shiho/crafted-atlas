@@ -1,0 +1,48 @@
+{
+  "id": "ai-prompt-bar",
+  "title": "提示条",
+  "en": "Prompt Bar",
+  "category": "ai",
+  "categoryTitle": "AI 界面",
+  "description": "一句话开始一段对话：附件、上下文和发送。",
+  "behaviors": [
+    {
+      "key": "plain",
+      "label": "朴素"
+    },
+    {
+      "key": "chips",
+      "label": "标签"
+    },
+    {
+      "key": "mention",
+      "label": "提及"
+    },
+    {
+      "key": "voice",
+      "label": "语音"
+    },
+    {
+      "key": "expand",
+      "label": "展开"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "AI",
+    "输入"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "instruments-orb",
+  "title": "标本球",
+  "en": "Specimen Orb",
+  "category": "instruments",
+  "categoryTitle": "仪器",
+  "description": "整座图鉴的缩略球体：转动、靠近、俯冲和点开。",
+  "behaviors": [
+    {
+      "key": "rotate",
+      "label": "旋转"
+    },
+    {
+      "key": "drag",
+      "label": "拖拽"
+    },
+    {
+      "key": "hover",
+      "label": "悬停"
+    },
+    {
+      "key": "dive",
+      "label": "俯冲"
+    },
+    {
+      "key": "atlas",
+      "label": "图鉴"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "bloom",
+      "label": "辉光",
+      "en": "Bloom",
+      "note": "暗场与柔光，焦点由亮度决定。"
+    }
+  ],
+  "tags": [
+    "旗舰",
+    "3D"
+  ]
+}

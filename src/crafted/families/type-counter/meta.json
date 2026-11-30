@@ -1,0 +1,48 @@
+{
+  "id": "type-counter",
+  "title": "数字",
+  "en": "Counter",
+  "category": "type",
+  "categoryTitle": "文字",
+  "description": "数字变化时，位值、单位和节奏都要被照顾。",
+  "behaviors": [
+    {
+      "key": "odometer",
+      "label": "里程表"
+    },
+    {
+      "key": "ticker",
+      "label": "报价"
+    },
+    {
+      "key": "blur",
+      "label": "模糊"
+    },
+    {
+      "key": "roll",
+      "label": "滚动"
+    },
+    {
+      "key": "units",
+      "label": "单位"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "数字",
+    "文字"
+  ]
+}

@@ -1,0 +1,12 @@
+import { chromium } from '@playwright/test';
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+const url = process.argv[2] || 'http://127.0.0.1:4179/preview.html?id=magicui--marquee';
+page.on('console', (m) => console.log('console:', m.type(), m.text()));
+page.on('pageerror', (e) => console.log('pageerror:', e.message));
+await page.goto(url, { waitUntil: 'networkidle' });
+await page.waitForTimeout(2500);
+console.log('status', await page.evaluate(() => JSON.stringify(window.__PREVIEW_STATUS__ || null)));
+console.log('body', (await page.locator('body').innerText()).slice(0, 500));
+await page.screenshot({ path: process.argv[3] || 'test-preview.png', fullPage: false });
+await browser.close();

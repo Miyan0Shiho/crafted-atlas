@@ -1,0 +1,48 @@
+{
+  "id": "inputs-slider",
+  "title": "滑块",
+  "en": "Slider",
+  "category": "inputs",
+  "categoryTitle": "输入",
+  "description": "连续值的手感：轨道、吸附、刻度和松手之后的落点。",
+  "behaviors": [
+    {
+      "key": "track",
+      "label": "轨道"
+    },
+    {
+      "key": "range",
+      "label": "区间"
+    },
+    {
+      "key": "stepped",
+      "label": "分级"
+    },
+    {
+      "key": "elastic",
+      "label": "弹性"
+    },
+    {
+      "key": "ruler",
+      "label": "标尺"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "滑块",
+    "输入"
+  ]
+}

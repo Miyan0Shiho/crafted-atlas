@@ -1,0 +1,301 @@
+.root {
+  width: min(100%, 780px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2.2vw, 24px);
+}
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+.head { display: flex; flex-direction: column; gap: 8px; }
+.title {
+  font-family: var(--c-display);
+  font-size: clamp(26px, 3.2vw, 40px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+.deck { max-width: 50ch; color: var(--c-muted); font-size: clamp(12px, 1.15vw, 13.5px); line-height: 1.65; }
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2.2vw, 22px);
+  padding: clamp(18px, 2.6vw, 26px);
+  border: 1px solid var(--c-line);
+  border-radius: var(--c-radius);
+  background: var(--c-surface);
+  box-shadow: var(--c-shadow);
+}
+.dial, .gauge {
+  position: relative;
+  width: min(100%, 380px);
+  margin: 0 auto;
+  touch-action: none;
+  cursor: grab;
+  outline-offset: 6px;
+}
+.dial:active, .gauge:active { cursor: grabbing; }
+.dial svg, .gauge svg { width: 100%; height: auto; overflow: visible; }
+.arcBase, .gaugeBase {
+  fill: none;
+  stroke: color-mix(in srgb, var(--c-fg) 14%, transparent);
+  stroke-width: 9;
+}
+.arcValue {
+  fill: none;
+  stroke: var(--c-accent);
+  stroke-width: 9;
+  transition: stroke-dasharray 90ms linear;
+}
+.arcSafe {
+  fill: none;
+  stroke: color-mix(in srgb, var(--c-fg) 40%, transparent);
+  stroke-width: 2;
+  stroke-dasharray: 1 5;
+}
+.arcMarker { fill: var(--c-bg); stroke: var(--c-fg); stroke-width: 2; }
+.arcTick { stroke: var(--c-line); stroke-width: 1; }
+.arcLabel, .gaugeLabel {
+  fill: var(--c-muted);
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  letter-spacing: 0.08em;
+}
+.arcReadout {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  pointer-events: none;
+}
+.arcReadout strong, .gaugeReadout strong, .barHead strong, .sparkHead strong, .thresholdHead strong {
+  font-family: var(--c-display);
+  font-size: clamp(38px, 5.6vw, 56px);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.arcReadout strong i, .gaugeReadout strong i, .barHead strong i, .sparkHead strong i, .thresholdHead strong i {
+  font-style: normal;
+  font-size: 0.34em;
+  margin-left: 0.16em;
+  color: var(--c-muted);
+  letter-spacing: 0;
+}
+.arcReadout span, .gaugeReadout span {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  color: var(--c-muted);
+  text-align: center;
+}
+.rowBetween { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.note { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; color: var(--c-muted); line-height: 1.6; }
+.action, .actionGhost, .chip {
+  border: 1px solid var(--c-fg);
+  background: var(--c-fg);
+  color: var(--c-bg);
+  border-radius: var(--c-radius);
+  padding: 9px 15px;
+  font-size: 12px;
+  transition: transform 180ms var(--ease-out), background-color 180ms, color 180ms, opacity 180ms;
+}
+.action:hover { transform: translateY(-1px); }
+.action:active { transform: translateY(1px); }
+.actionGhost { background: transparent; color: var(--c-fg); border-color: var(--c-line); }
+.actionGhost:hover { border-color: var(--c-fg); }
+.chip {
+  padding: 6px 10px;
+  background: transparent;
+  color: var(--c-muted);
+  border-color: var(--c-line);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+}
+.chip:hover { color: var(--c-fg); border-color: var(--c-fg); }
+.actions { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.barHead, .sparkHead, .thresholdHead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.barHead > span, .sparkHead > span {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--c-muted);
+}
+.barTrack {
+  position: relative;
+  height: clamp(42px, 6vw, 54px);
+  border: 1px solid var(--c-line);
+  border-radius: var(--c-radius);
+  overflow: hidden;
+  touch-action: none;
+  cursor: ew-resize;
+}
+.zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  color: var(--c-muted);
+  border-right: 1px solid var(--c-line);
+  background: color-mix(in srgb, var(--c-fg) 3%, transparent);
+}
+.zone[data-zone='mid'] { left: 55%; }
+.zone[data-zone='high'] { left: 80%; background: color-mix(in srgb, var(--c-accent) 8%, transparent); }
+.barFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: color-mix(in srgb, var(--c-accent) 34%, transparent);
+  border-right: 1px solid var(--c-accent);
+  transition: width 90ms linear;
+}
+.barNeedle {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--c-fg);
+  transition: left 90ms linear;
+}
+.barLimit {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--c-fg);
+  opacity: 0.55;
+}
+.gaugeRed { fill: none; stroke: var(--c-accent); stroke-width: 2; opacity: 0.55; }
+.gaugeTick { stroke: var(--c-line); stroke-width: 1; }
+.gaugeTick[data-major='true'] { stroke: var(--c-fg); stroke-width: 1.2; }
+.needle {
+  stroke: var(--c-fg);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  transition: transform 90ms linear;
+}
+.hub { fill: var(--c-fg); }
+.peakMark { fill: var(--c-accent); }
+.gaugeReadout {
+  position: absolute;
+  left: 50%;
+  bottom: 2%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+.spark { touch-action: none; cursor: crosshair; }
+.spark svg { width: 100%; height: clamp(90px, 14vw, 130px); overflow: visible; }
+.sparkGuide { stroke: var(--c-line); stroke-width: 1; stroke-dasharray: 2 4; }
+.sparkArea { fill: color-mix(in srgb, var(--c-accent) 16%, transparent); }
+.sparkLine {
+  fill: none;
+  stroke: var(--c-accent);
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+.sparkDot { fill: var(--c-bg); stroke: var(--c-fg); stroke-width: 2; }
+.thresholdHead strong[data-alarm='true'] { color: var(--c-accent); }
+.alarmTag {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  padding: 4px 8px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  color: var(--c-muted);
+}
+.alarmTag[data-alarm='true'] { border-color: var(--c-accent); color: var(--c-accent); background: color-mix(in srgb, var(--c-accent) 10%, transparent); }
+.thresholdTrack {
+  position: relative;
+  height: clamp(38px, 5.4vw, 48px);
+  border: 1px solid var(--c-line);
+  border-radius: var(--c-radius);
+  background: color-mix(in srgb, var(--c-fg) 5%, transparent);
+  overflow: hidden;
+  touch-action: none;
+  cursor: ew-resize;
+}
+.thresholdFill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  background: color-mix(in srgb, var(--c-fg) 16%, transparent);
+  border-right: 1px solid var(--c-fg);
+  transition: width 90ms linear;
+}
+.thresholdFill[data-alarm='true'] {
+  background: color-mix(in srgb, var(--c-accent) 30%, transparent);
+  border-right-color: var(--c-accent);
+  animation: alarmPulse 1.6s ease-in-out infinite;
+}
+@keyframes alarmPulse { 50% { opacity: 0.62; } }
+.thresholdZone {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 1px;
+  background: var(--c-accent);
+}
+.thresholdZone::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -4px;
+  width: 9px; height: 5px;
+  background: var(--c-accent);
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+.thresholdCurrent {
+  position: absolute;
+  top: 4px; bottom: 4px;
+  width: 2px;
+  background: var(--c-fg);
+  transition: left 90ms linear;
+}
+.thresholdMeta {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.05em;
+  color: var(--c-muted);
+}
+.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.caption { font-size: 12px; color: var(--c-muted); line-height: 1.6; max-width: 52ch; }
+.unit { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em; color: var(--c-muted); }
+.root :focus-visible { outline: 2px solid var(--c-accent); outline-offset: 3px; }
+@media (max-width: 560px) {
+  .body { padding: 16px 14px; }
+  .dial, .gauge { width: 100%; }
+  .arcReadout { bottom: 4%; }
+  .barHead strong, .sparkHead strong, .thresholdHead strong { font-size: 40px; }
+  .unit { display: none; }
+  .thresholdMeta { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arcValue, .barFill, .barNeedle, .needle, .thresholdFill, .thresholdCurrent { transition: none; }
+  .thresholdFill[data-alarm='true'] { animation: none; }
+}

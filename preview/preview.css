@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@source './library/vendor';
+@source './library/entries';
+@theme inline {
+ --color-background:var(--background);--color-foreground:var(--foreground);
+ --color-card:var(--card);--color-card-foreground:var(--card-foreground);
+ --color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);
+ --color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);
+ --color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);
+ --color-muted:var(--muted);--color-muted-foreground:var(--muted-foreground);
+ --color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);
+ --color-destructive:var(--destructive);--color-border:var(--border);--color-input:var(--input);--color-ring:var(--ring);
+ --color-success:var(--success);--color-warning:var(--warning);--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px);
+ --font-sans:'DM Sans','PingFang SC',sans-serif;--font-mono:'SFMono-Regular',monospace;
+}
+:root{font-family:'DM Sans','PingFang SC',sans-serif;--background:#fafafa;--foreground:#171717;--card:#fff;--card-foreground:#171717;--popover:#fff;--popover-foreground:#171717;--primary:#222;--primary-foreground:#fff;--secondary:#f3f3f3;--secondary-foreground:#222;--muted:#f2f2f2;--muted-foreground:#737373;--accent:#eee;--accent-foreground:#222;--destructive:#d43b32;--border:#e5e5e5;--input:#ddd;--ring:#999;--success:#3b8c5b;--warning:#c68d34;--radius:.65rem;color:var(--foreground);background:var(--background)}
+*{box-sizing:border-box}body{margin:0}button,a,input,select,textarea{font:inherit}button{cursor:pointer}#root{min-height:100dvh;width:100%;display:flex;align-items:center;justify-content:center;padding:24px;isolation:isolate}#demo-mount{position:relative;min-height:340px;width:100%;display:flex;align-items:center;justify-content:center;isolation:isolate}
+/* grid 自动轨道会把 width:100% 的子容器压成 0 宽，给轨道一个确定宽度 */
+#demo-mount{grid-template-columns:minmax(0,1fr)}.preview-dark{--background:#111;--foreground:#f4f4f4;--card:#1c1c1c;--card-foreground:#eee;--popover:#222;--popover-foreground:#eee;--primary:#f1f1f1;--primary-foreground:#151515;--secondary:#292929;--secondary-foreground:#eee;--muted:#252525;--muted-foreground:#999;--accent:#333;--accent-foreground:#fff;--border:#333;--input:#3a3a3a;--ring:#777;color-scheme:dark}.preview-stage{width:100%;position:relative;min-height:340px;display:flex;align-items:center;justify-content:center}.preview-stage>div:empty{min-width:120px;min-height:120px}.preview-loader{font-size:13px;color:#8e9787}.preview-failure{max-width:600px;padding:25px;font-size:14px;color:#8d4f46;background:#fff8f5;border:1px solid #ead6d0;border-radius:8px}.preview-failure details{font:12px/1.8 monospace;margin-top:12px}.demo-content{max-width:500px;font-size:clamp(24px,5vw,48px);font-weight:600;letter-spacing:-1.5px;line-height:1.4}.demo-card-content{padding:30px;min-width:240px;max-width:500px}.demo-button-content{padding:8px 15px}.sample-image{max-width:100%;object-fit:cover;border-radius:12px}@media(max-width:480px){#root{padding:16px}#demo-mount,.preview-stage{min-height:300px}}

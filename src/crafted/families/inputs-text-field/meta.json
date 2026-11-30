@@ -1,0 +1,48 @@
+{
+  "id": "inputs-text-field",
+  "title": "文本框",
+  "en": "Text Field",
+  "category": "inputs",
+  "categoryTitle": "输入",
+  "description": "输入之前的空白、聚焦的边界，以及出错时怎么说话。",
+  "behaviors": [
+    {
+      "key": "underline",
+      "label": "下划线"
+    },
+    {
+      "key": "boxed",
+      "label": "盒装"
+    },
+    {
+      "key": "floating",
+      "label": "浮动"
+    },
+    {
+      "key": "inline",
+      "label": "内联"
+    },
+    {
+      "key": "validation",
+      "label": "校验"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "输入",
+    "表单"
+  ]
+}

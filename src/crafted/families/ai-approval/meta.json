@@ -1,0 +1,48 @@
+{
+  "id": "ai-approval",
+  "title": "审批",
+  "en": "Approval",
+  "category": "ai",
+  "categoryTitle": "AI 界面",
+  "description": "允许、拒绝和修改之间的选择，必须足够清楚。",
+  "behaviors": [
+    {
+      "key": "allow",
+      "label": "允许"
+    },
+    {
+      "key": "deny",
+      "label": "拒绝"
+    },
+    {
+      "key": "diff",
+      "label": "差异"
+    },
+    {
+      "key": "timeout",
+      "label": "超时"
+    },
+    {
+      "key": "batch",
+      "label": "批量"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "AI",
+    "审批"
+  ]
+}

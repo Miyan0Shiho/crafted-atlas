@@ -1,0 +1,48 @@
+{
+  "id": "type-variable-type",
+  "title": "可变字",
+  "en": "Variable Type",
+  "category": "type",
+  "categoryTitle": "文字",
+  "description": "字重、字宽和倾斜都可以成为交互的连续变量。",
+  "behaviors": [
+    {
+      "key": "weight",
+      "label": "字重"
+    },
+    {
+      "key": "width",
+      "label": "字宽"
+    },
+    {
+      "key": "slant",
+      "label": "倾斜"
+    },
+    {
+      "key": "optical",
+      "label": "光学"
+    },
+    {
+      "key": "scroll",
+      "label": "滚动"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "dither",
+      "label": "网点",
+      "en": "Dither",
+      "note": "黑白网点，像被印刷机压过。"
+    }
+  ],
+  "tags": [
+    "字体",
+    "文字"
+  ]
+}

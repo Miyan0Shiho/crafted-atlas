@@ -1,0 +1,48 @@
+{
+  "id": "feedback-meter",
+  "title": "仪表",
+  "en": "Meter",
+  "category": "feedback",
+  "categoryTitle": "反馈",
+  "description": "把一个数值放进可读的刻度里，而不是一根孤立的条。",
+  "behaviors": [
+    {
+      "key": "arc",
+      "label": "弧"
+    },
+    {
+      "key": "bar",
+      "label": "条"
+    },
+    {
+      "key": "gauge",
+      "label": "仪表"
+    },
+    {
+      "key": "spark",
+      "label": "火花"
+    },
+    {
+      "key": "threshold",
+      "label": "阈值"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "仪表",
+    "数据"
+  ]
+}

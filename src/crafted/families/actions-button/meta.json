@@ -1,0 +1,48 @@
+{
+  "id": "actions-button",
+  "title": "按钮",
+  "en": "Button",
+  "category": "actions",
+  "categoryTitle": "操作",
+  "description": "所有操作的起点：体积、触感、按下之后的反馈。",
+  "behaviors": [
+    {
+      "key": "solid",
+      "label": "实心"
+    },
+    {
+      "key": "outline",
+      "label": "描边"
+    },
+    {
+      "key": "magnetic",
+      "label": "磁吸"
+    },
+    {
+      "key": "hold",
+      "label": "长按"
+    },
+    {
+      "key": "split",
+      "label": "分裂"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "按钮",
+    "操作"
+  ]
+}

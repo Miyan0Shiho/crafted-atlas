@@ -1,0 +1,48 @@
+{
+  "id": "type-highlight",
+  "title": "高亮",
+  "en": "Highlight",
+  "category": "type",
+  "categoryTitle": "文字",
+  "description": "把注意力放在一句话上，而不是整段加粗。",
+  "behaviors": [
+    {
+      "key": "marker",
+      "label": "马克笔"
+    },
+    {
+      "key": "underline",
+      "label": "下划线"
+    },
+    {
+      "key": "box",
+      "label": "方框"
+    },
+    {
+      "key": "cursor",
+      "label": "光标"
+    },
+    {
+      "key": "reveal",
+      "label": "揭示"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "clay",
+      "label": "陶土",
+      "en": "Clay",
+      "note": "陶土红与米白，柔和但仍有边界。"
+    }
+  ],
+  "tags": [
+    "文字",
+    "强调"
+  ]
+}

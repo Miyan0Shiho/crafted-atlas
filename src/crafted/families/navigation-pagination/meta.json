@@ -1,0 +1,48 @@
+{
+  "id": "navigation-pagination",
+  "title": "分页",
+  "en": "Pagination",
+  "category": "navigation",
+  "categoryTitle": "导航",
+  "description": "长内容里的位置感：页码、进度和无限的边界。",
+  "behaviors": [
+    {
+      "key": "numbers",
+      "label": "数字"
+    },
+    {
+      "key": "dots",
+      "label": "点"
+    },
+    {
+      "key": "infinite",
+      "label": "无限"
+    },
+    {
+      "key": "scrub",
+      "label": "拖拽"
+    },
+    {
+      "key": "chapters",
+      "label": "章节"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "分页",
+    "导航"
+  ]
+}

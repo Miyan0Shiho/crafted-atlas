@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/conversation.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--conversation", "lib": "motif", "name": "conversation", "entryName": "conversation", "title": "Conversation", "description": "The scroll region a transcript lives in: it follows its own tail while the reader is at the end, stops the moment they scroll up, and offers a way back when they have.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/motif/ui/motif/conversation.tsx", "category": "agent", "exports": ["useConversation", "Conversation", "ConversationContent", "ConversationScrollButton"], "interfaces": [{"name": "ConversationProps", "required": [["children", "ReactNode"]]}, {"name": "ConversationContentProps", "required": [["children", "ReactNode"]]}]};

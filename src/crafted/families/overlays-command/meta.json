@@ -1,0 +1,48 @@
+{
+  "id": "overlays-command",
+  "title": "命令面板",
+  "en": "Command Palette",
+  "category": "overlays",
+  "categoryTitle": "弹层",
+  "description": "用键盘把整个产品的动作叫到眼前。",
+  "behaviors": [
+    {
+      "key": "palette",
+      "label": "调色板"
+    },
+    {
+      "key": "spotlight",
+      "label": "聚光"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "ai",
+      "label": "AI"
+    },
+    {
+      "key": "quick",
+      "label": "快速"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "命令",
+    "键盘"
+  ]
+}

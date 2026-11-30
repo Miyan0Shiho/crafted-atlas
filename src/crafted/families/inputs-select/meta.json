@@ -1,0 +1,48 @@
+{
+  "id": "inputs-select",
+  "title": "选择器",
+  "en": "Select",
+  "category": "inputs",
+  "categoryTitle": "输入",
+  "description": "从一组选项里挑一个，选择过程本身要被看见。",
+  "behaviors": [
+    {
+      "key": "listbox",
+      "label": "列表"
+    },
+    {
+      "key": "combobox",
+      "label": "组合框"
+    },
+    {
+      "key": "chips",
+      "label": "标签"
+    },
+    {
+      "key": "tree",
+      "label": "树形"
+    },
+    {
+      "key": "quick",
+      "label": "快速"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "选择",
+    "输入"
+  ]
+}

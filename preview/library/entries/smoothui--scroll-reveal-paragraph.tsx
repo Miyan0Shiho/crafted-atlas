@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/scroll-reveal-paragraph/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--scroll-reveal-paragraph", "lib": "smoothui", "name": "scroll-reveal-paragraph", "entryName": "scroll-reveal-paragraph", "title": "Scroll Reveal Paragraph", "description": "A ScrollRevealParagraph component for SmoothUI.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/scroll-reveal-paragraph/index.tsx", "exports": ["ScrollRevealParagraph"], "interfaces": [{"name": "ScrollRevealParagraphProps", "required": [["paragraph", "string"]]}, {"name": "WordProps", "required": [["children", "string"], ["progress", "MotionValue<number>"], ["range", "[number, number]"]]}]};

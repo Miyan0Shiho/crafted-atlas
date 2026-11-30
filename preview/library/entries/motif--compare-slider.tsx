@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/compare-slider.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--compare-slider", "lib": "motif", "name": "compare-slider", "entryName": "compare-slider", "title": "Compare Slider", "description": "A before and after in one frame: a divider you drag across two pictures of the same place, so the eye sees what changed instead of remembering it.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/motif/ui/motif/compare-slider.tsx", "category": "agent", "exports": ["useCompare", "CompareSlider", "CompareSliderBefore", "CompareSliderAfter", "CompareSliderLabel", "CompareSliderHandle"], "interfaces": [{"name": "CompareSliderProps", "required": []}, {"name": "CompareSliderLayerProps", "required": [["children", "ReactNode"]]}, {"name": "CompareSliderHandleProps", "required": []}]};

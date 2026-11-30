@@ -1,0 +1,94 @@
+.root {
+  width: min(100%, 760px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(18px, 3vw, 30px);
+  text-align: center;
+}
+.meta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+.counter { opacity: 0.8; }
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: clamp(210px, 26vw, 300px);
+  padding: clamp(16px, 2.2vw, 22px) clamp(24px, 3vw, 36px);
+  border: 1px solid transparent;
+  border-radius: var(--c-radius);
+  background: var(--c-accent);
+  color: var(--c-accent-fg);
+  font-family: var(--c-font);
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  isolation: isolate;
+  overflow: hidden;
+  transition: transform 380ms var(--ease-spring), background-color 220ms var(--ease-out), color 220ms var(--ease-out), border-color 220ms var(--ease-out);
+}
+.button:hover { transform: translateY(-2px); }
+.button:active { transform: translateY(1px) scale(0.99); }
+.outline { background: transparent; color: var(--c-fg); border-color: var(--c-fg); }
+.outline:hover { background: var(--c-fg); color: var(--c-bg); }
+.magnetic { background: var(--c-fg); color: var(--c-bg); }
+.hold { background: var(--c-surface-2); color: var(--c-fg); border-color: var(--c-line); }
+.split { background: transparent; color: var(--c-fg); border: 1px solid var(--c-line); padding-inline: clamp(28px, 4vw, 46px); }
+.split:hover .halfLeft { transform: translateX(-8px); }
+.split:hover .halfRight { transform: translateX(8px); }
+.split:hover .button { background: var(--c-fg); color: var(--c-bg); }
+.done { background: var(--c-fg); color: var(--c-bg); border-color: var(--c-fg); }
+.label { position: relative; z-index: 2; }
+.arrow { position: relative; z-index: 2; font-size: 0.9em; opacity: 0.8; transition: transform 300ms var(--ease-out); }
+.button:hover .arrow { transform: translate(3px, -3px); }
+.halves { position: absolute; inset: 0; display: flex; z-index: 1; pointer-events: none; }
+.halfLeft, .halfRight { flex: 1; background: var(--c-fg); opacity: 0; transition: transform 420ms var(--ease-spring), opacity 220ms var(--ease-out); }
+.halfLeft { border-right: 1px solid var(--c-bg); }
+.halfRight { border-left: 1px solid var(--c-bg); }
+.split:hover .halfLeft, .split:hover .halfRight { opacity: 0.06; }
+.holdTrack {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 6px;
+  height: 2px;
+  background: var(--c-line);
+  overflow: hidden;
+  z-index: 2;
+}
+.holdTrack span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--c-accent);
+  transform-origin: left center;
+  transition: transform 80ms linear;
+}
+.hint {
+  max-width: 38ch;
+  color: var(--c-muted);
+  font-size: clamp(12px, 1.1vw, 13px);
+  line-height: 1.6;
+  min-height: 2.6em;
+}
+.rule { width: 100%; height: 1px; background: var(--c-line); }
+@media (max-width: 520px) {
+  .root { gap: 20px; }
+  .meta { font-size: 9px; }
+  .button { min-width: 200px; width: 100%; }
+  .hint { max-width: 30ch; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button, .halfLeft, .halfRight, .arrow { transition: none; }
+}

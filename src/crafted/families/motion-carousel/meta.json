@@ -1,0 +1,48 @@
+{
+  "id": "motion-carousel",
+  "title": "轮播",
+  "en": "Carousel",
+  "category": "motion",
+  "categoryTitle": "动效",
+  "description": "横向移动的节奏：露出多少、吸附到哪里。",
+  "behaviors": [
+    {
+      "key": "peek",
+      "label": "窥视"
+    },
+    {
+      "key": "snap",
+      "label": "吸附"
+    },
+    {
+      "key": "drag",
+      "label": "拖拽"
+    },
+    {
+      "key": "autoplay",
+      "label": "自动"
+    },
+    {
+      "key": "stack",
+      "label": "堆叠"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "动效",
+    "轮播"
+  ]
+}

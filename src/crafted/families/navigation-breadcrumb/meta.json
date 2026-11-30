@@ -1,0 +1,48 @@
+{
+  "id": "navigation-breadcrumb",
+  "title": "面包屑",
+  "en": "Breadcrumb",
+  "category": "navigation",
+  "categoryTitle": "导航",
+  "description": "告诉用户从哪里来，以及还能回到哪里。",
+  "behaviors": [
+    {
+      "key": "slash",
+      "label": "斜杠"
+    },
+    {
+      "key": "chevron",
+      "label": "箭头"
+    },
+    {
+      "key": "path",
+      "label": "路径"
+    },
+    {
+      "key": "progress",
+      "label": "进度"
+    },
+    {
+      "key": "map",
+      "label": "地图"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "路径",
+    "导航"
+  ]
+}

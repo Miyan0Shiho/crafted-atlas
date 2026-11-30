@@ -1,0 +1,48 @@
+{
+  "id": "instruments-command-surface",
+  "title": "命令表面",
+  "en": "Command Surface",
+  "category": "instruments",
+  "categoryTitle": "仪器",
+  "description": "把整个图鉴的动作收进一个键盘入口。",
+  "behaviors": [
+    {
+      "key": "palette",
+      "label": "调色板"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "ai",
+      "label": "AI"
+    },
+    {
+      "key": "recent",
+      "label": "最近"
+    },
+    {
+      "key": "context",
+      "label": "上下文"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "旗舰",
+    "命令"
+  ]
+}

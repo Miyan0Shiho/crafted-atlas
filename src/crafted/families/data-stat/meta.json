@@ -1,0 +1,48 @@
+{
+  "id": "data-stat",
+  "title": "指标",
+  "en": "Stat",
+  "category": "data",
+  "categoryTitle": "数据",
+  "description": "一个数字如何获得重量：单位、增量和上下文。",
+  "behaviors": [
+    {
+      "key": "number",
+      "label": "数字"
+    },
+    {
+      "key": "delta",
+      "label": "增量"
+    },
+    {
+      "key": "spark",
+      "label": "火花"
+    },
+    {
+      "key": "ring",
+      "label": "环"
+    },
+    {
+      "key": "hero",
+      "label": "主视觉"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "指标",
+    "数据"
+  ]
+}

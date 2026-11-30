@@ -1,0 +1,48 @@
+{
+  "id": "feedback-skeleton",
+  "title": "骨架屏",
+  "en": "Skeleton",
+  "category": "feedback",
+  "categoryTitle": "反馈",
+  "description": "内容还没到，但结构可以先到。",
+  "behaviors": [
+    {
+      "key": "shimmer",
+      "label": "微光"
+    },
+    {
+      "key": "pulse",
+      "label": "脉冲"
+    },
+    {
+      "key": "layout",
+      "label": "布局"
+    },
+    {
+      "key": "text",
+      "label": "文字"
+    },
+    {
+      "key": "media",
+      "label": "媒体"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "骨架",
+    "反馈"
+  ]
+}

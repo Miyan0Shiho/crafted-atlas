@@ -1,0 +1,48 @@
+{
+  "id": "surface-grid",
+  "title": "网格",
+  "en": "Grid",
+  "category": "surface",
+  "categoryTitle": "表面",
+  "description": "点、线、透视和扭曲：秩序如何被打破。",
+  "behaviors": [
+    {
+      "key": "dots",
+      "label": "点"
+    },
+    {
+      "key": "lines",
+      "label": "线"
+    },
+    {
+      "key": "warp",
+      "label": "扭曲"
+    },
+    {
+      "key": "perspective",
+      "label": "透视"
+    },
+    {
+      "key": "interactive",
+      "label": "交互"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "表面",
+    "网格"
+  ]
+}

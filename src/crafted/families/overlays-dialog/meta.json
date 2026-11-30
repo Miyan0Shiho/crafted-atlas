@@ -1,0 +1,48 @@
+{
+  "id": "overlays-dialog",
+  "title": "对话框",
+  "en": "Dialog",
+  "category": "overlays",
+  "categoryTitle": "弹层",
+  "description": "打断当前任务之前，先说明为什么值得打断。",
+  "behaviors": [
+    {
+      "key": "center",
+      "label": "居中"
+    },
+    {
+      "key": "sheet",
+      "label": "面板"
+    },
+    {
+      "key": "drawer",
+      "label": "抽屉"
+    },
+    {
+      "key": "fullscreen",
+      "label": "全屏"
+    },
+    {
+      "key": "inline",
+      "label": "内联"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "对话框",
+    "弹层"
+  ]
+}

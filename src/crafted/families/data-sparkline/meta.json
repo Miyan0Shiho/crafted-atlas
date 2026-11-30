@@ -1,0 +1,48 @@
+{
+  "id": "data-sparkline",
+  "title": "迷你图",
+  "en": "Sparkline",
+  "category": "data",
+  "categoryTitle": "数据",
+  "description": "一行高度里的趋势，不解释也能看出方向。",
+  "behaviors": [
+    {
+      "key": "line",
+      "label": "线"
+    },
+    {
+      "key": "area",
+      "label": "面积"
+    },
+    {
+      "key": "bars",
+      "label": "柱"
+    },
+    {
+      "key": "dots",
+      "label": "点"
+    },
+    {
+      "key": "band",
+      "label": "色带"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "图表",
+    "数据"
+  ]
+}

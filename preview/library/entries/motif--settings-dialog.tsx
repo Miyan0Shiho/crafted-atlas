@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/settings-dialog/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--settings-dialog", "lib": "motif", "name": "settings-dialog", "entryName": "settings-dialog", "title": "Settings Dialog", "description": "Destinations down the left, one panel on the right: a rail you can walk with the arrow keys, a panel that fades in, and the row, section and card the panel is built from.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/motif/ui/motif/settings-dialog/index.tsx", "category": "agent", "exports": ["SettingsDialog", "SettingsCard", "SettingsSection", "SettingsRow"], "interfaces": [{"name": "SettingsTabProps", "required": [["item", "SettingsNavItem"], ["selected", "boolean"], ["tabId", "string"], ["panelId", "string"], ["onSelect", "(id: string) => void"], ["registerTab", "(id: string, node: HTMLButtonElement | null) => void"]]}]};

@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/preview-card/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--preview-card", "lib": "smoothui", "name": "preview-card", "entryName": "preview-card", "title": "Preview Card", "description": "Hover preview card for SmoothUI with Base UI / Radix HoverCard twins and Motion overlay.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/preview-card/index.tsx", "exports": ["PreviewCardRoot", "PreviewCardTrigger", "PreviewCardPortal", "PreviewCardPositioner", "PreviewCardPopup", "PreviewCardArrow", "PreviewCardContent", "PreviewCard"], "interfaces": [{"name": "PreviewCardProps", "required": []}, {"name": "PreviewCardContentProps", "required": []}]};

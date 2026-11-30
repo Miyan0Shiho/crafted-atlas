@@ -1,0 +1,48 @@
+{
+  "id": "inputs-search-field",
+  "title": "搜索框",
+  "en": "Search Field",
+  "category": "inputs",
+  "categoryTitle": "输入",
+  "description": "从一行字开始，展开成筛选、建议和最近记录。",
+  "behaviors": [
+    {
+      "key": "inline",
+      "label": "内联"
+    },
+    {
+      "key": "expand",
+      "label": "展开"
+    },
+    {
+      "key": "command",
+      "label": "命令"
+    },
+    {
+      "key": "filter",
+      "label": "筛选"
+    },
+    {
+      "key": "recent",
+      "label": "最近"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "搜索",
+    "输入"
+  ]
+}

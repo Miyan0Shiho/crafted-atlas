@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/question-card/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--question-card", "lib": "motif", "name": "question-card", "entryName": "question-card", "title": "Question Card", "description": "A human-in-the-loop question surface: single-choice questions with a free-text answer, walked one step at a time, with a step bar that shows what is answered, skipped and still ahead.", "officialExample": null, "hasChildren": false, "cssVars": {"theme": {"color-warning": "var(--warning)"}, "light": {"warning": "oklch(0.666 0.179 58.318)"}, "dark": {"warning": "oklch(0.828 0.189 84.429)"}}, "css": {}, "source": "library/vendor/motif/ui/motif/question-card/index.tsx", "category": "agent", "exports": ["QuestionCard"], "interfaces": []};

@@ -1,0 +1,6 @@
+import * as React from 'react';
+import { ScrollArea as Primitive } from 'radix-ui';
+import { cn } from '../utils';
+export const ScrollArea=React.forwardRef<React.ElementRef<typeof Primitive.Root>,React.ComponentPropsWithoutRef<typeof Primitive.Root>>(({className,children,...props},ref)=><Primitive.Root ref={ref} className={cn('relative overflow-hidden',className)} {...props}><Primitive.Viewport className="size-full rounded-[inherit] outline-none focus-visible:ring-2 focus-visible:ring-ring">{children}</Primitive.Viewport><ScrollBar/><Primitive.Corner/></Primitive.Root>);
+export const ScrollBar=React.forwardRef<React.ElementRef<typeof Primitive.ScrollAreaScrollbar>,React.ComponentPropsWithoutRef<typeof Primitive.ScrollAreaScrollbar>>(({className,orientation='vertical',...props},ref)=><Primitive.ScrollAreaScrollbar ref={ref} orientation={orientation} className={cn('flex touch-none select-none p-px transition-colors',orientation==='vertical'?'h-full w-2.5 border-l border-l-transparent':'h-2.5 flex-col border-t border-t-transparent',className)} {...props}><Primitive.ScrollAreaThumb className="relative flex-1 rounded-full bg-border"/></Primitive.ScrollAreaScrollbar>);
+ScrollArea.displayName='ScrollArea';ScrollBar.displayName='ScrollBar';

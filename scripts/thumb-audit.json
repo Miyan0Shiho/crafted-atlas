@@ -1,0 +1,77 @@
+{
+  "total": 1100,
+  "crafted": 370,
+  "source": 730,
+  "webp_present": 1100,
+  "missing": [],
+  "flat": [
+    {
+      "id": "smoothui--textarea",
+      "std": 5.79
+    },
+    {
+      "id": "smoothui--morph-toggle",
+      "std": 4.1
+    },
+    {
+      "id": "reactbits--squish-switch",
+      "std": 7.77
+    },
+    {
+      "id": "kokonut--action-search-bar",
+      "std": 7.58
+    },
+    {
+      "id": "smoothui--otp-field",
+      "std": 6.7
+    },
+    {
+      "id": "motion-primitives--toolbar-dynamic",
+      "std": 5.01
+    },
+    {
+      "id": "smoothui--motion-loader",
+      "std": 6.51
+    },
+    {
+      "id": "smoothui--app-download-stack",
+      "std": 3.48
+    },
+    {
+      "id": "smoothui--kbd",
+      "std": 4.42
+    },
+    {
+      "id": "smoothui--footer-1",
+      "std": 4.98
+    },
+    {
+      "id": "reactbits--thought-line",
+      "std": 6.85
+    },
+    {
+      "id": "reactbits--voice-pill",
+      "std": 5.03
+    },
+    {
+      "id": "magicui--text-reveal",
+      "std": 2.3
+    },
+    {
+      "id": "smoothui--github-stars-animation",
+      "std": 5.33
+    },
+    {
+      "id": "magicui--icon-cloud",
+      "std": 6.8
+    },
+    {
+      "id": "reactbits--particles",
+      "std": 7.52
+    },
+    {
+      "id": "reactbits--galaxy",
+      "std": 5.47
+    }
+  ]
+}

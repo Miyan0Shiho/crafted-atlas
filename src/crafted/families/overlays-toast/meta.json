@@ -1,0 +1,48 @@
+{
+  "id": "overlays-toast",
+  "title": "通知",
+  "en": "Toast",
+  "category": "overlays",
+  "categoryTitle": "弹层",
+  "description": "短暂确认或撤销，出现和离开都要有位置。",
+  "behaviors": [
+    {
+      "key": "stack",
+      "label": "堆叠"
+    },
+    {
+      "key": "inline",
+      "label": "内联"
+    },
+    {
+      "key": "banner",
+      "label": "横幅"
+    },
+    {
+      "key": "progress",
+      "label": "进度"
+    },
+    {
+      "key": "undo",
+      "label": "撤销"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "通知",
+    "反馈"
+  ]
+}

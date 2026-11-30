@@ -1,0 +1,1927 @@
+{
+  "kokonut--bento-grid": {
+    "type": "CellProps",
+    "props": {
+      "item": {
+        "id": "sample-1",
+        "title": "设计探索",
+        "render": {
+          "$fixture": "callback"
+        }
+      },
+      "span": 40,
+      "narrow": false,
+      "lifted": false,
+      "dimmed": false,
+      "instructionsId": "设计探索",
+      "cellRef": {
+        "$fixture": "callback"
+      },
+      "gripRef": {
+        "$fixture": "callback"
+      },
+      "onPressStart": {
+        "$fixture": "callback"
+      },
+      "onGripPointerDown": {
+        "$fixture": "callback"
+      },
+      "onGripKeyDown": {
+        "$fixture": "callback"
+      },
+      "onGripBlur": {
+        "$fixture": "callback"
+      },
+      "onResizePointerDown": {
+        "$fixture": "callback"
+      },
+      "onResizeKeyDown": {
+        "$fixture": "callback"
+      },
+      "onHover": {
+        "$fixture": "callback"
+      },
+      "onFocusChange": {
+        "$fixture": "callback"
+      }
+    }
+  },
+  "kokonut--marker-text": {
+    "type": "MarkerTextProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "kokonut--shadow-text": {
+    "type": "ShadowTextProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "kokonut--spoiler-text": {
+    "type": "SpoilerProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "kokonut--stack-panel": {
+    "type": "StackPanelProps",
+    "props": {
+      "pages": {},
+      "root": "设计探索"
+    }
+  },
+  "kokonut--status-island": {
+    "type": "StatusIslandProps",
+    "props": {
+      "tasks": [
+        {
+          "id": "sample-1",
+          "label": "设计探索",
+          "status": "running"
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作",
+          "status": "running"
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨",
+          "status": "running"
+        }
+      ]
+    }
+  },
+  "smoothui--ai-approval": {
+    "type": "AIApprovalProps",
+    "props": {
+      "options": [
+        {
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ],
+      "question": "设计探索"
+    }
+  },
+  "smoothui--ai-artifact": {
+    "type": "AIArtifactProps",
+    "props": {
+      "title": "设计探索"
+    }
+  },
+  "smoothui--ai-citation": {
+    "type": "AICitationProps",
+    "props": {
+      "label": "设计探索",
+      "title": "设计探索",
+      "url": "/samples/landscape-1.svg"
+    }
+  },
+  "smoothui--ai-context-meter": {
+    "type": "AIContextMeterProps",
+    "props": {
+      "limit": 40,
+      "used": 40
+    }
+  },
+  "smoothui--ai-conversation": {
+    "type": "AIConversationProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--ai-diff": {
+    "type": "AIDiffProps",
+    "props": {
+      "lines": [
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "kind": null
+        },
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "kind": null
+        },
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "kind": null
+        }
+      ]
+    }
+  },
+  "smoothui--ai-message": {
+    "type": "AIMessageProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--ai-reasoning": {
+    "type": "AIReasoningProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--ai-response": {
+    "type": "AIResponseProps",
+    "props": {
+      "text": "设计探索"
+    }
+  },
+  "smoothui--ai-sources": {
+    "type": "AISourcesProps",
+    "props": {
+      "sources": [
+        {
+          "id": "sample-1",
+          "title": "设计探索",
+          "url": "/samples/landscape-1.svg"
+        },
+        {
+          "id": "sample-2",
+          "title": "原型制作",
+          "url": "/samples/landscape-1.svg"
+        },
+        {
+          "id": "sample-3",
+          "title": "细节打磨",
+          "url": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--ai-suggestions": {
+    "type": "AISuggestionsProps",
+    "props": {
+      "suggestions": [
+        {
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--ai-task-list": {
+    "type": "AITaskListProps",
+    "props": {
+      "tasks": [
+        {
+          "id": "sample-1",
+          "label": "设计探索",
+          "status": null
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作",
+          "status": null
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨",
+          "status": null
+        }
+      ]
+    }
+  },
+  "smoothui--ai-tool-call": {
+    "type": "AIToolCallProps",
+    "props": {
+      "name": "设计探索"
+    }
+  },
+  "smoothui--animated-avatar-group": {
+    "type": "AnimatedAvatarGroupProps",
+    "props": {
+      "avatars": [
+        {
+          "src": "/samples/landscape-1.svg",
+          "alt": "设计探索"
+        },
+        {
+          "src": "/samples/landscape-1.svg",
+          "alt": "原型制作"
+        },
+        {
+          "src": "/samples/landscape-1.svg",
+          "alt": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--animated-file-upload": {
+    "type": "AnimatedFileUploadProps",
+    "props": {
+      "onFilesSelected": {
+        "$fixture": "callback"
+      }
+    }
+  },
+  "smoothui--animated-list": {
+    "type": "AnimatedListProps",
+    "props": {
+      "items": [
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--animated-stepper": {
+    "type": "AnimatedStepperProps",
+    "props": {
+      "steps": [
+        {
+          "label": "设计探索"
+        },
+        {
+          "label": "原型制作"
+        },
+        {
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--aperture-blur-transition": {
+    "type": "ApertureBlurTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--apple-invites": {
+    "type": "AppleInvitesProps",
+    "props": {
+      "events": [
+        {
+          "id": 40,
+          "location": "设计探索"
+        },
+        {
+          "id": 40,
+          "location": "原型制作"
+        },
+        {
+          "id": 40,
+          "location": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--ascii-render": {
+    "type": "AsciiRenderProps",
+    "props": {
+      "alt": "设计探索",
+      "source": {
+        "src": "/samples/landscape-1.svg",
+        "type": "image"
+      }
+    }
+  },
+  "smoothui--auth-form": {
+    "type": "AuthFormProps",
+    "props": {
+      "mode": "sign-in"
+    }
+  },
+  "smoothui--blur-out-up": {
+    "type": "BlurOutUpProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--book": {
+    "type": "BookProps",
+    "props": {
+      "title": "设计探索"
+    }
+  },
+  "smoothui--bottom-up-letters": {
+    "type": "BottomUpLettersProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--breadcrumb": {
+    "type": "BreadcrumbProps",
+    "props": {
+      "items": [
+        {
+          "label": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        },
+        {
+          "label": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        },
+        {
+          "label": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        }
+      ]
+    }
+  },
+  "smoothui--card-swipe-deck": {
+    "type": "CardSwipeDeckProps",
+    "props": {
+      "items": [
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--chroma-blur-transition": {
+    "type": "ChromaBlurTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--clip-corners-button": {
+    "type": "ClipCornersButtonProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--code-block": {
+    "type": "CodeBlockProps",
+    "props": {
+      "code": "设计探索"
+    }
+  },
+  "smoothui--context-menu": {
+    "type": "ContextMenuProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "items": [
+        {
+          "key": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "key": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "key": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--country-picker": {
+    "type": "CountryPickerProps",
+    "props": {
+      "countries": [
+        {
+          "code": "设计探索",
+          "name": "设计探索"
+        },
+        {
+          "code": "原型制作",
+          "name": "原型制作"
+        },
+        {
+          "code": "细节打磨",
+          "name": "细节打磨"
+        }
+      ],
+      "onOpenChange": {
+        "$fixture": "callback"
+      },
+      "onValueChange": {
+        "$fixture": "callback"
+      },
+      "open": true
+    }
+  },
+  "smoothui--coverflow-carousel": {
+    "type": "CoverflowCarouselProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1"
+        },
+        {
+          "id": "sample-2"
+        },
+        {
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--cursor-follow": {
+    "type": "CursorFollowProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--cursor-image-trail": {
+    "type": "CursorImageTrailProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "images": [
+        {
+          "alt": "设计探索",
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "原型制作",
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "细节打磨",
+          "src": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--depth-parallax-words": {
+    "type": "DepthParallaxWordsProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--dither-chart": {
+    "type": "DitherChartProps",
+    "props": {
+      "data": [
+        {
+          "points": [
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            }
+          ]
+        },
+        {
+          "points": [
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            }
+          ]
+        },
+        {
+          "points": [
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            },
+            {
+              "value": 40
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "smoothui--dither-image": {
+    "type": "DitherImageProps",
+    "props": {
+      "alt": "设计探索",
+      "src": "/samples/landscape-1.svg"
+    }
+  },
+  "smoothui--dock": {
+    "type": "DockProps",
+    "props": {
+      "items": [
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--dot-morph-button": {
+    "type": "DotMorphButtonProps",
+    "props": {
+      "label": "设计探索"
+    }
+  },
+  "smoothui--dropdown-menu": {
+    "type": "DropdownMenuProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "items": [
+        {
+          "key": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "key": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "key": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--emboss-surface": {
+    "type": "EmbossSurfaceProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--emoji-reaction": {
+    "type": "EmojiReactionProps",
+    "props": {
+      "reactions": [
+        {
+          "emoji": "设计探索",
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "emoji": "原型制作",
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "emoji": "细节打磨",
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--empty": {
+    "type": "EmptyProps",
+    "props": {
+      "title": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--expandable-cards": {
+    "type": "ExpandableCardsProps",
+    "props": {
+      "cards": [
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": 40,
+          "image": "/samples/landscape-1.svg",
+          "title": "设计探索"
+        },
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": 40,
+          "image": "/samples/landscape-1.svg",
+          "title": "原型制作"
+        },
+        {
+          "content": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": 40,
+          "image": "/samples/landscape-1.svg",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--expandable-navbar": {
+    "type": "ExpandableNavbarProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1",
+          "label": "设计探索",
+          "panel": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作",
+          "panel": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨",
+          "panel": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          }
+        }
+      ]
+    }
+  },
+  "smoothui--fade-through": {
+    "type": "FadeThroughProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--favicon-search": {
+    "type": "FaviconSearchProps",
+    "props": {
+      "results": [
+        {
+          "id": "sample-1",
+          "title": "设计探索",
+          "url": "/samples/landscape-1.svg"
+        },
+        {
+          "id": "sample-2",
+          "title": "原型制作",
+          "url": "/samples/landscape-1.svg"
+        },
+        {
+          "id": "sample-3",
+          "title": "细节打磨",
+          "url": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--file-tree": {
+    "type": "FileTreeProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1",
+          "name": "设计探索",
+          "type": "file"
+        },
+        {
+          "id": "sample-2",
+          "name": "原型制作",
+          "type": "file"
+        },
+        {
+          "id": "sample-3",
+          "name": "细节打磨",
+          "type": "file"
+        }
+      ]
+    }
+  },
+  "smoothui--float-input": {
+    "type": "FloatInputProps",
+    "props": {
+      "label": "设计探索"
+    }
+  },
+  "smoothui--floating-navbar": {
+    "type": "FloatingNavbarProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--focus-blur-resolve": {
+    "type": "FocusBlurResolveProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--folder-reveal": {
+    "type": "FolderRevealProps",
+    "props": {
+      "items": [
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--form": {
+    "type": "FormProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--glass-card": {
+    "type": "GlassCardProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--glow-hover-card": {
+    "type": "GlowHoverProps",
+    "props": {
+      "items": [
+        {
+          "element": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1"
+        },
+        {
+          "element": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2"
+        },
+        {
+          "element": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--gooey-filter": {
+    "type": "GooeyFilterProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--gooey-popover": {
+    "type": "GooeyPopoverProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--gravity-letters": {
+    "type": "GravityLettersProps",
+    "props": {
+      "text": "设计探索"
+    }
+  },
+  "smoothui--holographic-foil": {
+    "type": "HolographicFoilProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--hover-expand": {
+    "type": "HoverExpandProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1",
+          "title": "设计探索"
+        },
+        {
+          "id": "sample-2",
+          "title": "原型制作"
+        },
+        {
+          "id": "sample-3",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--hover-image-list": {
+    "type": "HoverImageListProps",
+    "props": {
+      "items": [
+        {
+          "alt": "设计探索",
+          "id": "sample-1",
+          "image": "/samples/landscape-1.svg",
+          "title": "设计探索"
+        },
+        {
+          "alt": "原型制作",
+          "id": "sample-2",
+          "image": "/samples/landscape-1.svg",
+          "title": "原型制作"
+        },
+        {
+          "alt": "细节打磨",
+          "id": "sample-3",
+          "image": "/samples/landscape-1.svg",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--image-metadata-preview": {
+    "type": "ImageMetadataPreviewProps",
+    "props": {
+      "imageSrc": "/samples/landscape-1.svg",
+      "metadata": {
+        "by": "设计探索",
+        "created": "设计探索",
+        "source": "设计探索",
+        "updated": "2026-11-20"
+      }
+    }
+  },
+  "smoothui--infinite-slider": {
+    "type": "InfiniteSliderProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--inline-testimonials": {
+    "type": "InlineTestimonialsProps",
+    "props": {
+      "testimonials": [
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "id": "sample-1",
+          "name": "设计探索",
+          "quote": "设计探索",
+          "role": "设计探索"
+        },
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "id": "sample-2",
+          "name": "原型制作",
+          "quote": "原型制作",
+          "role": "原型制作"
+        },
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "id": "sample-3",
+          "name": "细节打磨",
+          "quote": "细节打磨",
+          "role": "细节打磨"
+        }
+      ],
+      "text": "设计探索"
+    }
+  },
+  "smoothui--interactive-image-selector": {
+    "type": "InteractiveImageSelectorProps",
+    "props": {
+      "images": [
+        {
+          "id": 40,
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "id": 40,
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "id": 40,
+          "src": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--job-listing-component": {
+    "type": "JobListingComponentProps",
+    "props": {
+      "jobs": [
+        {
+          "company": "设计探索",
+          "job_description": "这是一段用于体验组件排版与交互的示例内容。",
+          "job_time": "2026-11-20",
+          "location": "设计探索",
+          "logo": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "remote": "设计探索",
+          "salary": "设计探索",
+          "title": "设计探索"
+        },
+        {
+          "company": "原型制作",
+          "job_description": "这是一段用于体验组件排版与交互的示例内容。",
+          "job_time": "2026-11-20",
+          "location": "原型制作",
+          "logo": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "remote": "原型制作",
+          "salary": "原型制作",
+          "title": "原型制作"
+        },
+        {
+          "company": "细节打磨",
+          "job_description": "这是一段用于体验组件排版与交互的示例内容。",
+          "job_time": "2026-11-20",
+          "location": "细节打磨",
+          "logo": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "remote": "细节打磨",
+          "salary": "细节打磨",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--kinetic-center-build": {
+    "type": "KineticCenterBuildProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--kinetic-type-scroll": {
+    "type": "KineticTypeScrollProps",
+    "props": {
+      "words": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--logo-cloud-4": {
+    "type": "LogoItemProps",
+    "props": {
+      "isHoverDevice": false,
+      "logo": {
+        "name": "设计探索",
+        "logo": {
+          "$fixture": "node",
+          "text": "让灵感，动起来。"
+        }
+      },
+      "shouldReduceMotion": false
+    }
+  },
+  "smoothui--mac-terminal": {
+    "type": "MacTerminalProps",
+    "props": {
+      "lines": [
+        {
+          "id": "sample-1",
+          "text": "设计探索",
+          "type": "command"
+        },
+        {
+          "id": "sample-2",
+          "text": "原型制作",
+          "type": "command"
+        },
+        {
+          "id": "sample-3",
+          "text": "细节打磨",
+          "type": "command"
+        }
+      ]
+    }
+  },
+  "smoothui--meter": {
+    "type": "MeterProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--micro-scale-fade": {
+    "type": "MicroScaleFadeProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--morph-icon": {
+    "type": "MorphIconProps",
+    "props": {
+      "variant": null
+    }
+  },
+  "smoothui--orbital-image-wheel": {
+    "type": "OrbitalImageWheelProps",
+    "props": {
+      "items": [
+        {
+          "alt": "设计探索",
+          "id": "sample-1",
+          "image": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "原型制作",
+          "id": "sample-2",
+          "image": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "细节打磨",
+          "id": "sample-3",
+          "image": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--organic-merge-transition": {
+    "type": "OrganicMergeTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--pagination": {
+    "type": "PaginationProps",
+    "props": {
+      "page": 40,
+      "totalPages": 5,
+      "onPageChange": {
+        "$fixture": "callback"
+      }
+    }
+  },
+  "smoothui--parallax-layers": {
+    "type": "ParallaxLayersProps",
+    "props": {
+      "layers": [
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "depth": 40,
+          "id": "sample-1"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "depth": 40,
+          "id": "sample-2"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "depth": 40,
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--per-character-rise": {
+    "type": "PerCharacterRiseProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--per-word-crossfade": {
+    "type": "PerWordCrossfadeProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--photo-stack": {
+    "type": "PhotoStackProps",
+    "props": {
+      "photos": [
+        {
+          "alt": "设计探索",
+          "id": "sample-1",
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "原型制作",
+          "id": "sample-2",
+          "src": "/samples/landscape-1.svg"
+        },
+        {
+          "alt": "细节打磨",
+          "id": "sample-3",
+          "src": "/samples/landscape-1.svg"
+        }
+      ]
+    }
+  },
+  "smoothui--phototab": {
+    "type": "PhototabProps",
+    "props": {
+      "tabs": [
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "image": "/samples/landscape-1.svg",
+          "name": "设计探索"
+        },
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "image": "/samples/landscape-1.svg",
+          "name": "原型制作"
+        },
+        {
+          "icon": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "image": "/samples/landscape-1.svg",
+          "name": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--pinned-list": {
+    "type": "PinnedListProps",
+    "props": {
+      "items": [
+        {
+          "id": "sample-1",
+          "title": "设计探索"
+        },
+        {
+          "id": "sample-2",
+          "title": "原型制作"
+        },
+        {
+          "id": "sample-3",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--price-flow": {
+    "type": "PriceFlowProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--pricing-1": {
+    "type": "PriceFlowProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--pricing-2": {
+    "type": "PriceFlowProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--pricing-3": {
+    "type": "PriceFlowProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--prism-sweep-transition": {
+    "type": "PrismSweepTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--product-card": {
+    "type": "ProductCardProps",
+    "props": {
+      "image": "/samples/landscape-1.svg",
+      "price": 40,
+      "title": "设计探索"
+    }
+  },
+  "smoothui--progress": {
+    "type": "ProgressProps",
+    "props": {
+      "value": 40
+    }
+  },
+  "smoothui--radial-circles-transition": {
+    "type": "RadialCirclesTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--ransom-note": {
+    "type": "RansomNoteProps",
+    "props": {
+      "text": "设计探索"
+    }
+  },
+  "smoothui--reveal-text": {
+    "type": "RevealTextProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--reviews-carousel": {
+    "type": "ReviewsCarouselProps",
+    "props": {
+      "reviews": [
+        {
+          "author": "设计探索",
+          "body": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": "sample-1",
+          "title": "设计探索"
+        },
+        {
+          "author": "原型制作",
+          "body": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": "sample-2",
+          "title": "原型制作"
+        },
+        {
+          "author": "细节打磨",
+          "body": "这是一段用于体验组件排版与交互的示例内容。",
+          "id": "sample-3",
+          "title": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--rich-popover": {
+    "type": "RichTooltipProps",
+    "props": {
+      "title": "设计探索",
+      "trigger": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--rolling-text": {
+    "type": "RollingTextProps",
+    "props": {
+      "text": "设计探索"
+    }
+  },
+  "smoothui--scale-down-fade": {
+    "type": "ScaleDownFadeProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--scramble-hover": {
+    "type": "ScrambleHoverProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--scroll-image-reveal": {
+    "type": "ScrollImageRevealProps",
+    "props": {
+      "alt": "设计探索",
+      "src": "/samples/landscape-1.svg"
+    }
+  },
+  "smoothui--scroll-reveal-paragraph": {
+    "type": "ScrollRevealParagraphProps",
+    "props": {
+      "paragraph": "设计探索"
+    }
+  },
+  "smoothui--scrollable-card-stack": {
+    "type": "ScrollableCardStackProps",
+    "props": {
+      "items": [
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "handle": "设计探索",
+          "href": "#sample",
+          "id": "sample-1",
+          "image": "/samples/landscape-1.svg",
+          "name": "设计探索"
+        },
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "handle": "原型制作",
+          "href": "#sample",
+          "id": "sample-2",
+          "image": "/samples/landscape-1.svg",
+          "name": "原型制作"
+        },
+        {
+          "avatar": "/samples/landscape-1.svg",
+          "handle": "细节打磨",
+          "href": "#sample",
+          "id": "sample-3",
+          "image": "/samples/landscape-1.svg",
+          "name": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--sdf-blob-transition": {
+    "type": "SdfBlobTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--sdf-circle-transition": {
+    "type": "SdfCircleTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-circle-transition": {
+    "type": "ShaderRevealCircleTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-luma-transition": {
+    "type": "ShaderRevealLumaTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-noise-transition": {
+    "type": "ShaderRevealNoiseTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-planetary-transition": {
+    "type": "ShaderRevealPlanetaryTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-push-transition": {
+    "type": "ShaderRevealPushTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-stripes-transition": {
+    "type": "ShaderRevealStripesTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-transition": {
+    "type": "ShaderRevealTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-wipe-transition": {
+    "type": "ShaderRevealWipeTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shader-reveal-zoom-transition": {
+    "type": "ShaderRevealZoomTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--shared-axis-x": {
+    "type": "SharedAxisXProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--shared-axis-y": {
+    "type": "SharedAxisYProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--shared-axis-z": {
+    "type": "SharedAxisZProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--shimmer-sweep": {
+    "type": "ShimmerSweepProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--shine-text": {
+    "type": "ShineTextProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--short-slide-down": {
+    "type": "ShortSlideDownProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--short-slide-right": {
+    "type": "ShortSlideRightProps",
+    "props": {
+      "phrases": [
+        "设计探索",
+        "原型制作",
+        "细节打磨"
+      ]
+    }
+  },
+  "smoothui--social-hover-card": {
+    "type": "SocialHoverCardProps",
+    "props": {
+      "profile": {
+        "avatar": "/samples/landscape-1.svg",
+        "handle": "设计探索",
+        "id": "sample-1",
+        "name": "设计探索"
+      }
+    }
+  },
+  "smoothui--soft-blur-in": {
+    "type": "SoftBlurInProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--spring-scale-in": {
+    "type": "SpringScaleInProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--stagger-from-center": {
+    "type": "StaggerFromCenterProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--stagger-from-edges": {
+    "type": "StaggerFromEdgesProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--svg-clip-mask": {
+    "type": "SvgClipMaskProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--swap-panel": {
+    "type": "SwapPanelProps",
+    "props": {
+      "amount": "设计探索",
+      "from": {
+        "name": "设计探索",
+        "symbol": "设计探索"
+      },
+      "onAmountChange": {
+        "$fixture": "callback"
+      },
+      "onFlip": {
+        "$fixture": "callback"
+      },
+      "onSubmit": {
+        "$fixture": "callback"
+      },
+      "status": "idle",
+      "to": {
+        "name": "设计探索",
+        "symbol": "设计探索"
+      }
+    }
+  },
+  "smoothui--switchboard-card": {
+    "type": "SwitchboardCardProps",
+    "props": {
+      "subtitle": "这是一段用于体验组件排版与交互的示例内容。",
+      "title": "设计探索"
+    }
+  },
+  "smoothui--text-morph": {
+    "type": "TextMorphProps",
+    "props": {
+      "text": "设计探索"
+    }
+  },
+  "smoothui--tilt-card": {
+    "type": "TiltCardProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--time-machine-stack": {
+    "type": "TimeMachineStackProps",
+    "props": {
+      "items": [
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-1"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-2"
+        },
+        {
+          "content": {
+            "$fixture": "node",
+            "text": "让灵感，动起来。"
+          },
+          "id": "sample-3"
+        }
+      ]
+    }
+  },
+  "smoothui--tooltip": {
+    "type": "TooltipProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "content": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      }
+    }
+  },
+  "smoothui--top-down-letters": {
+    "type": "TopDownLettersProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--typewriter-text": {
+    "type": "TypewriterTextProps",
+    "props": {
+      "children": "设计探索"
+    }
+  },
+  "smoothui--user-account-avatar": {
+    "type": "UserAccountAvatarProps",
+    "props": {
+      "user": {
+        "avatar": "/samples/landscape-1.svg",
+        "email": "设计探索",
+        "name": "设计探索"
+      }
+    }
+  },
+  "smoothui--vector-editor-toolbar": {
+    "type": "VectorEditorToolbarProps",
+    "props": {
+      "tools": [
+        {},
+        {},
+        {}
+      ]
+    }
+  },
+  "smoothui--video-ambient": {
+    "type": "VideoAmbientProps",
+    "props": {
+      "alt": "设计探索",
+      "src": "/samples/landscape-1.svg"
+    }
+  },
+  "smoothui--video-modal": {
+    "type": "VideoModalProps",
+    "props": {
+      "src": "/samples/landscape-1.svg",
+      "title": "设计探索"
+    }
+  },
+  "smoothui--wallet-card": {
+    "type": "WalletCardProps",
+    "props": {
+      "accounts": [
+        {
+          "balance": 40,
+          "currency": "USD",
+          "id": "sample-1",
+          "label": "设计探索"
+        },
+        {
+          "balance": 40,
+          "currency": "USD",
+          "id": "sample-2",
+          "label": "原型制作"
+        },
+        {
+          "balance": 40,
+          "currency": "USD",
+          "id": "sample-3",
+          "label": "细节打磨"
+        }
+      ]
+    }
+  },
+  "smoothui--warped-circle-transition": {
+    "type": "WarpedCircleTransitionProps",
+    "props": {
+      "children": {
+        "$fixture": "node",
+        "text": "让灵感，动起来。"
+      },
+      "transitionKey": "sample-1"
+    }
+  },
+  "smoothui--wave-text": {
+    "type": "WaveTextProps",
+    "props": {
+      "children": "设计探索"
+    }
+  }
+}

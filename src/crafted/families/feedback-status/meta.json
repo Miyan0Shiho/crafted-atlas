@@ -1,0 +1,48 @@
+{
+  "id": "feedback-status",
+  "title": "状态",
+  "en": "Status",
+  "category": "feedback",
+  "categoryTitle": "反馈",
+  "description": "在线、离线、处理中、失败：状态要一眼可辨。",
+  "behaviors": [
+    {
+      "key": "badge",
+      "label": "徽标"
+    },
+    {
+      "key": "dot",
+      "label": "点"
+    },
+    {
+      "key": "banner",
+      "label": "横幅"
+    },
+    {
+      "key": "timeline",
+      "label": "时间线"
+    },
+    {
+      "key": "pulse",
+      "label": "脉冲"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "状态",
+    "反馈"
+  ]
+}

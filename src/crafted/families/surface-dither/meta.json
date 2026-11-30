@@ -1,0 +1,48 @@
+{
+  "id": "surface-dither",
+  "title": "抖动场",
+  "en": "Dither Field",
+  "category": "surface",
+  "categoryTitle": "表面",
+  "description": "用有限的黑白点表达连续灰度和图像。",
+  "behaviors": [
+    {
+      "key": "image",
+      "label": "图像"
+    },
+    {
+      "key": "type",
+      "label": "字体"
+    },
+    {
+      "key": "threshold",
+      "label": "阈值"
+    },
+    {
+      "key": "palette",
+      "label": "调色板"
+    },
+    {
+      "key": "animate",
+      "label": "动画"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "dither",
+      "label": "网点",
+      "en": "Dither",
+      "note": "黑白网点，像被印刷机压过。"
+    }
+  ],
+  "tags": [
+    "表面",
+    "网点"
+  ]
+}

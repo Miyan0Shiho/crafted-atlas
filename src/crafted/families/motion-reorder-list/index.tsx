@@ -1,0 +1,18 @@
+import { useRef, useState } from 'react';
+import { motion } from 'motion/react';
+import type { CraftedProps } from '../../types';
+import s from './index.module.css';
+const initial=['采集灵感','梳理结构','打磨细节','交付作品'];
+const notes:Record<string,string>={drag:'拖住左侧手柄，放到新的位置。',spring:'点击置顶，让其余条目弹性让位。',keyboard:'聚焦手柄，用 ↑ ↓ 调整；Home / End 移至首尾。',crossfade:'选择反转顺序，旧位置淡出，新位置显现。',physics:'拖动后松手，按释放方向轻推一格。'};
+export default function Reorder({variant,reduced}:CraftedProps){
+ const [items,setItems]=useState(initial);const [held,setHeld]=useState<string|null>(null);const [notice,setNotice]=useState('顺序由你决定');const [revision,setRevision]=useState(0);
+ const list=useRef<HTMLOListElement>(null);const drag=useRef({start:0,last:0,delta:0});const snapshot=useRef(initial);
+ function move(item:string,target:number){setItems(current=>{const from=current.indexOf(item);const to=Math.max(0,Math.min(current.length-1,target));if(from===to)return current;const next=current.filter(x=>x!==item);next.splice(to,0,item);return next;});setNotice(`${item}的位置已调整`);}
+ const spring=variant==='spring'||variant==='physics';
+ return <section className={s.root} data-variant={variant}><header><div><span>工作台 / 今日次序</span><h2>先做哪一件？</h2></div><span className={s.count}>04</span></header>
+ <ol ref={list} className={s.list} onPointerMove={e=>{if(!held||!e.currentTarget.hasPointerCapture(e.pointerId))return;drag.current.delta=e.clientY-drag.current.last;drag.current.last=e.clientY;const rect=list.current?.getBoundingClientRect();if(rect)move(held,Math.floor((e.clientY-rect.top)/(rect.height/items.length)));}} onPointerUp={e=>{if(!held)return;if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);if(variant==='physics'&&Math.abs(drag.current.delta)>4)move(held,items.indexOf(held)+Math.sign(drag.current.delta));setHeld(null);}} onPointerCancel={()=>{setItems(snapshot.current);setHeld(null);setNotice('已取消拖动');}}>{items.map((item,index)=><motion.li key={variant==='crossfade'?`${item}-${revision}`:item} layout={!reduced&&variant!=='crossfade'} initial={variant==='crossfade'&&!reduced?{opacity:0}:false} animate={{opacity:1,scale:held===item&&!reduced?1.025:1,rotate:variant==='physics'&&held===item&&!reduced?1:0}} transition={reduced?{duration:0}:spring?{type:'spring',stiffness:variant==='physics'?250:400,damping:variant==='physics'?16:28}:{duration:.22}} className={held===item?s.held:''}>
+ <button className={s.handle} aria-label={`${item}，第${index+1}项；方向键调整顺序`} onPointerDown={e=>{snapshot.current=items;drag.current={start:e.clientY,last:e.clientY,delta:0};setHeld(item);list.current?.setPointerCapture(e.pointerId);}} onKeyDown={e=>{const target=e.key==='ArrowUp'?index-1:e.key==='ArrowDown'?index+1:e.key==='Home'?0:e.key==='End'?items.length-1:null;if(target!==null){e.preventDefault();move(item,target);}if(e.key==='Escape'){setItems(snapshot.current);setHeld(null);setNotice('已恢复拖动前次序');}}}>⠿</button>
+ <span className={s.number}>{String(index+1).padStart(2,'0')}</span><div className={s.title}>{item}<small>{['找到值得留下的东西','让想法获得骨架','把粗糙留在昨天','让每一处都能被使用'][initial.indexOf(item)]}</small></div>
+ <button className={s.up} aria-label={`将${item}${variant==='spring'?'置顶':'上移'}`} disabled={index===0} onClick={()=>move(item,variant==='spring'?0:index-1)}>{variant==='spring'?'置顶':'↑'}</button></motion.li>)}</ol>
+ <footer><p>{notes[variant]}</p><button onClick={()=>{if(variant==='crossfade'){setItems([...items].reverse());setRevision(revision+1);setNotice('次序已反转');}else{setItems(initial);setNotice('已恢复最初顺序');}}}>{variant==='crossfade'?'反转次序 ⇅':'恢复次序 ↺'}</button></footer><div className={s.status} role="status">{notice}</div></section>;
+}

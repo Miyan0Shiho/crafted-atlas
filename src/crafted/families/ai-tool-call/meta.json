@@ -1,0 +1,48 @@
+{
+  "id": "ai-tool-call",
+  "title": "工具调用",
+  "en": "Tool Call",
+  "category": "ai",
+  "categoryTitle": "AI 界面",
+  "description": "把一次工具调用展开成可读的过程，而不是黑箱。",
+  "behaviors": [
+    {
+      "key": "card",
+      "label": "卡片"
+    },
+    {
+      "key": "timeline",
+      "label": "时间线"
+    },
+    {
+      "key": "diff",
+      "label": "差异"
+    },
+    {
+      "key": "approval",
+      "label": "审批"
+    },
+    {
+      "key": "error",
+      "label": "错误"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "AI",
+    "工具"
+  ]
+}

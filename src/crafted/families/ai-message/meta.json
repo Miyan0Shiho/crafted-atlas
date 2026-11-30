@@ -1,0 +1,48 @@
+{
+  "id": "ai-message",
+  "title": "消息",
+  "en": "Message",
+  "category": "ai",
+  "categoryTitle": "AI 界面",
+  "description": "用户与助手的消息，在同一个时间线上保持不同身份。",
+  "behaviors": [
+    {
+      "key": "user",
+      "label": "用户"
+    },
+    {
+      "key": "assistant",
+      "label": "助手"
+    },
+    {
+      "key": "streaming",
+      "label": "流式"
+    },
+    {
+      "key": "error",
+      "label": "错误"
+    },
+    {
+      "key": "edit",
+      "label": "编辑"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "AI",
+    "对话"
+  ]
+}

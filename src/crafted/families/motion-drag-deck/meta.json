@@ -1,0 +1,48 @@
+{
+  "id": "motion-drag-deck",
+  "title": "拖拽牌",
+  "en": "Drag Deck",
+  "category": "motion",
+  "categoryTitle": "动效",
+  "description": "一叠可拖走的卡片：方向、阈值和回弹。",
+  "behaviors": [
+    {
+      "key": "swipe",
+      "label": "滑动"
+    },
+    {
+      "key": "stack",
+      "label": "堆叠"
+    },
+    {
+      "key": "rotate",
+      "label": "旋转"
+    },
+    {
+      "key": "physics",
+      "label": "物理"
+    },
+    {
+      "key": "dismiss",
+      "label": "关闭"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "clay",
+      "label": "陶土",
+      "en": "Clay",
+      "note": "陶土红与米白，柔和但仍有边界。"
+    }
+  ],
+  "tags": [
+    "动效",
+    "拖拽"
+  ]
+}

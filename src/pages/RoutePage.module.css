@@ -1,0 +1,51 @@
+.intro { padding: clamp(46px, 7vw, 90px) 0 clamp(34px, 5vw, 56px); }
+.introTop { display: flex; justify-content: space-between; gap: 20px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.introGrid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: clamp(30px, 7vw, 100px); align-items: end; padding-top: clamp(28px, 4vw, 54px); }
+.title { font-family: var(--font-display); font-size: clamp(48px, 6.4vw, 104px); font-weight: 400; line-height: 0.84; letter-spacing: -0.06em; }
+.title span { color: var(--signal); }
+.introCopy { max-width: 40ch; padding-bottom: 8px; }
+.introCopy p { font-size: 12px; line-height: 1.95; color: var(--ink-2); }
+.introMeta { margin-top: 16px; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+.routeNav { position: sticky; top: var(--header-h); z-index: 12; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(14px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.routeNav > div { display: flex; align-items: stretch; overflow-x: auto; scrollbar-width: none; }
+.routeNav > div::-webkit-scrollbar { display: none; }
+.routeNav a { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-right: 1px solid var(--line); white-space: nowrap; flex: 0 0 auto; }
+.routeNav a:first-child { border-left: 1px solid var(--line); }
+.routeNav b { font-family: var(--font-mono); font-size: 8px; font-weight: 400; color: var(--signal); }
+.routeNav span { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.05em; color: var(--muted); }
+.routeNav a:hover { background: var(--ink); }
+.routeNav a:hover span { color: var(--paper); }
+.study { padding-block: clamp(48px, 7vw, 84px); border-top: 1px solid var(--line); }
+.study:first-child { border-top: 0; }
+.studyGrid { display: grid; grid-template-columns: 0.72fr 1.28fr; gap: clamp(30px, 6vw, 90px); align-items: center; }
+.reverse .studyGrid { grid-template-columns: 1.28fr 0.72fr; }
+.reverse .text { order: 2; }
+.reverse .demo { order: 1; }
+.studyMeta { display: flex; gap: 14px; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.studyMeta span:first-child { color: var(--signal); }
+.text h2 { margin-top: 16px; font-family: var(--font-display); font-size: clamp(38px, 4.6vw, 72px); font-weight: 400; line-height: 0.9; letter-spacing: -0.045em; }
+.en { margin-top: 10px; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.note { margin-top: 20px; max-width: 34ch; font-size: 12px; line-height: 1.9; color: var(--ink-2); }
+.instruction { display: flex; flex-direction: column; gap: 5px; margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line); }
+.instruction span { font-family: var(--font-mono); font-size: 7px; letter-spacing: 0.12em; color: var(--muted); text-transform: uppercase; }
+.instruction b { font-family: var(--font-mono); font-size: 9px; font-weight: 400; letter-spacing: 0.04em; color: var(--ink); }
+.text .link-arrow { margin-top: 26px; color: var(--ink); }
+.demo { border: 1px solid var(--ink); background: var(--void); }
+.demoBar, .demoFoot { display: flex; justify-content: space-between; gap: 16px; padding: 8px 10px; background: var(--paper); color: var(--muted); font-family: var(--font-mono); font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; }
+.demoBar { border-bottom: 1px solid var(--ink); }
+.demoFoot { border-top: 1px solid var(--ink); }
+.demo > div > div { min-height: clamp(380px, 52vh, 580px) !important; }
+.outro { padding-block: clamp(70px, 10vw, 130px); border-top: 1px solid var(--line); background: var(--paper-2); }
+.outro h2 { margin: 20px 0 30px; font-family: var(--font-display); font-size: clamp(46px, 7vw, 108px); font-weight: 400; line-height: 0.88; letter-spacing: -0.05em; }
+@media (max-width: 1000px) {
+  .introGrid { grid-template-columns: 1fr; }
+  .studyGrid, .reverse .studyGrid { grid-template-columns: 1fr; }
+  .reverse .text, .reverse .demo { order: initial; }
+  .text { max-width: 560px; }
+}
+@media (max-width: 760px) {
+  .introTop .eyebrow:last-child { display: none; }
+  .title { font-size: clamp(58px, 16vw, 110px); }
+  .study { padding-block: 40px; }
+  .demo > div > div { min-height: 360px !important; }
+}

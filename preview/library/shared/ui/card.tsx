@@ -1,0 +1,10 @@
+import * as React from 'react';
+import { cn } from '../utils';
+export const Card = React.forwardRef<HTMLDivElement, React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} data-slot="card" className={cn('rounded-xl border bg-card text-card-foreground shadow-sm',className)} {...props}/>);
+export const CardHeader = React.forwardRef<HTMLDivElement, React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} data-slot="card-header" className={cn('grid auto-rows-min grid-rows-[auto_auto] items-start gap-1.5 p-6 has-data-[slot=card-action]:grid-cols-[1fr_auto]',className)} {...props}/>);
+export const CardTitle = React.forwardRef<HTMLHeadingElement, React.ComponentProps<'h3'>>(({className,...props},ref)=><h3 ref={ref} data-slot="card-title" className={cn('font-semibold leading-none tracking-tight',className)} {...props}/>);
+export const CardDescription = React.forwardRef<HTMLParagraphElement, React.ComponentProps<'p'>>(({className,...props},ref)=><p ref={ref} data-slot="card-description" className={cn('text-sm text-muted-foreground',className)} {...props}/>);
+export const CardAction = React.forwardRef<HTMLDivElement, React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} data-slot="card-action" className={cn('col-start-2 row-span-2 row-start-1 self-start justify-self-end',className)} {...props}/>);
+export const CardContent = React.forwardRef<HTMLDivElement, React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} data-slot="card-content" className={cn('p-6 pt-0',className)} {...props}/>);
+export const CardFooter = React.forwardRef<HTMLDivElement, React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} data-slot="card-footer" className={cn('flex items-center p-6 pt-0',className)} {...props}/>);
+Card.displayName='Card'; CardHeader.displayName='CardHeader'; CardTitle.displayName='CardTitle'; CardDescription.displayName='CardDescription'; CardAction.displayName='CardAction'; CardContent.displayName='CardContent'; CardFooter.displayName='CardFooter';

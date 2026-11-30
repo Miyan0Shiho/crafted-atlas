@@ -1,0 +1,48 @@
+{
+  "id": "ai-thinking",
+  "title": "思考",
+  "en": "Thinking",
+  "category": "ai",
+  "categoryTitle": "AI 界面",
+  "description": "等待模型回答时，过程本身也可以被设计。",
+  "behaviors": [
+    {
+      "key": "dots",
+      "label": "点"
+    },
+    {
+      "key": "steps",
+      "label": "步骤"
+    },
+    {
+      "key": "trace",
+      "label": "轨迹"
+    },
+    {
+      "key": "collapse",
+      "label": "收起"
+    },
+    {
+      "key": "pulse",
+      "label": "脉冲"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "AI",
+    "状态"
+  ]
+}

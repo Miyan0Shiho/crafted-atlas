@@ -1,0 +1,12 @@
+import { chromium } from '@playwright/test';
+const [url, out, w = '1440', h = '900', full = '0'] = process.argv.slice(2);
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await browser.newPage({ viewport: { width: Number(w), height: Number(h) }, deviceScaleFactor: 1 });
+page.on('pageerror', (e) => console.log('pageerror:', e.message));
+page.on('console', (m) => { if (m.type() === 'error') console.log('console error:', m.text()); });
+await page.goto(url, { waitUntil: 'networkidle' });
+await page.waitForTimeout(2200);
+const size = await page.evaluate(() => ({ w: document.documentElement.scrollWidth, h: document.documentElement.scrollHeight, iw: innerWidth }));
+console.log('page', JSON.stringify(size), 'overflow', size.w > size.iw);
+await page.screenshot({ path: out, fullPage: full === '1' });
+await browser.close();

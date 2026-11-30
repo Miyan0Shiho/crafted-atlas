@@ -1,0 +1,48 @@
+{
+  "id": "navigation-tabs",
+  "title": "标签页",
+  "en": "Tabs",
+  "category": "navigation",
+  "categoryTitle": "导航",
+  "description": "同一块内容的不同切面，切换要保持位置感。",
+  "behaviors": [
+    {
+      "key": "underline",
+      "label": "下划线"
+    },
+    {
+      "key": "pill",
+      "label": "胶囊"
+    },
+    {
+      "key": "magnetic",
+      "label": "磁吸"
+    },
+    {
+      "key": "vertical",
+      "label": "纵向"
+    },
+    {
+      "key": "preview",
+      "label": "预览"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "标签",
+    "导航"
+  ]
+}

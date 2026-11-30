@@ -1,0 +1,48 @@
+{
+  "id": "actions-icon-button",
+  "title": "图标按钮",
+  "en": "Icon Button",
+  "category": "actions",
+  "categoryTitle": "操作",
+  "description": "把一个动作压进一个方形或圆形里，同时保住命中区。",
+  "behaviors": [
+    {
+      "key": "plain",
+      "label": "朴素"
+    },
+    {
+      "key": "circular",
+      "label": "圆形"
+    },
+    {
+      "key": "magnetic",
+      "label": "磁吸"
+    },
+    {
+      "key": "morph",
+      "label": "形变"
+    },
+    {
+      "key": "toolbar",
+      "label": "工具条"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "图标",
+    "操作"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sections-feature-grid",
+  "title": "特性网格",
+  "en": "Feature Grid",
+  "category": "sections",
+  "categoryTitle": "区块",
+  "description": "把能力拆成可扫读的几块，而不是一段长文案。",
+  "behaviors": [
+    {
+      "key": "cards",
+      "label": "卡片"
+    },
+    {
+      "key": "list",
+      "label": "列表"
+    },
+    {
+      "key": "bento",
+      "label": "便当"
+    },
+    {
+      "key": "steps",
+      "label": "步骤"
+    },
+    {
+      "key": "compare",
+      "label": "对比"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "grid",
+      "label": "网格",
+      "en": "Grid",
+      "note": "坐标纸底、细蓝线，一切都对齐。"
+    }
+  ],
+  "tags": [
+    "区块",
+    "网格"
+  ]
+}

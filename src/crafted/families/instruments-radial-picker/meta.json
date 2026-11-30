@@ -1,0 +1,48 @@
+{
+  "id": "instruments-radial-picker",
+  "title": "径向选择",
+  "en": "Radial Picker",
+  "category": "instruments",
+  "categoryTitle": "仪器",
+  "description": "从一点向外展开的一组选择，手势和键盘都能到达。",
+  "behaviors": [
+    {
+      "key": "orbit",
+      "label": "轨道"
+    },
+    {
+      "key": "dial",
+      "label": "拨盘"
+    },
+    {
+      "key": "gesture",
+      "label": "手势"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "keyboard",
+      "label": "键盘"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "旗舰",
+    "交互"
+  ]
+}

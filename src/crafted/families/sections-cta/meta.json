@@ -1,0 +1,48 @@
+{
+  "id": "sections-cta",
+  "title": "行动区",
+  "en": "CTA",
+  "category": "sections",
+  "categoryTitle": "区块",
+  "description": "页面结束前的最后一次邀请，不能靠喊。",
+  "behaviors": [
+    {
+      "key": "band",
+      "label": "色带"
+    },
+    {
+      "key": "split",
+      "label": "分裂"
+    },
+    {
+      "key": "sticky",
+      "label": "吸顶"
+    },
+    {
+      "key": "form",
+      "label": "表单"
+    },
+    {
+      "key": "minimal",
+      "label": "极简"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "CTA",
+    "区块"
+  ]
+}

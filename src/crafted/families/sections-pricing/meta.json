@@ -1,0 +1,48 @@
+{
+  "id": "sections-pricing",
+  "title": "定价",
+  "en": "Pricing",
+  "category": "sections",
+  "categoryTitle": "区块",
+  "description": "价格、限制和推荐项之间的真实取舍。",
+  "behaviors": [
+    {
+      "key": "cards",
+      "label": "卡片"
+    },
+    {
+      "key": "table",
+      "label": "表格"
+    },
+    {
+      "key": "toggle",
+      "label": "开关"
+    },
+    {
+      "key": "slider",
+      "label": "滑块"
+    },
+    {
+      "key": "compare",
+      "label": "对比"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "定价",
+    "区块"
+  ]
+}

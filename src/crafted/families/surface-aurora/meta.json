@@ -1,0 +1,48 @@
+{
+  "id": "surface-aurora",
+  "title": "极光",
+  "en": "Aurora",
+  "category": "surface",
+  "categoryTitle": "表面",
+  "description": "缓慢移动的光带，冷色在暗处互相让位。",
+  "behaviors": [
+    {
+      "key": "mesh",
+      "label": "网格"
+    },
+    {
+      "key": "ribbon",
+      "label": "丝带"
+    },
+    {
+      "key": "grain",
+      "label": "颗粒"
+    },
+    {
+      "key": "noise",
+      "label": "噪声"
+    },
+    {
+      "key": "pointer",
+      "label": "指针"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "bloom",
+      "label": "辉光",
+      "en": "Bloom",
+      "note": "暗场与柔光，焦点由亮度决定。"
+    }
+  ],
+  "tags": [
+    "表面",
+    "光"
+  ]
+}

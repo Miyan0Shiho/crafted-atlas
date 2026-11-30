@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/strength-slider.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--strength-slider", "lib": "motif", "name": "strength-slider", "entryName": "strength-slider", "title": "Strength Slider", "description": "Strength as a track you drag: one seat per level, the playhead riding the fill's leading edge, and a slow drift of motes across the fill of the top level.", "officialExample": null, "hasChildren": false, "cssVars": {}, "css": {"@keyframes strength-mote": {"from": {"transform": "translateX(-100%)"}, "to": {"transform": "translateX(100%)"}}}, "source": "library/vendor/motif/ui/motif/strength-slider.tsx", "category": "agent", "exports": ["StrengthSlider"], "interfaces": [{"name": "StrengthSliderProps", "required": [["onChange", "(value: string) => void"], ["value", "string"]]}]};

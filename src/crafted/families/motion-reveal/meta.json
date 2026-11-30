@@ -1,0 +1,48 @@
+{
+  "id": "motion-reveal",
+  "title": "出现",
+  "en": "Reveal",
+  "category": "motion",
+  "categoryTitle": "动效",
+  "description": "内容进入视口的方式，决定它是被看见还是被忽略。",
+  "behaviors": [
+    {
+      "key": "clip",
+      "label": "裁剪"
+    },
+    {
+      "key": "stagger",
+      "label": "错峰"
+    },
+    {
+      "key": "scroll",
+      "label": "滚动"
+    },
+    {
+      "key": "mask",
+      "label": "遮罩"
+    },
+    {
+      "key": "text",
+      "label": "文字"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "signal",
+      "label": "群青",
+      "en": "Signal",
+      "note": "群青底、骨白字，只有一个信号色。"
+    }
+  ],
+  "tags": [
+    "动效",
+    "滚动"
+  ]
+}

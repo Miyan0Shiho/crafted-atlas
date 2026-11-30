@@ -1,0 +1,48 @@
+{
+  "id": "sections-hero",
+  "title": "首屏",
+  "en": "Hero",
+  "category": "sections",
+  "categoryTitle": "区块",
+  "description": "第一屏只回答一个问题：这里值不值得继续看。",
+  "behaviors": [
+    {
+      "key": "type",
+      "label": "字体"
+    },
+    {
+      "key": "orb",
+      "label": "球体"
+    },
+    {
+      "key": "split",
+      "label": "分裂"
+    },
+    {
+      "key": "gallery",
+      "label": "画廊"
+    },
+    {
+      "key": "minimal",
+      "label": "极简"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "首屏",
+    "区块"
+  ]
+}

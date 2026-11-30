@@ -1,0 +1,48 @@
+{
+  "id": "surface-grain",
+  "title": "颗粒",
+  "en": "Grain",
+  "category": "surface",
+  "categoryTitle": "表面",
+  "description": "胶片、纸纹和扫描线，给平面一点摩擦。",
+  "behaviors": [
+    {
+      "key": "film",
+      "label": "胶片"
+    },
+    {
+      "key": "paper",
+      "label": "纸"
+    },
+    {
+      "key": "noise",
+      "label": "噪声"
+    },
+    {
+      "key": "scan",
+      "label": "扫描"
+    },
+    {
+      "key": "light",
+      "label": "光"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "表面",
+    "纹理"
+  ]
+}

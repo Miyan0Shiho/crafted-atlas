@@ -1,0 +1,17 @@
+import { useEffect, useRef, useState } from 'react';
+import type { CraftedProps } from '../../types';
+import s from './index.module.css';
+export default function Glass({variant,reduced}:CraftedProps){
+ const field=useRef<HTMLDivElement>(null); const [pos,setPos]=useState({x:32,y:48}); const [active,setActive]=useState(false);const [blur,setBlur]=useState(12);
+ const [size,setSize]=useState({width:860,height:390});
+ useEffect(()=>{const el=field.current;if(!el)return;const observer=new ResizeObserver(()=>setSize({width:el.clientWidth,height:el.clientHeight}));observer.observe(el);return()=>observer.disconnect();},[]);
+ const move=(x:number,y:number)=>setPos({x:Math.max(22,Math.min(78,x)),y:Math.max(28,Math.min(72,y))});
+ return <section className={s.root} data-reduced={reduced}><header><span>光学档案 / 玻璃切面</span><span>透光率 86%</span></header>
+ <div ref={field} className={s.field}><div className={s.landscape} aria-hidden="true"><i/><i/><i/></div><div className={s.backdrop}>光有<br/>形状<span>穿过表面，看见另一层。</span></div>
+ {variant==='lens'?<button className={s.lens} aria-label="拖动镜片，或用方向键移动" style={{left:`${pos.x}%`,top:`${pos.y}%`}} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);setActive(true);}} onPointerMove={e=>{if(!e.currentTarget.hasPointerCapture(e.pointerId))return;const box=field.current?.getBoundingClientRect();if(box)move((e.clientX-box.left)/box.width*100,(e.clientY-box.top)/box.height*100);}} onPointerUp={e=>{e.currentTarget.releasePointerCapture(e.pointerId);setActive(false);}} onPointerCancel={()=>setActive(false)} onKeyDown={e=>{if(e.key.startsWith('Arrow')){e.preventDefault();move(pos.x+(e.key==='ArrowRight'?3:e.key==='ArrowLeft'?-3:0),pos.y+(e.key==='ArrowDown'?3:e.key==='ArrowUp'?-3:0));}}}><span className={s.opticalScene} aria-hidden="true" style={{width:size.width,height:size.height,left:`calc(50% - ${pos.x/100*size.width}px)`,top:`calc(50% - ${pos.y/100*size.height}px)`,transformOrigin:`${pos.x}% ${pos.y}%`}}><span className={s.landscape}><i/><i/><i/></span><span className={s.backdrop}>光有<br/>形状<span>穿过表面，看见另一层。</span></span></span><small>{active?'折射中':'拖动镜片'} ↗</small></button>:null}
+ {variant==='panel'?<div className={s.panel} style={{backdropFilter:`blur(${active?2:18}px)`}}><small>观察窗口</small><h2>远山有回声</h2><p>让背景穿过边界，<br/>让信息停在表面。</p><button onClick={()=>setActive(!active)} aria-pressed={active}>{active?'恢复磨砂':'切换清透'} ↗</button></div>:null}
+ {variant==='button'?<button className={`${s.glassButton} ${active?s.pressed:''}`} aria-pressed={active} onClick={()=>setActive(!active)}><span>{active?'光已穿过':'让光穿过'} ↗</span><small>{active?'再次点击，关闭光路':'轻按，打开一束光'}</small></button>:null}
+ {variant==='card'?<button className={s.card} aria-pressed={active} onClick={()=>setActive(!active)} style={{transform:reduced?'none':`perspective(700px) rotateY(${active?-15:8}deg)`}}><span>材质收藏 / 03</span><h2>{active?'背面 · 折光':'水晶档案'}</h2><div className={s.sample}/><p>{active?'边缘更厚，光在此转向。':'点击翻转，查看光的另一面。'}</p></button>:null}
+ {variant==='blur'?<div className={s.blurPanel} style={{backdropFilter:`blur(${blur}px)`}}><span>透过雾面</span><strong>{blur}<small> px</small></strong><label>磨砂深度<input aria-label="磨砂深度" type="range" min="0" max="30" value={blur} onChange={e=>setBlur(+e.target.value)}/></label></div>:null}
+ </div><footer><span>{variant==='lens'?'拖动镜片越过文字；方向键微调位置。':'透明不是消失，而是让层次被看见。'}</span>{variant==='lens'?<button onClick={()=>move(32,48)}>复位 ↺</button>:<span>折射 / 模糊 / 边缘光</span>}</footer></section>;
+}

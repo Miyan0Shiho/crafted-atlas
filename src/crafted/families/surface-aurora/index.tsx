@@ -1,0 +1,4 @@
+import {useState,type CSSProperties} from 'react';
+import type {CraftedProps} from '../../types';
+import s from './index.module.css';
+export default function Aurora({variant,reduced}:CraftedProps){const [x,X]=useState(50);const [pause,P]=useState(false);return <section className={s.root} data-mode={variant} data-still={reduced||pause} style={{'--x':`${x}%`} as CSSProperties}><header><span>光场研究 · 01</span><span>北纬 69°</span></header><div className={s.field} onPointerMove={e=>{if(variant==='pointer')X((e.clientX-e.currentTarget.getBoundingClientRect().left)/e.currentTarget.clientWidth*100)}}><div className={s.light}/><div className={s.texture}/><div className={s.copy}><span>漫长的夜，也有流动的光。</span><h2>在寂静中<br/>看见极光</h2><p>特罗姆瑟观测站 · 冬夜手记</p></div></div><footer><label>光带位置 <input aria-label="光带位置" type="range" value={x} onChange={e=>X(+e.target.value)}/></label><button onClick={()=>P(!pause)}>{pause?'继续流动':'定格光场'}</button></footer></section>}

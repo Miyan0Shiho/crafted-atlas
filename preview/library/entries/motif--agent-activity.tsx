@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/agent-activity.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--agent-activity", "lib": "motif", "name": "agent-activity", "entryName": "agent-activity", "title": "Agent Activity", "description": "A run as one thing: the wait while it goes, one line once it is over, and the steps it took folded behind that line for the reader who doubts the answer.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/motif/ui/motif/agent-activity.tsx", "category": "agent", "exports": ["useAgentActivity", "AgentActivity", "AgentActivityHeader", "AgentActivityTitle", "AgentActivityContent"], "interfaces": [{"name": "AgentActivityProps", "required": [["children", "ReactNode"], ["running", "boolean"]]}, {"name": "AgentActivityTitleProps", "required": []}]};

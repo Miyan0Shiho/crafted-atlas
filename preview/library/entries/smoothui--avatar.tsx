@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/avatar/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--avatar", "lib": "smoothui", "name": "avatar", "entryName": "avatar", "title": "Avatar", "description": "Avatar, AvatarGroup, and status dot for SmoothUI with Base UI / Radix twins.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/avatar/index.tsx", "exports": ["AvatarRoot", "AvatarImage", "AvatarFallback", "AvatarStatus", "AvatarGroupOverflow", "AvatarGroup", "Avatar"], "interfaces": [{"name": "AvatarProps", "required": []}, {"name": "AvatarGroupProps", "required": []}, {"name": "AvatarGroupOverflowProps", "required": [["count", "number"]]}, {"name": "AvatarStatusProps", "required": [["status", "AvatarStatusValue"]]}]};

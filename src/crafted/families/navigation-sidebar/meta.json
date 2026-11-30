@@ -1,0 +1,48 @@
+{
+  "id": "navigation-sidebar",
+  "title": "侧栏",
+  "en": "Sidebar",
+  "category": "navigation",
+  "categoryTitle": "导航",
+  "description": "收起时不丢上下文，展开时不遮挡内容。",
+  "behaviors": [
+    {
+      "key": "rail",
+      "label": "轨道栏"
+    },
+    {
+      "key": "expanded",
+      "label": "展开"
+    },
+    {
+      "key": "nested",
+      "label": "嵌套"
+    },
+    {
+      "key": "floating",
+      "label": "浮动"
+    },
+    {
+      "key": "command",
+      "label": "命令"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    }
+  ],
+  "tags": [
+    "侧栏",
+    "导航"
+  ]
+}

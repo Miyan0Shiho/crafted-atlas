@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/smoothui/components/smoothui/shader-reveal-planetary-transition/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "smoothui--shader-reveal-planetary-transition", "lib": "smoothui", "name": "shader-reveal-planetary-transition", "entryName": "shader-reveal-planetary-transition", "title": "Shader Reveal Planetary Transition", "description": "Demo 6 adaptation: rotated displacement vectors with a planetary swirl feel.", "officialExample": null, "hasChildren": true, "cssVars": {}, "css": {}, "source": "library/vendor/smoothui/components/smoothui/shader-reveal-planetary-transition/index.tsx", "exports": [], "interfaces": [{"name": "ShaderRevealPlanetaryTransitionProps", "required": [["children", "ReactNode"], ["transitionKey", "string | number"]]}]};

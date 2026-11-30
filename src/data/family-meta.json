@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "actions-button",
+    "title": "按钮",
+    "en": "Button",
+    "category": "actions",
+    "categoryTitle": "操作",
+    "description": "所有操作的起点：体积、触感、按下之后的反馈。",
+    "behaviors": [
+      {
+        "key": "solid",
+        "label": "实心"
+      },
+      {
+        "key": "outline",
+        "label": "描边"
+      },
+      {
+        "key": "magnetic",
+        "label": "磁吸"
+      },
+      {
+        "key": "hold",
+        "label": "长按"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "按钮",
+      "操作"
+    ]
+  },
+  {
+    "id": "actions-icon-button",
+    "title": "图标按钮",
+    "en": "Icon Button",
+    "category": "actions",
+    "categoryTitle": "操作",
+    "description": "把一个动作压进一个方形或圆形里，同时保住命中区。",
+    "behaviors": [
+      {
+        "key": "plain",
+        "label": "朴素"
+      },
+      {
+        "key": "circular",
+        "label": "圆形"
+      },
+      {
+        "key": "magnetic",
+        "label": "磁吸"
+      },
+      {
+        "key": "morph",
+        "label": "形变"
+      },
+      {
+        "key": "toolbar",
+        "label": "工具条"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "图标",
+      "操作"
+    ]
+  },
+  {
+    "id": "actions-toggle",
+    "title": "开关",
+    "en": "Toggle",
+    "category": "actions",
+    "categoryTitle": "操作",
+    "description": "两态之间的位移，不是颜色跳变。",
+    "behaviors": [
+      {
+        "key": "switch",
+        "label": "开关"
+      },
+      {
+        "key": "check",
+        "label": "勾选"
+      },
+      {
+        "key": "segmented",
+        "label": "分段"
+      },
+      {
+        "key": "hold",
+        "label": "长按"
+      },
+      {
+        "key": "flip",
+        "label": "翻转"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "开关",
+      "状态"
+    ]
+  },
+  {
+    "id": "actions-menu-button",
+    "title": "菜单按钮",
+    "en": "Menu Button",
+    "category": "actions",
+    "categoryTitle": "操作",
+    "description": "一个按钮展开成一组动作，展开本身也要有方向。",
+    "behaviors": [
+      {
+        "key": "dropdown",
+        "label": "下拉"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "radial",
+        "label": "径向"
+      },
+      {
+        "key": "longpress",
+        "label": "长按"
+      },
+      {
+        "key": "command",
+        "label": "命令"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "菜单",
+      "操作"
+    ]
+  },
+  {
+    "id": "actions-action-group",
+    "title": "操作组",
+    "en": "Action Group",
+    "category": "actions",
+    "categoryTitle": "操作",
+    "description": "多个动作如何在同一组里排优先级，而不是挤成一排。",
+    "behaviors": [
+      {
+        "key": "inline",
+        "label": "内联"
+      },
+      {
+        "key": "floating",
+        "label": "浮动"
+      },
+      {
+        "key": "stack",
+        "label": "堆叠"
+      },
+      {
+        "key": "dock",
+        "label": "停靠"
+      },
+      {
+        "key": "context",
+        "label": "上下文"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "操作组",
+      "工具栏"
+    ]
+  },
+  {
+    "id": "inputs-text-field",
+    "title": "文本框",
+    "en": "Text Field",
+    "category": "inputs",
+    "categoryTitle": "输入",
+    "description": "输入之前的空白、聚焦的边界，以及出错时怎么说话。",
+    "behaviors": [
+      {
+        "key": "underline",
+        "label": "下划线"
+      },
+      {
+        "key": "boxed",
+        "label": "盒装"
+      },
+      {
+        "key": "floating",
+        "label": "浮动"
+      },
+      {
+        "key": "inline",
+        "label": "内联"
+      },
+      {
+        "key": "validation",
+        "label": "校验"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "输入",
+      "表单"
+    ]
+  },
+  {
+    "id": "inputs-search-field",
+    "title": "搜索框",
+    "en": "Search Field",
+    "category": "inputs",
+    "categoryTitle": "输入",
+    "description": "从一行字开始，展开成筛选、建议和最近记录。",
+    "behaviors": [
+      {
+        "key": "inline",
+        "label": "内联"
+      },
+      {
+        "key": "expand",
+        "label": "展开"
+      },
+      {
+        "key": "command",
+        "label": "命令"
+      },
+      {
+        "key": "filter",
+        "label": "筛选"
+      },
+      {
+        "key": "recent",
+        "label": "最近"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "搜索",
+      "输入"
+    ]
+  },
+  {
+    "id": "inputs-slider",
+    "title": "滑块",
+    "en": "Slider",
+    "category": "inputs",
+    "categoryTitle": "输入",
+    "description": "连续值的手感：轨道、吸附、刻度和松手之后的落点。",
+    "behaviors": [
+      {
+        "key": "track",
+        "label": "轨道"
+      },
+      {
+        "key": "range",
+        "label": "区间"
+      },
+      {
+        "key": "stepped",
+        "label": "分级"
+      },
+      {
+        "key": "elastic",
+        "label": "弹性"
+      },
+      {
+        "key": "ruler",
+        "label": "标尺"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "滑块",
+      "输入"
+    ]
+  },
+  {
+    "id": "inputs-select",
+    "title": "选择器",
+    "en": "Select",
+    "category": "inputs",
+    "categoryTitle": "输入",
+    "description": "从一组选项里挑一个，选择过程本身要被看见。",
+    "behaviors": [
+      {
+        "key": "listbox",
+        "label": "列表"
+      },
+      {
+        "key": "combobox",
+        "label": "组合框"
+      },
+      {
+        "key": "chips",
+        "label": "标签"
+      },
+      {
+        "key": "tree",
+        "label": "树形"
+      },
+      {
+        "key": "quick",
+        "label": "快速"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "选择",
+      "输入"
+    ]
+  },
+  {
+    "id": "inputs-composer",
+    "title": "输入器",
+    "en": "Composer",
+    "category": "inputs",
+    "categoryTitle": "输入",
+    "description": "一条会生长的输入：文本、附件、提及和发送。",
+    "behaviors": [
+      {
+        "key": "plain",
+        "label": "朴素"
+      },
+      {
+        "key": "mention",
+        "label": "提及"
+      },
+      {
+        "key": "attachment",
+        "label": "附件"
+      },
+      {
+        "key": "voice",
+        "label": "语音"
+      },
+      {
+        "key": "ai",
+        "label": "AI"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "输入器",
+      "AI"
+    ]
+  },
+  {
+    "id": "navigation-tabs",
+    "title": "标签页",
+    "en": "Tabs",
+    "category": "navigation",
+    "categoryTitle": "导航",
+    "description": "同一块内容的不同切面，切换要保持位置感。",
+    "behaviors": [
+      {
+        "key": "underline",
+        "label": "下划线"
+      },
+      {
+        "key": "pill",
+        "label": "胶囊"
+      },
+      {
+        "key": "magnetic",
+        "label": "磁吸"
+      },
+      {
+        "key": "vertical",
+        "label": "纵向"
+      },
+      {
+        "key": "preview",
+        "label": "预览"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "标签",
+      "导航"
+    ]
+  },
+  {
+    "id": "navigation-sidebar",
+    "title": "侧栏",
+    "en": "Sidebar",
+    "category": "navigation",
+    "categoryTitle": "导航",
+    "description": "收起时不丢上下文，展开时不遮挡内容。",
+    "behaviors": [
+      {
+        "key": "rail",
+        "label": "轨道栏"
+      },
+      {
+        "key": "expanded",
+        "label": "展开"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "floating",
+        "label": "浮动"
+      },
+      {
+        "key": "command",
+        "label": "命令"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "侧栏",
+      "导航"
+    ]
+  },
+  {
+    "id": "navigation-dock",
+    "title": "停靠栏",
+    "en": "Dock",
+    "category": "navigation",
+    "categoryTitle": "导航",
+    "description": "把一组入口放在屏幕边缘，靠近时才放大。",
+    "behaviors": [
+      {
+        "key": "icons",
+        "label": "图标"
+      },
+      {
+        "key": "labels",
+        "label": "标签"
+      },
+      {
+        "key": "magnification",
+        "label": "放大"
+      },
+      {
+        "key": "stack",
+        "label": "堆叠"
+      },
+      {
+        "key": "mobile",
+        "label": "移动"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "chrome",
+        "label": "镀铬",
+        "en": "Chrome",
+        "note": "银灰渐变与硬高光，像一件仪器。"
+      }
+    ],
+    "tags": [
+      "Dock",
+      "导航"
+    ]
+  },
+  {
+    "id": "navigation-pagination",
+    "title": "分页",
+    "en": "Pagination",
+    "category": "navigation",
+    "categoryTitle": "导航",
+    "description": "长内容里的位置感：页码、进度和无限的边界。",
+    "behaviors": [
+      {
+        "key": "numbers",
+        "label": "数字"
+      },
+      {
+        "key": "dots",
+        "label": "点"
+      },
+      {
+        "key": "infinite",
+        "label": "无限"
+      },
+      {
+        "key": "scrub",
+        "label": "拖拽"
+      },
+      {
+        "key": "chapters",
+        "label": "章节"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "分页",
+      "导航"
+    ]
+  },
+  {
+    "id": "navigation-breadcrumb",
+    "title": "面包屑",
+    "en": "Breadcrumb",
+    "category": "navigation",
+    "categoryTitle": "导航",
+    "description": "告诉用户从哪里来，以及还能回到哪里。",
+    "behaviors": [
+      {
+        "key": "slash",
+        "label": "斜杠"
+      },
+      {
+        "key": "chevron",
+        "label": "箭头"
+      },
+      {
+        "key": "path",
+        "label": "路径"
+      },
+      {
+        "key": "progress",
+        "label": "进度"
+      },
+      {
+        "key": "map",
+        "label": "地图"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "路径",
+      "导航"
+    ]
+  },
+  {
+    "id": "overlays-dialog",
+    "title": "对话框",
+    "en": "Dialog",
+    "category": "overlays",
+    "categoryTitle": "弹层",
+    "description": "打断当前任务之前，先说明为什么值得打断。",
+    "behaviors": [
+      {
+        "key": "center",
+        "label": "居中"
+      },
+      {
+        "key": "sheet",
+        "label": "面板"
+      },
+      {
+        "key": "drawer",
+        "label": "抽屉"
+      },
+      {
+        "key": "fullscreen",
+        "label": "全屏"
+      },
+      {
+        "key": "inline",
+        "label": "内联"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "对话框",
+      "弹层"
+    ]
+  },
+  {
+    "id": "overlays-popover",
+    "title": "浮层",
+    "en": "Popover",
+    "category": "overlays",
+    "categoryTitle": "弹层",
+    "description": "贴着触发点出现的小表面，不能遮住它解释的东西。",
+    "behaviors": [
+      {
+        "key": "tooltip",
+        "label": "提示"
+      },
+      {
+        "key": "menu",
+        "label": "菜单"
+      },
+      {
+        "key": "preview",
+        "label": "预览"
+      },
+      {
+        "key": "form",
+        "label": "表单"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "浮层",
+      "弹层"
+    ]
+  },
+  {
+    "id": "overlays-toast",
+    "title": "通知",
+    "en": "Toast",
+    "category": "overlays",
+    "categoryTitle": "弹层",
+    "description": "短暂确认或撤销，出现和离开都要有位置。",
+    "behaviors": [
+      {
+        "key": "stack",
+        "label": "堆叠"
+      },
+      {
+        "key": "inline",
+        "label": "内联"
+      },
+      {
+        "key": "banner",
+        "label": "横幅"
+      },
+      {
+        "key": "progress",
+        "label": "进度"
+      },
+      {
+        "key": "undo",
+        "label": "撤销"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "通知",
+      "反馈"
+    ]
+  },
+  {
+    "id": "overlays-command",
+    "title": "命令面板",
+    "en": "Command Palette",
+    "category": "overlays",
+    "categoryTitle": "弹层",
+    "description": "用键盘把整个产品的动作叫到眼前。",
+    "behaviors": [
+      {
+        "key": "palette",
+        "label": "调色板"
+      },
+      {
+        "key": "spotlight",
+        "label": "聚光"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "ai",
+        "label": "AI"
+      },
+      {
+        "key": "quick",
+        "label": "快速"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "命令",
+      "键盘"
+    ]
+  },
+  {
+    "id": "overlays-context-menu",
+    "title": "右键菜单",
+    "en": "Context Menu",
+    "category": "overlays",
+    "categoryTitle": "弹层",
+    "description": "在当前对象上直接长出动作，不离开视线。",
+    "behaviors": [
+      {
+        "key": "list",
+        "label": "列表"
+      },
+      {
+        "key": "radial",
+        "label": "径向"
+      },
+      {
+        "key": "preview",
+        "label": "预览"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "gesture",
+        "label": "手势"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "菜单",
+      "上下文"
+    ]
+  },
+  {
+    "id": "feedback-progress",
+    "title": "进度",
+    "en": "Progress",
+    "category": "feedback",
+    "categoryTitle": "反馈",
+    "description": "让等待有形状：确定、不确定、分段和步骤。",
+    "behaviors": [
+      {
+        "key": "bar",
+        "label": "条"
+      },
+      {
+        "key": "ring",
+        "label": "环"
+      },
+      {
+        "key": "segments",
+        "label": "分段"
+      },
+      {
+        "key": "indeterminate",
+        "label": "不确定"
+      },
+      {
+        "key": "steps",
+        "label": "步骤"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "进度",
+      "反馈"
+    ]
+  },
+  {
+    "id": "feedback-skeleton",
+    "title": "骨架屏",
+    "en": "Skeleton",
+    "category": "feedback",
+    "categoryTitle": "反馈",
+    "description": "内容还没到，但结构可以先到。",
+    "behaviors": [
+      {
+        "key": "shimmer",
+        "label": "微光"
+      },
+      {
+        "key": "pulse",
+        "label": "脉冲"
+      },
+      {
+        "key": "layout",
+        "label": "布局"
+      },
+      {
+        "key": "text",
+        "label": "文字"
+      },
+      {
+        "key": "media",
+        "label": "媒体"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "骨架",
+      "反馈"
+    ]
+  },
+  {
+    "id": "feedback-spinner",
+    "title": "加载",
+    "en": "Spinner",
+    "category": "feedback",
+    "categoryTitle": "反馈",
+    "description": "转动、呼吸、绕行，加载也要有性格。",
+    "behaviors": [
+      {
+        "key": "orbit",
+        "label": "轨道"
+      },
+      {
+        "key": "dots",
+        "label": "点"
+      },
+      {
+        "key": "line",
+        "label": "线"
+      },
+      {
+        "key": "morph",
+        "label": "形变"
+      },
+      {
+        "key": "progress",
+        "label": "进度"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "加载",
+      "反馈"
+    ]
+  },
+  {
+    "id": "feedback-status",
+    "title": "状态",
+    "en": "Status",
+    "category": "feedback",
+    "categoryTitle": "反馈",
+    "description": "在线、离线、处理中、失败：状态要一眼可辨。",
+    "behaviors": [
+      {
+        "key": "badge",
+        "label": "徽标"
+      },
+      {
+        "key": "dot",
+        "label": "点"
+      },
+      {
+        "key": "banner",
+        "label": "横幅"
+      },
+      {
+        "key": "timeline",
+        "label": "时间线"
+      },
+      {
+        "key": "pulse",
+        "label": "脉冲"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "状态",
+      "反馈"
+    ]
+  },
+  {
+    "id": "feedback-meter",
+    "title": "仪表",
+    "en": "Meter",
+    "category": "feedback",
+    "categoryTitle": "反馈",
+    "description": "把一个数值放进可读的刻度里，而不是一根孤立的条。",
+    "behaviors": [
+      {
+        "key": "arc",
+        "label": "弧"
+      },
+      {
+        "key": "bar",
+        "label": "条"
+      },
+      {
+        "key": "gauge",
+        "label": "仪表"
+      },
+      {
+        "key": "spark",
+        "label": "火花"
+      },
+      {
+        "key": "threshold",
+        "label": "阈值"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "仪表",
+      "数据"
+    ]
+  },
+  {
+    "id": "data-sparkline",
+    "title": "迷你图",
+    "en": "Sparkline",
+    "category": "data",
+    "categoryTitle": "数据",
+    "description": "一行高度里的趋势，不解释也能看出方向。",
+    "behaviors": [
+      {
+        "key": "line",
+        "label": "线"
+      },
+      {
+        "key": "area",
+        "label": "面积"
+      },
+      {
+        "key": "bars",
+        "label": "柱"
+      },
+      {
+        "key": "dots",
+        "label": "点"
+      },
+      {
+        "key": "band",
+        "label": "色带"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "图表",
+      "数据"
+    ]
+  },
+  {
+    "id": "data-bar-chart",
+    "title": "柱状图",
+    "en": "Bar Chart",
+    "category": "data",
+    "categoryTitle": "数据",
+    "description": "柱子的长度、间距和生长方式共同表达数量。",
+    "behaviors": [
+      {
+        "key": "vertical",
+        "label": "纵向"
+      },
+      {
+        "key": "horizontal",
+        "label": "横向"
+      },
+      {
+        "key": "stacked",
+        "label": "堆叠"
+      },
+      {
+        "key": "grouped",
+        "label": "分组"
+      },
+      {
+        "key": "animated",
+        "label": "动画"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "图表",
+      "数据"
+    ]
+  },
+  {
+    "id": "data-table",
+    "title": "表格",
+    "en": "Table",
+    "category": "data",
+    "categoryTitle": "数据",
+    "description": "密集信息里的对齐、冻结和展开。",
+    "behaviors": [
+      {
+        "key": "plain",
+        "label": "朴素"
+      },
+      {
+        "key": "striped",
+        "label": "条纹"
+      },
+      {
+        "key": "sticky",
+        "label": "吸顶"
+      },
+      {
+        "key": "expandable",
+        "label": "展开"
+      },
+      {
+        "key": "editable",
+        "label": "可编辑"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "表格",
+      "数据"
+    ]
+  },
+  {
+    "id": "data-stat",
+    "title": "指标",
+    "en": "Stat",
+    "category": "data",
+    "categoryTitle": "数据",
+    "description": "一个数字如何获得重量：单位、增量和上下文。",
+    "behaviors": [
+      {
+        "key": "number",
+        "label": "数字"
+      },
+      {
+        "key": "delta",
+        "label": "增量"
+      },
+      {
+        "key": "spark",
+        "label": "火花"
+      },
+      {
+        "key": "ring",
+        "label": "环"
+      },
+      {
+        "key": "hero",
+        "label": "主视觉"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "指标",
+      "数据"
+    ]
+  },
+  {
+    "id": "data-timeline",
+    "title": "时间线",
+    "en": "Timeline",
+    "category": "data",
+    "categoryTitle": "数据",
+    "description": "把事件排成可以被读的顺序，而不是一列日志。",
+    "behaviors": [
+      {
+        "key": "vertical",
+        "label": "纵向"
+      },
+      {
+        "key": "horizontal",
+        "label": "横向"
+      },
+      {
+        "key": "grouped",
+        "label": "分组"
+      },
+      {
+        "key": "scrub",
+        "label": "拖拽"
+      },
+      {
+        "key": "media",
+        "label": "媒体"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "时间线",
+      "数据"
+    ]
+  },
+  {
+    "id": "cards-project-card",
+    "title": "项目卡",
+    "en": "Project Card",
+    "category": "cards",
+    "categoryTitle": "卡片",
+    "description": "一个项目的封面、身份和下一步动作。",
+    "behaviors": [
+      {
+        "key": "image",
+        "label": "图像"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "hover",
+        "label": "悬停"
+      },
+      {
+        "key": "stack",
+        "label": "堆叠"
+      },
+      {
+        "key": "editorial",
+        "label": "编辑"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "卡片",
+      "项目"
+    ]
+  },
+  {
+    "id": "cards-profile-card",
+    "title": "人物卡",
+    "en": "Profile Card",
+    "category": "cards",
+    "categoryTitle": "卡片",
+    "description": "头像、名字和角色，克制地排在一起。",
+    "behaviors": [
+      {
+        "key": "avatar",
+        "label": "头像"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "hover",
+        "label": "悬停"
+      },
+      {
+        "key": "flip",
+        "label": "翻转"
+      },
+      {
+        "key": "compact",
+        "label": "紧凑"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "clay",
+        "label": "陶土",
+        "en": "Clay",
+        "note": "陶土红与米白，柔和但仍有边界。"
+      }
+    ],
+    "tags": [
+      "卡片",
+      "人物"
+    ]
+  },
+  {
+    "id": "cards-metric-card",
+    "title": "指标卡",
+    "en": "Metric Card",
+    "category": "cards",
+    "categoryTitle": "卡片",
+    "description": "一个数字被放进卡片之后，如何仍然有主次。",
+    "behaviors": [
+      {
+        "key": "number",
+        "label": "数字"
+      },
+      {
+        "key": "chart",
+        "label": "图表"
+      },
+      {
+        "key": "delta",
+        "label": "增量"
+      },
+      {
+        "key": "ring",
+        "label": "环"
+      },
+      {
+        "key": "hero",
+        "label": "主视觉"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "卡片",
+      "数据"
+    ]
+  },
+  {
+    "id": "cards-media-card",
+    "title": "媒体卡",
+    "en": "Media Card",
+    "category": "cards",
+    "categoryTitle": "卡片",
+    "description": "图像、视频和声音的封面与播放状态。",
+    "behaviors": [
+      {
+        "key": "image",
+        "label": "图像"
+      },
+      {
+        "key": "video",
+        "label": "视频"
+      },
+      {
+        "key": "audio",
+        "label": "音频"
+      },
+      {
+        "key": "gallery",
+        "label": "画廊"
+      },
+      {
+        "key": "cover",
+        "label": "封面"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "卡片",
+      "媒体"
+    ]
+  },
+  {
+    "id": "cards-stack-card",
+    "title": "堆叠卡",
+    "en": "Stack Card",
+    "category": "cards",
+    "categoryTitle": "卡片",
+    "description": "一叠卡片的重心、层级和翻页手感。",
+    "behaviors": [
+      {
+        "key": "deck",
+        "label": "牌堆"
+      },
+      {
+        "key": "fan",
+        "label": "扇形"
+      },
+      {
+        "key": "swipe",
+        "label": "滑动"
+      },
+      {
+        "key": "expand",
+        "label": "展开"
+      },
+      {
+        "key": "carousel",
+        "label": "轮播"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "卡片",
+      "堆叠"
+    ]
+  },
+  {
+    "id": "sections-hero",
+    "title": "首屏",
+    "en": "Hero",
+    "category": "sections",
+    "categoryTitle": "区块",
+    "description": "第一屏只回答一个问题：这里值不值得继续看。",
+    "behaviors": [
+      {
+        "key": "type",
+        "label": "字体"
+      },
+      {
+        "key": "orb",
+        "label": "球体"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "gallery",
+        "label": "画廊"
+      },
+      {
+        "key": "minimal",
+        "label": "极简"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "首屏",
+      "区块"
+    ]
+  },
+  {
+    "id": "sections-feature-grid",
+    "title": "特性网格",
+    "en": "Feature Grid",
+    "category": "sections",
+    "categoryTitle": "区块",
+    "description": "把能力拆成可扫读的几块，而不是一段长文案。",
+    "behaviors": [
+      {
+        "key": "cards",
+        "label": "卡片"
+      },
+      {
+        "key": "list",
+        "label": "列表"
+      },
+      {
+        "key": "bento",
+        "label": "便当"
+      },
+      {
+        "key": "steps",
+        "label": "步骤"
+      },
+      {
+        "key": "compare",
+        "label": "对比"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "区块",
+      "网格"
+    ]
+  },
+  {
+    "id": "sections-pricing",
+    "title": "定价",
+    "en": "Pricing",
+    "category": "sections",
+    "categoryTitle": "区块",
+    "description": "价格、限制和推荐项之间的真实取舍。",
+    "behaviors": [
+      {
+        "key": "cards",
+        "label": "卡片"
+      },
+      {
+        "key": "table",
+        "label": "表格"
+      },
+      {
+        "key": "toggle",
+        "label": "开关"
+      },
+      {
+        "key": "slider",
+        "label": "滑块"
+      },
+      {
+        "key": "compare",
+        "label": "对比"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "定价",
+      "区块"
+    ]
+  },
+  {
+    "id": "sections-testimonial",
+    "title": "评价",
+    "en": "Testimonial",
+    "category": "sections",
+    "categoryTitle": "区块",
+    "description": "别人的话如何被排版，而不是被装饰。",
+    "behaviors": [
+      {
+        "key": "quote",
+        "label": "引语"
+      },
+      {
+        "key": "carousel",
+        "label": "轮播"
+      },
+      {
+        "key": "wall",
+        "label": "墙"
+      },
+      {
+        "key": "video",
+        "label": "视频"
+      },
+      {
+        "key": "marquee",
+        "label": "跑马灯"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "clay",
+        "label": "陶土",
+        "en": "Clay",
+        "note": "陶土红与米白，柔和但仍有边界。"
+      }
+    ],
+    "tags": [
+      "评价",
+      "区块"
+    ]
+  },
+  {
+    "id": "sections-cta",
+    "title": "行动区",
+    "en": "CTA",
+    "category": "sections",
+    "categoryTitle": "区块",
+    "description": "页面结束前的最后一次邀请，不能靠喊。",
+    "behaviors": [
+      {
+        "key": "band",
+        "label": "色带"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "sticky",
+        "label": "吸顶"
+      },
+      {
+        "key": "form",
+        "label": "表单"
+      },
+      {
+        "key": "minimal",
+        "label": "极简"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "CTA",
+      "区块"
+    ]
+  },
+  {
+    "id": "ai-prompt-bar",
+    "title": "提示条",
+    "en": "Prompt Bar",
+    "category": "ai",
+    "categoryTitle": "AI 界面",
+    "description": "一句话开始一段对话：附件、上下文和发送。",
+    "behaviors": [
+      {
+        "key": "plain",
+        "label": "朴素"
+      },
+      {
+        "key": "chips",
+        "label": "标签"
+      },
+      {
+        "key": "mention",
+        "label": "提及"
+      },
+      {
+        "key": "voice",
+        "label": "语音"
+      },
+      {
+        "key": "expand",
+        "label": "展开"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "AI",
+      "输入"
+    ]
+  },
+  {
+    "id": "ai-message",
+    "title": "消息",
+    "en": "Message",
+    "category": "ai",
+    "categoryTitle": "AI 界面",
+    "description": "用户与助手的消息，在同一个时间线上保持不同身份。",
+    "behaviors": [
+      {
+        "key": "user",
+        "label": "用户"
+      },
+      {
+        "key": "assistant",
+        "label": "助手"
+      },
+      {
+        "key": "streaming",
+        "label": "流式"
+      },
+      {
+        "key": "error",
+        "label": "错误"
+      },
+      {
+        "key": "edit",
+        "label": "编辑"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "AI",
+      "对话"
+    ]
+  },
+  {
+    "id": "ai-tool-call",
+    "title": "工具调用",
+    "en": "Tool Call",
+    "category": "ai",
+    "categoryTitle": "AI 界面",
+    "description": "把一次工具调用展开成可读的过程，而不是黑箱。",
+    "behaviors": [
+      {
+        "key": "card",
+        "label": "卡片"
+      },
+      {
+        "key": "timeline",
+        "label": "时间线"
+      },
+      {
+        "key": "diff",
+        "label": "差异"
+      },
+      {
+        "key": "approval",
+        "label": "审批"
+      },
+      {
+        "key": "error",
+        "label": "错误"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "AI",
+      "工具"
+    ]
+  },
+  {
+    "id": "ai-approval",
+    "title": "审批",
+    "en": "Approval",
+    "category": "ai",
+    "categoryTitle": "AI 界面",
+    "description": "允许、拒绝和修改之间的选择，必须足够清楚。",
+    "behaviors": [
+      {
+        "key": "allow",
+        "label": "允许"
+      },
+      {
+        "key": "deny",
+        "label": "拒绝"
+      },
+      {
+        "key": "diff",
+        "label": "差异"
+      },
+      {
+        "key": "timeout",
+        "label": "超时"
+      },
+      {
+        "key": "batch",
+        "label": "批量"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "AI",
+      "审批"
+    ]
+  },
+  {
+    "id": "ai-thinking",
+    "title": "思考",
+    "en": "Thinking",
+    "category": "ai",
+    "categoryTitle": "AI 界面",
+    "description": "等待模型回答时，过程本身也可以被设计。",
+    "behaviors": [
+      {
+        "key": "dots",
+        "label": "点"
+      },
+      {
+        "key": "steps",
+        "label": "步骤"
+      },
+      {
+        "key": "trace",
+        "label": "轨迹"
+      },
+      {
+        "key": "collapse",
+        "label": "收起"
+      },
+      {
+        "key": "pulse",
+        "label": "脉冲"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "AI",
+      "状态"
+    ]
+  },
+  {
+    "id": "type-kinetic-text",
+    "title": "动态文字",
+    "en": "Kinetic Text",
+    "category": "type",
+    "categoryTitle": "文字",
+    "description": "文字不只是被读，它也可以被推、被拆、被重组。",
+    "behaviors": [
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "wave",
+        "label": "波浪"
+      },
+      {
+        "key": "scramble",
+        "label": "乱序"
+      },
+      {
+        "key": "pointer",
+        "label": "指针"
+      },
+      {
+        "key": "scroll",
+        "label": "滚动"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "dither",
+        "label": "网点",
+        "en": "Dither",
+        "note": "黑白网点，像被印刷机压过。"
+      }
+    ],
+    "tags": [
+      "文字",
+      "动效"
+    ]
+  },
+  {
+    "id": "type-marquee",
+    "title": "跑马灯",
+    "en": "Marquee",
+    "category": "type",
+    "categoryTitle": "文字",
+    "description": "无限滚动的一条线，速度就是语气。",
+    "behaviors": [
+      {
+        "key": "horizontal",
+        "label": "横向"
+      },
+      {
+        "key": "vertical",
+        "label": "纵向"
+      },
+      {
+        "key": "3d",
+        "label": "3D"
+      },
+      {
+        "key": "pause",
+        "label": "暂停"
+      },
+      {
+        "key": "velocity",
+        "label": "速度"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "文字",
+      "动效"
+    ]
+  },
+  {
+    "id": "type-counter",
+    "title": "数字",
+    "en": "Counter",
+    "category": "type",
+    "categoryTitle": "文字",
+    "description": "数字变化时，位值、单位和节奏都要被照顾。",
+    "behaviors": [
+      {
+        "key": "odometer",
+        "label": "里程表"
+      },
+      {
+        "key": "ticker",
+        "label": "报价"
+      },
+      {
+        "key": "blur",
+        "label": "模糊"
+      },
+      {
+        "key": "roll",
+        "label": "滚动"
+      },
+      {
+        "key": "units",
+        "label": "单位"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "数字",
+      "文字"
+    ]
+  },
+  {
+    "id": "type-variable-type",
+    "title": "可变字",
+    "en": "Variable Type",
+    "category": "type",
+    "categoryTitle": "文字",
+    "description": "字重、字宽和倾斜都可以成为交互的连续变量。",
+    "behaviors": [
+      {
+        "key": "weight",
+        "label": "字重"
+      },
+      {
+        "key": "width",
+        "label": "字宽"
+      },
+      {
+        "key": "slant",
+        "label": "倾斜"
+      },
+      {
+        "key": "optical",
+        "label": "光学"
+      },
+      {
+        "key": "scroll",
+        "label": "滚动"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "dither",
+        "label": "网点",
+        "en": "Dither",
+        "note": "黑白网点，像被印刷机压过。"
+      }
+    ],
+    "tags": [
+      "字体",
+      "文字"
+    ]
+  },
+  {
+    "id": "type-highlight",
+    "title": "高亮",
+    "en": "Highlight",
+    "category": "type",
+    "categoryTitle": "文字",
+    "description": "把注意力放在一句话上，而不是整段加粗。",
+    "behaviors": [
+      {
+        "key": "marker",
+        "label": "马克笔"
+      },
+      {
+        "key": "underline",
+        "label": "下划线"
+      },
+      {
+        "key": "box",
+        "label": "方框"
+      },
+      {
+        "key": "cursor",
+        "label": "光标"
+      },
+      {
+        "key": "reveal",
+        "label": "揭示"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "clay",
+        "label": "陶土",
+        "en": "Clay",
+        "note": "陶土红与米白，柔和但仍有边界。"
+      }
+    ],
+    "tags": [
+      "文字",
+      "强调"
+    ]
+  },
+  {
+    "id": "motion-reorder-list",
+    "title": "重排列表",
+    "en": "Reorder List",
+    "category": "motion",
+    "categoryTitle": "动效",
+    "description": "拖拽、插入和落位，顺序变化要可以被追踪。",
+    "behaviors": [
+      {
+        "key": "drag",
+        "label": "拖拽"
+      },
+      {
+        "key": "spring",
+        "label": "弹簧"
+      },
+      {
+        "key": "keyboard",
+        "label": "键盘"
+      },
+      {
+        "key": "crossfade",
+        "label": "交叉淡化"
+      },
+      {
+        "key": "physics",
+        "label": "物理"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "动效",
+      "列表"
+    ]
+  },
+  {
+    "id": "motion-carousel",
+    "title": "轮播",
+    "en": "Carousel",
+    "category": "motion",
+    "categoryTitle": "动效",
+    "description": "横向移动的节奏：露出多少、吸附到哪里。",
+    "behaviors": [
+      {
+        "key": "peek",
+        "label": "窥视"
+      },
+      {
+        "key": "snap",
+        "label": "吸附"
+      },
+      {
+        "key": "drag",
+        "label": "拖拽"
+      },
+      {
+        "key": "autoplay",
+        "label": "自动"
+      },
+      {
+        "key": "stack",
+        "label": "堆叠"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "动效",
+      "轮播"
+    ]
+  },
+  {
+    "id": "motion-accordion",
+    "title": "手风琴",
+    "en": "Accordion",
+    "category": "motion",
+    "categoryTitle": "动效",
+    "description": "展开与收起之间的高度、内容和焦点。",
+    "behaviors": [
+      {
+        "key": "height",
+        "label": "高度"
+      },
+      {
+        "key": "grid",
+        "label": "网格"
+      },
+      {
+        "key": "spring",
+        "label": "弹簧"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "reveal",
+        "label": "揭示"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "动效",
+      "折叠"
+    ]
+  },
+  {
+    "id": "motion-reveal",
+    "title": "出现",
+    "en": "Reveal",
+    "category": "motion",
+    "categoryTitle": "动效",
+    "description": "内容进入视口的方式，决定它是被看见还是被忽略。",
+    "behaviors": [
+      {
+        "key": "clip",
+        "label": "裁剪"
+      },
+      {
+        "key": "stagger",
+        "label": "错峰"
+      },
+      {
+        "key": "scroll",
+        "label": "滚动"
+      },
+      {
+        "key": "mask",
+        "label": "遮罩"
+      },
+      {
+        "key": "text",
+        "label": "文字"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "动效",
+      "滚动"
+    ]
+  },
+  {
+    "id": "motion-drag-deck",
+    "title": "拖拽牌",
+    "en": "Drag Deck",
+    "category": "motion",
+    "categoryTitle": "动效",
+    "description": "一叠可拖走的卡片：方向、阈值和回弹。",
+    "behaviors": [
+      {
+        "key": "swipe",
+        "label": "滑动"
+      },
+      {
+        "key": "stack",
+        "label": "堆叠"
+      },
+      {
+        "key": "rotate",
+        "label": "旋转"
+      },
+      {
+        "key": "physics",
+        "label": "物理"
+      },
+      {
+        "key": "dismiss",
+        "label": "关闭"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "clay",
+        "label": "陶土",
+        "en": "Clay",
+        "note": "陶土红与米白，柔和但仍有边界。"
+      }
+    ],
+    "tags": [
+      "动效",
+      "拖拽"
+    ]
+  },
+  {
+    "id": "surface-aurora",
+    "title": "极光",
+    "en": "Aurora",
+    "category": "surface",
+    "categoryTitle": "表面",
+    "description": "缓慢移动的光带，冷色在暗处互相让位。",
+    "behaviors": [
+      {
+        "key": "mesh",
+        "label": "网格"
+      },
+      {
+        "key": "ribbon",
+        "label": "丝带"
+      },
+      {
+        "key": "grain",
+        "label": "颗粒"
+      },
+      {
+        "key": "noise",
+        "label": "噪声"
+      },
+      {
+        "key": "pointer",
+        "label": "指针"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "bloom",
+        "label": "辉光",
+        "en": "Bloom",
+        "note": "暗场与柔光，焦点由亮度决定。"
+      }
+    ],
+    "tags": [
+      "表面",
+      "光"
+    ]
+  },
+  {
+    "id": "surface-dither",
+    "title": "抖动场",
+    "en": "Dither Field",
+    "category": "surface",
+    "categoryTitle": "表面",
+    "description": "用有限的黑白点表达连续灰度和图像。",
+    "behaviors": [
+      {
+        "key": "image",
+        "label": "图像"
+      },
+      {
+        "key": "type",
+        "label": "字体"
+      },
+      {
+        "key": "threshold",
+        "label": "阈值"
+      },
+      {
+        "key": "palette",
+        "label": "调色板"
+      },
+      {
+        "key": "animate",
+        "label": "动画"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "dither",
+        "label": "网点",
+        "en": "Dither",
+        "note": "黑白网点，像被印刷机压过。"
+      }
+    ],
+    "tags": [
+      "表面",
+      "网点"
+    ]
+  },
+  {
+    "id": "surface-glass",
+    "title": "玻璃",
+    "en": "Glass",
+    "category": "surface",
+    "categoryTitle": "表面",
+    "description": "折射、模糊和边缘光，透明也要有厚度。",
+    "behaviors": [
+      {
+        "key": "lens",
+        "label": "镜片"
+      },
+      {
+        "key": "panel",
+        "label": "面板"
+      },
+      {
+        "key": "button",
+        "label": "按钮"
+      },
+      {
+        "key": "card",
+        "label": "卡片"
+      },
+      {
+        "key": "blur",
+        "label": "模糊"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "表面",
+      "材质"
+    ]
+  },
+  {
+    "id": "surface-grain",
+    "title": "颗粒",
+    "en": "Grain",
+    "category": "surface",
+    "categoryTitle": "表面",
+    "description": "胶片、纸纹和扫描线，给平面一点摩擦。",
+    "behaviors": [
+      {
+        "key": "film",
+        "label": "胶片"
+      },
+      {
+        "key": "paper",
+        "label": "纸"
+      },
+      {
+        "key": "noise",
+        "label": "噪声"
+      },
+      {
+        "key": "scan",
+        "label": "扫描"
+      },
+      {
+        "key": "light",
+        "label": "光"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "表面",
+      "纹理"
+    ]
+  },
+  {
+    "id": "surface-grid",
+    "title": "网格",
+    "en": "Grid",
+    "category": "surface",
+    "categoryTitle": "表面",
+    "description": "点、线、透视和扭曲：秩序如何被打破。",
+    "behaviors": [
+      {
+        "key": "dots",
+        "label": "点"
+      },
+      {
+        "key": "lines",
+        "label": "线"
+      },
+      {
+        "key": "warp",
+        "label": "扭曲"
+      },
+      {
+        "key": "perspective",
+        "label": "透视"
+      },
+      {
+        "key": "interactive",
+        "label": "交互"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "grid",
+        "label": "网格",
+        "en": "Grid",
+        "note": "坐标纸底、细蓝线，一切都对齐。"
+      }
+    ],
+    "tags": [
+      "表面",
+      "网格"
+    ]
+  },
+  {
+    "id": "instruments-orb",
+    "title": "标本球",
+    "en": "Specimen Orb",
+    "category": "instruments",
+    "categoryTitle": "仪器",
+    "description": "整座图鉴的缩略球体：转动、靠近、俯冲和点开。",
+    "behaviors": [
+      {
+        "key": "rotate",
+        "label": "旋转"
+      },
+      {
+        "key": "drag",
+        "label": "拖拽"
+      },
+      {
+        "key": "hover",
+        "label": "悬停"
+      },
+      {
+        "key": "dive",
+        "label": "俯冲"
+      },
+      {
+        "key": "atlas",
+        "label": "图鉴"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "bloom",
+        "label": "辉光",
+        "en": "Bloom",
+        "note": "暗场与柔光，焦点由亮度决定。"
+      }
+    ],
+    "tags": [
+      "旗舰",
+      "3D"
+    ]
+  },
+  {
+    "id": "instruments-command-surface",
+    "title": "命令表面",
+    "en": "Command Surface",
+    "category": "instruments",
+    "categoryTitle": "仪器",
+    "description": "把整个图鉴的动作收进一个键盘入口。",
+    "behaviors": [
+      {
+        "key": "palette",
+        "label": "调色板"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "ai",
+        "label": "AI"
+      },
+      {
+        "key": "recent",
+        "label": "最近"
+      },
+      {
+        "key": "context",
+        "label": "上下文"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      }
+    ],
+    "tags": [
+      "旗舰",
+      "命令"
+    ]
+  },
+  {
+    "id": "instruments-glass-lens",
+    "title": "玻璃切片",
+    "en": "Glass Lens",
+    "category": "instruments",
+    "categoryTitle": "仪器",
+    "description": "拖一枚镜片越过文字，折射和放大同时发生。",
+    "behaviors": [
+      {
+        "key": "lens",
+        "label": "镜片"
+      },
+      {
+        "key": "sweep",
+        "label": "扫光"
+      },
+      {
+        "key": "split",
+        "label": "分裂"
+      },
+      {
+        "key": "grid",
+        "label": "网格"
+      },
+      {
+        "key": "magnify",
+        "label": "放大"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "glass",
+        "label": "玻璃",
+        "en": "Glass",
+        "note": "半透明表面、模糊与高光，边界由光决定。"
+      }
+    ],
+    "tags": [
+      "旗舰",
+      "材质"
+    ]
+  },
+  {
+    "id": "instruments-spring-ledger",
+    "title": "弹簧账本",
+    "en": "Spring Ledger",
+    "category": "instruments",
+    "categoryTitle": "仪器",
+    "description": "拖拽排序、打断、回弹，顺序在手里有重量。",
+    "behaviors": [
+      {
+        "key": "drag",
+        "label": "拖拽"
+      },
+      {
+        "key": "reorder",
+        "label": "重排"
+      },
+      {
+        "key": "settle",
+        "label": "稳定"
+      },
+      {
+        "key": "interrupt",
+        "label": "打断"
+      },
+      {
+        "key": "keyboard",
+        "label": "键盘"
+      }
+    ],
+    "materials": [
+      {
+        "key": "paper",
+        "label": "纸面",
+        "en": "Paper",
+        "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+      },
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      }
+    ],
+    "tags": [
+      "旗舰",
+      "动效"
+    ]
+  },
+  {
+    "id": "instruments-radial-picker",
+    "title": "径向选择",
+    "en": "Radial Picker",
+    "category": "instruments",
+    "categoryTitle": "仪器",
+    "description": "从一点向外展开的一组选择，手势和键盘都能到达。",
+    "behaviors": [
+      {
+        "key": "orbit",
+        "label": "轨道"
+      },
+      {
+        "key": "dial",
+        "label": "拨盘"
+      },
+      {
+        "key": "gesture",
+        "label": "手势"
+      },
+      {
+        "key": "nested",
+        "label": "嵌套"
+      },
+      {
+        "key": "keyboard",
+        "label": "键盘"
+      }
+    ],
+    "materials": [
+      {
+        "key": "noir",
+        "label": "墨黑",
+        "en": "Noir",
+        "note": "近黑底、骨白字，边缘只留一根发丝线。"
+      },
+      {
+        "key": "signal",
+        "label": "群青",
+        "en": "Signal",
+        "note": "群青底、骨白字，只有一个信号色。"
+      }
+    ],
+    "tags": [
+      "旗舰",
+      "交互"
+    ]
+  }
+]

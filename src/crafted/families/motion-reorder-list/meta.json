@@ -1,0 +1,48 @@
+{
+  "id": "motion-reorder-list",
+  "title": "重排列表",
+  "en": "Reorder List",
+  "category": "motion",
+  "categoryTitle": "动效",
+  "description": "拖拽、插入和落位，顺序变化要可以被追踪。",
+  "behaviors": [
+    {
+      "key": "drag",
+      "label": "拖拽"
+    },
+    {
+      "key": "spring",
+      "label": "弹簧"
+    },
+    {
+      "key": "keyboard",
+      "label": "键盘"
+    },
+    {
+      "key": "crossfade",
+      "label": "交叉淡化"
+    },
+    {
+      "key": "physics",
+      "label": "物理"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    }
+  ],
+  "tags": [
+    "动效",
+    "列表"
+  ]
+}

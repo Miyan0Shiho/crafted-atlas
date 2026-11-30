@@ -1,0 +1,48 @@
+{
+  "id": "sections-testimonial",
+  "title": "评价",
+  "en": "Testimonial",
+  "category": "sections",
+  "categoryTitle": "区块",
+  "description": "别人的话如何被排版，而不是被装饰。",
+  "behaviors": [
+    {
+      "key": "quote",
+      "label": "引语"
+    },
+    {
+      "key": "carousel",
+      "label": "轮播"
+    },
+    {
+      "key": "wall",
+      "label": "墙"
+    },
+    {
+      "key": "video",
+      "label": "视频"
+    },
+    {
+      "key": "marquee",
+      "label": "跑马灯"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "clay",
+      "label": "陶土",
+      "en": "Clay",
+      "note": "陶土红与米白，柔和但仍有边界。"
+    }
+  ],
+  "tags": [
+    "评价",
+    "区块"
+  ]
+}

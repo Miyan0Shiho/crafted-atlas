@@ -1,0 +1,48 @@
+{
+  "id": "surface-glass",
+  "title": "玻璃",
+  "en": "Glass",
+  "category": "surface",
+  "categoryTitle": "表面",
+  "description": "折射、模糊和边缘光，透明也要有厚度。",
+  "behaviors": [
+    {
+      "key": "lens",
+      "label": "镜片"
+    },
+    {
+      "key": "panel",
+      "label": "面板"
+    },
+    {
+      "key": "button",
+      "label": "按钮"
+    },
+    {
+      "key": "card",
+      "label": "卡片"
+    },
+    {
+      "key": "blur",
+      "label": "模糊"
+    }
+  ],
+  "materials": [
+    {
+      "key": "noir",
+      "label": "墨黑",
+      "en": "Noir",
+      "note": "近黑底、骨白字，边缘只留一根发丝线。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "表面",
+    "材质"
+  ]
+}

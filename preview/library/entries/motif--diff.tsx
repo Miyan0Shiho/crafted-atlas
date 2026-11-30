@@ -1,0 +1,4 @@
+import * as componentModule from "../vendor/motif/ui/motif/diff/index.tsx";
+
+export {componentModule};
+export const metadata={"id": "motif--diff", "lib": "motif", "name": "diff", "entryName": "diff", "title": "Diff", "description": "One file's change, read the way a reviewer reads it: from a patch or from the text before and after, added lines in success, removed in destructive, the words an edited line changed marked within it.", "officialExample": null, "hasChildren": true, "cssVars": {"theme": {"color-success": "var(--success)"}, "light": {"success": "oklch(0.535 0.179 155.331)"}, "dark": {"success": "oklch(0.696 0.17 162.48)"}}, "css": {}, "source": "library/vendor/motif/ui/motif/diff/index.tsx", "category": "agent", "exports": ["useDiff", "Diff", "DiffHeader", "DiffFile", "DiffStat", "DiffContent"], "interfaces": []};

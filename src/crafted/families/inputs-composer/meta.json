@@ -1,0 +1,48 @@
+{
+  "id": "inputs-composer",
+  "title": "输入器",
+  "en": "Composer",
+  "category": "inputs",
+  "categoryTitle": "输入",
+  "description": "一条会生长的输入：文本、附件、提及和发送。",
+  "behaviors": [
+    {
+      "key": "plain",
+      "label": "朴素"
+    },
+    {
+      "key": "mention",
+      "label": "提及"
+    },
+    {
+      "key": "attachment",
+      "label": "附件"
+    },
+    {
+      "key": "voice",
+      "label": "语音"
+    },
+    {
+      "key": "ai",
+      "label": "AI"
+    }
+  ],
+  "materials": [
+    {
+      "key": "paper",
+      "label": "纸面",
+      "en": "Paper",
+      "note": "暖纸底、墨色字、细线，像一页被压平的纸。"
+    },
+    {
+      "key": "glass",
+      "label": "玻璃",
+      "en": "Glass",
+      "note": "半透明表面、模糊与高光，边界由光决定。"
+    }
+  ],
+  "tags": [
+    "输入器",
+    "AI"
+  ]
+}

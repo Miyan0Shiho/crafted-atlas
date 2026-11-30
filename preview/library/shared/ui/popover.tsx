@@ -1,0 +1,12 @@
+import * as React from 'react';
+import { Popover as Primitive } from 'radix-ui';
+import { cn } from '../utils';
+export const Popover=Primitive.Root;
+export const PopoverTrigger=Primitive.Trigger;
+export const PopoverAnchor=Primitive.Anchor;
+export const PopoverClose=Primitive.Close;
+export const PopoverContent=React.forwardRef<React.ElementRef<typeof Primitive.Content>,React.ComponentPropsWithoutRef<typeof Primitive.Content>>(({className,align='center',sideOffset=4,...props},ref)=><Primitive.Portal><Primitive.Content ref={ref} data-slot="popover-content" align={align} sideOffset={sideOffset} className={cn('z-50 w-72 rounded-md border bg-popover p-4 text-popover-foreground shadow-md outline-none',className)} {...props}/></Primitive.Portal>);
+export const PopoverHeader=React.forwardRef<HTMLDivElement,React.ComponentProps<'div'>>(({className,...props},ref)=><div ref={ref} className={cn('flex flex-col gap-1.5',className)} {...props}/>);
+export const PopoverTitle=React.forwardRef<HTMLHeadingElement,React.ComponentProps<'h4'>>(({className,...props},ref)=><h4 ref={ref} className={cn('font-medium leading-none',className)} {...props}/>);
+export const PopoverDescription=React.forwardRef<HTMLParagraphElement,React.ComponentProps<'p'>>(({className,...props},ref)=><p ref={ref} className={cn('text-sm text-muted-foreground',className)} {...props}/>);
+PopoverContent.displayName='PopoverContent';PopoverHeader.displayName='PopoverHeader';PopoverTitle.displayName='PopoverTitle';PopoverDescription.displayName='PopoverDescription';
