@@ -1,8 +1,8 @@
-.root { position: relative; width: 100%; min-height: clamp(380px, 58vh, 640px); background: var(--void); }
+.root { position: relative; width: 100%; min-height: clamp(380px, 58vh, 640px); background: var(--bg-deep); }
 .root > div { min-height: inherit; }
-.placeholder { min-height: inherit; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: clamp(24px, 4vw, 44px); background: linear-gradient(to right, rgba(244,239,228,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(244,239,228,0.06) 1px, transparent 1px), radial-gradient(ellipse at 70% 30%, rgba(31,51,255,0.24), transparent 60%), var(--void); background-size: 26px 26px, 26px 26px, auto, auto; color: var(--paper); }
-.placeholder span { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.14em; color: rgba(244,239,228,0.5); }
+.placeholder { min-height: inherit; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: clamp(24px, 4vw, 44px); background: linear-gradient(to right, rgba(244,239,228,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(244,239,228,0.06) 1px, transparent 1px), radial-gradient(ellipse at 70% 30%, rgba(31,51,255,0.24), transparent 60%), var(--bg-deep); background-size: 26px 26px, 26px 26px, auto, auto; color: var(--fg); }
+.placeholder span { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; color: rgba(244,239,228,0.5); }
 .placeholder b { font-family: var(--font-display); font-size: clamp(30px, 4vw, 56px); font-weight: 400; letter-spacing: -0.03em; }
-.placeholder p { max-width: 48ch; font-size: 12px; line-height: 1.8; color: rgba(244,239,228,0.55); }
+.placeholder p { max-width: 48ch; font-size: 15px; line-height: 1.8; color: rgba(244,239,228,0.55); }
 .placeholder i { width: 40px; height: 40px; border: 1px solid rgba(244,239,228,0.35); border-radius: 50%; }
-.iframe { display: block; width: 100%; min-height: clamp(380px, 58vh, 640px); border: 0; background: var(--paper); }
+.iframe { display: block; width: 100%; min-height: clamp(380px, 58vh, 640px); border: 0; background: var(--bg-deep); }

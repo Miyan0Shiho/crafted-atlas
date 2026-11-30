@@ -153,9 +153,10 @@
   opacity: 1;
 }
 .deckCard::before { content: ''; position: absolute; inset: 0; opacity: 0.9; }
-.artMist::before { background: radial-gradient(ellipse at 30% 20%, color-mix(in srgb, var(--c-fg) 24%, transparent), transparent 55%), linear-gradient(160deg, var(--c-bg-2), color-mix(in srgb, var(--c-accent) 18%, var(--c-bg))); }
-.artRiver::before { background: repeating-linear-gradient(115deg, color-mix(in srgb, var(--c-fg) 10%, transparent) 0 1px, transparent 1px 14px), linear-gradient(170deg, var(--c-surface-2), var(--c-bg-2)); }
-.artPeak::before { background: conic-gradient(from 210deg at 50% 100%, color-mix(in srgb, var(--c-accent) 26%, transparent), transparent 32%), linear-gradient(180deg, var(--c-surface), var(--c-bg-2)); }
+.artMist::before, .artRiver::before, .artPeak::before { background-image: linear-gradient(to top, rgba(4, 5, 4, 0.72), rgba(4, 5, 4, 0.08) 52%, rgba(4, 5, 4, 0.22)), var(--art); background-size: cover, cover; background-position: center, center; background-repeat: no-repeat; filter: saturate(0.82) contrast(1.02); }
+.artMist::before { background-position: center 62%; }
+.artRiver::before { background-position: center 48%; }
+.artPeak::before { background-position: center 40%; }
 .deckCard[data-offset='1'] { z-index: 2; transform: translateX(27%) rotate(4deg) scale(0.9); opacity: 0.72; filter: saturate(0.6); }
 .deckCard[data-offset='2'] { transform: translateX(-27%) rotate(-4deg) scale(0.86); opacity: 0.6; filter: saturate(0.4); }
 .deckCard > * { position: relative; z-index: 2; }

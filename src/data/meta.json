@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-11-30T10:49:44.333Z",
+  "total": 1069,
+  "crafted": 370,
+  "source": 699,
+  "categories": {
+    "actions": 50,
+    "inputs": 96,
+    "navigation": 89,
+    "overlays": 64,
+    "feedback": 81,
+    "data": 42,
+    "cards": 100,
+    "sections": 56,
+    "ai": 81,
+    "type": 107,
+    "motion": 48,
+    "surface": 245,
+    "instruments": 10
+  },
+  "libraries": {
+    "reactbits": 212,
+    "cult-ui": 122,
+    "smoothui": 144,
+    "magicui": 99,
+    "kokonut": 69,
+    "motion-primitives": 24,
+    "motif": 29
+  }
+}

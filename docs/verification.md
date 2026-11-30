@@ -1,67 +1,93 @@
 # 验证 / Verification
 
-以下记录来自 2026-11-30 的本地仓库、脚本报告和真实浏览器检查。报告未携带提交哈希，不能作为未来版本的永久结论；复查时以仓库当前文件和重新运行的命令为准。
+以下记录来自 2026-11-30 的本地仓库、脚本报告和真实浏览器检查。报告未携带提交哈希，不能作为未来版本的永久结论；复查时以仓库当前文件和重新运行命令为准。
+
+## 本轮覆盖
+
+- 统一深色展廊外壳、类型系统、页头页脚和语言切换。
+- 球体精选抽样、悬停展签、方向筛选、拖动惯性、分帧渲染与键盘旋转。
+- 图鉴方向/来源/类别/库筛选、移动端折叠筛选、滚动位置恢复。
+- 列表实时预览、重播、窄屏与减少动态下的按需播放。
+- 标本详情的信息顺序：标题与操作在前、预览紧随、元数据与提示词在后。
+- 路径、来源、方法页的中英文文案和统一排版。
+- 自托管字体、展示摄影、球体纹理与代表作品缩略图重生成。
 
 ## 实际证据
 
 | 范围 | 证据与结果 | 能说明什么 |
 | --- | --- | --- |
 | Manifest | 1,069 条记录、1,069 个唯一 id；370 crafted、699 source、37 个 crafted 族、7 个来源库 | 数量与来源结构一致 |
-| 静态资源 | `scripts/thumb-audit.json`：1,069 张 WebP 全部存在，缺失 0；17 张来源缩略图被低方差规则标记，已人工抽查为极简/深色画面 | 文件与字段完整；低方差标记不是自动审美验收 |
-| Crafted 缩略图 | 370 件全部截图；270 件首批 + 100 件增量；4 件 popover 因超时重拍；2 件 noir 在 lazy 内容完成前拍到 loading，已延长等待后重拍 | 截图与转码完成；不等于逐件交互验收 |
-| Crafted 预览 QA | `scripts/qa-report.json` 中 270/270 通过（最后完整批次） | 390×844 与 1280×800 的 mounted、异常、横向溢出检查 |
-| Source 预览 QA | 31 件失败（24 个 390px 溢出、7 个运行时错误）已从目录排除；保留 699 件，完整批次 699/699 通过 | 来源目录只保留通过 mounted/溢出的条目；排除清单见 `scripts/excluded-source-qa.json` |
-| TypeScript | `pnpm exec tsc --noEmit` → exit 0 | 当前类型检查通过 |
-| 单元测试 | `pnpm exec vitest run` → 4/4 passed | manifest 数量、唯一性、字段、7 库、37 族 × 10 版 |
-| E2E | `pnpm test:e2e` → 3/3 passed（约 8.4s） | 首页 canvas、CRAFTED 筛选、搜索、详情、route、sources、390px 四路由无横向溢出 |
-| 生产构建 | `pnpm build` → exit 0；20,038 个模块；dist/ 约 39 MB | 本机构建通过；远端 CI 与 Pages 已有独立运行记录 |
-| 页面截图 | `docs/evidence/` 下的 home/atlas/route/specimen/sources/about 桌面与移动截图 | 视觉检查的当前快照，不证明所有状态 |
+| 静态资源 | scripts/thumb-audit.json：1,069 张 WebP 全部存在，缺失 0；17 张来源缩略图被低方差规则标记 | 文件与字段完整；低方差标记不是自动审美验收 |
+| 代表作品 | 首屏画廊、项目卡 10 个版本与两张球体相关缩略图已重拍；球体纹理重新生成（280 格） | 新摄影与场景已进入缩略图和球体 |
+| TypeScript | pnpm exec tsc --noEmit → exit 0 | 当前类型检查通过 |
+| 单元测试 | pnpm exec vitest run → 4/4 passed | manifest 数量、唯一性、字段、7 库、37 族 × 10 版 |
+| E2E | pnpm test:e2e → 8/8 passed（约 1 分钟） | 首页画布、筛选、搜索、动效预览、详情、英文外壳、方向筛选、返回滚动恢复、移动筛选折叠、减少动态、390px 四路由无横向溢出 |
+| 生产构建 | pnpm build → exit 0；dist/ 约 39 MB | 本机构建通过；GitHub Pages base 生成路径已检查 |
+| 生产预览 | 4180 预览：4 个字体文件 loaded；首页/关于页无 pageerror；英文壳层扫描中文残留为 0 | 构建产物可运行，字体与英文文案实际生效 |
+| 页面截图 | docs/evidence/ 的 home/atlas/route/specimen/sources/about 桌面与移动截图已更新 | 视觉检查的当前快照，不证明所有状态 |
 
-## 来源 QA 的边界
+E2E 用例包括：
 
-来源组件来自 7 个库的 730 件重写/重排版本。最终 QA 批次检查了全部 730 件；31 件因 390px 溢出或运行时错误被排除，保留 699 件并全部通过 mounted/横向溢出检查。排除不是修复，完整清单在 `scripts/qa-report.json` 与 `scripts/excluded-source-qa.json`；读者仍应把来源区视为「可浏览的库 + 已保留署名」，而不是完整无障碍验收。
+1. 首页 → 图鉴 → 手作筛选 → 搜索 → 卡片动效 → 详情。
+2. 中文/英文切换后的导航、标题、筛选和搜索框。
+3. 方向筛选写入 URL 并可重置。
+4. 从图鉴进入详情后返回，category 参数和滚动位置保留。
+5. 390px 下筛选面板默认折叠，点击“筛选”后展开。
+6. prefers-reduced-motion 下列表不自动挂载 iframe。
+7. 路径首件与来源页署名。
+8. 390px 首页、图鉴、路径、来源无横向溢出。
 
-手作区（370 件）有完整缩略图、270 件完整 QA、100 件截图抽查；它的验收强于来源区。
+## 独立评审与返工
 
-## 页面与移动
+两轮评审由不同 Agent 完成，只评审、不改代码，使用真实浏览器与截图。
 
-使用本机 Chrome 的 Playwright headless，复用 http://127.0.0.1:4179，检查首页、Atlas、Route、Sources、About 和标本详情。1440×900 与 390×844 下无 pageerror；E2E 的 390px 用例检查了首页、Atlas、Route、Sources 的 document 横向宽度，均未超过视口 1px 以上。
+第一轮主要指出：英文模式外壳与路径条目仍混用中文；英文详情出现模板句和介词拼接错误；图鉴返回丢失滚动位置；移动展签被压成一行；行为/材质控件无分组；同族双材质在列表里无法区分；详情下半段重复首屏；球体筛选数字口径不清、命中反馈弱；球体悬停只有底部展签；路径页场景句复用；搜索框出现两个清除按钮。以上均已在代码中处理，并补充了返回滚动、移动筛选、减少动态与双语 E2E。
 
-这些检查覆盖渲染、导航、筛选、搜索、详情和基本响应式；不覆盖读屏、焦点恢复、减少动态的逐件行为、真实移动设备、Safari/Firefox、WebGL 故障和 GitHub Pages 子路径在生产环境的行为。
+第二轮复核确认多数问题已修复，又指出：1024px 详情头部把标题压到操作区下方；移动展签仍截断；详情下半段仍复述首屏；英文用途句语法不顺；移动控件触控高度和分组不足；移动路径索引只剩编号且第 10 站被截；英文方向卡残留一个中文“全部”。这些也已修复：详情头部断点提前到 1100px，移动展签取消行数截断，详情下半段改为材质与运行方式，英文用途改为名词短语，移动控件至少 44px 且按组分隔，路径索引改两行完整显示，方向卡 CTA 完成英文。
 
-## 未覆盖 / 已知限制
+未完成复核：Safari/Firefox、真实移动设备、读屏逐件验收；来源预览中的第三方脚本警告；作品画面内部的文字不随站点语言切换。
 
-- 730 件来源中 31 件因 390px 溢出/运行时错误被排除；保留的 699 件通过最终 QA。排除件未逐项修复。
-- 17 张来源缩略图被低方差规则标记；部分可能是极简/深色画面，需逐件目视。
-- 没有帧率、Lighthouse、Core Web Vitals 或跨设备性能基线。球体 280 实例、纹理 908,286 字节、像素比上限 1.75 是实现事实，不是 benchmark。
-- 来源缩略图依赖仓库外的 legacy 截图；球体生成依赖 macOS 字体。完整重生成前先核对输入，不要把不可复现的步骤写成已通过。
-- CI 配置已写入，但本次未核实远端 CI 或 GitHub Pages 部署结果；以实际运行日志为准。
+## 性能相关事实
+
+- 首页球体 280 个实例，共享 public/orb-atlas.webp（约 1.13 MB）；像素比上限 2；离屏或文档隐藏时停止绘制。
+- 页面按路由懒加载。页脚与“关于”读取 src/data/meta.json，不再为每个页面加载完整 1.48 MB 标本记录。
+- 本机生产预览中，首页加载的 JS 资源 transferSize 合计约 443 KB（含运行时、React、specimens 共享块和首屏球体代码）；这是单机实测，不是跨设备预算。
+- 图鉴从 36 张卡片开始；列表 iframe 只在悬停/聚焦/显式播放时挂载，窄屏和减少动态不自动播放。
+- 球体筛选、卡片进入和页面切换都在帧循环或 CSS 过渡中完成，不触发整页重载。
+
+## 已知限制
+
+- 来源组件中仍会出现第三方 React 控制台警告，例如在组件渲染中插入 script；它们来自预览 iframe，不影响站点外壳。本轮没有逐件修复来源实现。
+- 17 张来源缩略图被低方差规则标记；部分可能是极简/深色画面，仍需目视。
+- 没有帧率、Lighthouse、Core Web Vitals 或真实移动设备基线；球体纹理大小和像素比只是实现事实。
+- 来源缩略图脚本仍依赖仓库外 legacy 截图；球体脚本依赖 macOS 字体路径。完整重生成前先核对输入。
+- 未完成全量读屏、Safari/Firefox、WebGL 故障和每一件的键盘/减少动态逐项验收。
+- 展示摄影来自 Unsplash，按 Unsplash License 使用；发布前如需商业使用，应再次核对图片范围。
 
 ## 复现
 
 从仓库根目录运行，已有开发服务器时不要重复启动。
 
-```sh
-pnpm install --frozen-lockfile
-pnpm exec tsc --noEmit
-pnpm exec vitest run
-pnpm build
-pnpm test:e2e
-```
+    pnpm install --frozen-lockfile
+    pnpm exec tsc --noEmit
+    pnpm exec vitest run
+    pnpm test:e2e
+    pnpm build
+
+生产预览：
+
+    pnpm preview
+    # http://127.0.0.1:4180/
 
 单件预览截图使用 4179 与系统 Chrome：
 
-```sh
-node scripts/shot-test.mjs 'http://127.0.0.1:4179/craft-preview.html?id=crafted--actions-button--solid--paper&capture=1' /tmp/crafted-button.png
-node scripts/shot-page.mjs 'http://127.0.0.1:4179/#/atlas' /tmp/atlas-390.png 390 844
-```
+    node scripts/shot-test.mjs 'http://127.0.0.1:4179/craft-preview.html?id=crafted--actions-button--solid--paper&capture=1' /tmp/crafted-button.png
+    node scripts/shot-page.mjs 'http://127.0.0.1:4179/#/atlas' /tmp/atlas-390.png 390 844
 
 素材维护：
 
-```sh
-pnpm thumbs:source      # 来源缩略图，需要 legacy 截图
-pnpm thumbs:crafted     # 手作截图 + WebP 转码
-pnpm thumbs:audit       # 1,069 张存在性/低方差审计
-pnpm orb:atlas          # 280 件球体纹理
-pnpm catalog:manifest   # 合并 manifest
-```
+    pnpm thumbs:source      # 来源缩略图，需要 legacy 截图
+    pnpm thumbs:crafted     # 手作截图 + WebP 转码
+    pnpm thumbs:audit       # 1,069 张存在性/低方差审计
+    pnpm orb:atlas          # 280 件球体纹理
+    pnpm catalog:manifest   # 合并 manifest

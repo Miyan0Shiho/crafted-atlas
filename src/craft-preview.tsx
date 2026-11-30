@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { Suspense, lazy, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles/tokens.css';
 import { Stage } from './crafted/Stage';
@@ -9,6 +9,8 @@ import familyMeta from './data/family-meta.json';
 const params = new URLSearchParams(location.search);
 const id = params.get('id') || '';
 const capture = params.get('capture') === '1';
+const embed = params.get('embed') === '1';
+const pageMode = params.get('fit') === 'page';
 const parts = id.split('--');
 const familyId = parts[1] || '';
 const variant = parts[2] || '';
@@ -26,6 +28,20 @@ const Component = meta && familyId && variant && tone
 
 function Preview() {
   const reduced = useReducedMotion();
+  const [scale, setScale] = useState(1);
+
+  useEffect(() => {
+    if (!embed || !pageMode) return;
+    const fit = () => {
+      const next = Math.min(window.innerWidth / 640, window.innerHeight / 400);
+      setScale(next);
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(document.documentElement);
+    return () => observer.disconnect();
+  }, []);
+
   useEffect(() => {
     if (!Component) {
       status.status = 'error';
@@ -46,16 +62,23 @@ function Preview() {
   }
 
   return (
+    <div
+      className={embed && pageMode ? 'embed-frame' : undefined}
+      style={embed && pageMode ? { width: 640, height: 400, transform: 'scale(' + scale + ')', transformOrigin: 'top left' } : undefined}
+    >
     <Stage
       tone={tone}
       capture={capture}
-      label={'CRAFTED / ' + meta.title}
-      sublabel={(meta.behaviors.find((b: any) => b.key === variant)?.label || variant) + ' · ' + tone}
+      style={embed && pageMode ? { height: 400 } : undefined}
+      className={embed ? 'embed-stage' : ''}
+      label={embed ? undefined : 'CRAFTED / ' + meta.title}
+      sublabel={embed ? undefined : (meta.behaviors.find((b: any) => b.key === variant)?.label || variant) + ' · ' + tone}
     >
       <Suspense fallback={<div style={{ fontFamily: 'var(--font-mono)', fontSize: 12, opacity: 0.6 }}>LOADING SPECIMEN…</div>}>
         <Component variant={variant} tone={tone} reduced={reduced} seed={Number(meta.id.length + variant.length)} />
       </Suspense>
     </Stage>
+    </div>
   );
 }
 

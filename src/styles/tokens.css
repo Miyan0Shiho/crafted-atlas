@@ -1,43 +1,137 @@
+@font-face {
+  font-family: 'Geist';
+  src: url('../assets/fonts/geist-latin.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('../assets/fonts/instrument-serif-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('../assets/fonts/instrument-serif-italic-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  /* CRAFTED ATLAS — material tokens */
-  --void: #080807;
-  --void-2: #10100e;
-  --paper: #f4efe4;
-  --paper-2: #ece5d7;
-  --ink: #12110f;
-  --ink-2: #2a2823;
-  --muted: #7d776b;
-  --line: rgba(18, 17, 15, 0.16);
-  --line-dark: rgba(244, 239, 228, 0.18);
-  --signal: #1f33ff;
-  --signal-ink: #f4efe4;
-  --bone: #ded6c6;
+  /* CRAFTED ATLAS — obsidian gallery, bone paper, one cobalt signal */
 
-  --font-display: "Instrument Serif", "Noto Serif SC", "Songti SC", serif;
-  --font-sans: "Geist", "Inter", "PingFang SC", "Noto Sans SC", sans-serif;
-  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, monospace;
+  /* surfaces */
+  --bg: #0b0a08;
+  --bg-2: #12110e;
+  --bg-3: #191712;
+  --bg-4: #211e18;
+  --bg-deep: #060605;
+  --void: var(--bg-deep);
+  --void-2: var(--bg-2);
 
-  --gutter: clamp(18px, 3.2vw, 48px);
-  --max: 1680px;
+  /* text */
+  --fg: #f3ecdd;
+  --fg-2: #d3cabb;
+  --muted: #a49a8c;
+  --muted-strong: #c0b7a8;
+
+  /* lines */
+  --line: rgba(243, 236, 221, 0.14);
+  --line-strong: rgba(243, 236, 221, 0.3);
+  --line-dark: rgba(18, 16, 12, 0.16);
+
+  /* accent */
+  --signal: #2b3dff;
+  --signal-text: #a8b1ff;
+  --signal-soft: rgba(43, 61, 255, 0.18);
+  --signal-ink: #f3ecdd;
+
+  /* paper material */
+  --paper: #f3ecdd;
+  --paper-2: #e7ddca;
+  --paper-3: #d8cbb4;
+  --ink: #17140f;
+  --ink-2: #3d372d;
+  --bone: #ded4c2;
+
+  --font-display: "Instrument Serif", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-sans: "Geist", "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", "SF Mono", ui-monospace, Menlo, monospace;
+
+  /* type scale — body first; display matches importance, never the reverse */
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 16px;
+  --text-md: clamp(17px, 1.05vw, 19px);
+  --text-lg: clamp(20px, 1.5vw, 25px);
+  --text-xl: clamp(26px, 2.5vw, 38px);
+  --text-2xl: clamp(34px, 3.9vw, 54px);
+  --text-hero: clamp(46px, 5.2vw, 76px);
+
+  --gutter: clamp(20px, 3.4vw, 56px);
+  --max: 1560px;
   --radius: 2px;
+  --radius-sm: 1px;
+
+  --header-h: 70px;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
   --dur-fast: 160ms;
   --dur: 320ms;
-  --dur-slow: 720ms;
+  --dur-slow: 640ms;
 }
 
 * { box-sizing: border-box; }
-html { background: var(--void); color-scheme: dark; }
-body { margin: 0; background: var(--void); color: var(--paper); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+html { background: var(--bg); color-scheme: dark; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
 button, a, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
 a { color: inherit; text-decoration: none; }
-::selection { background: var(--signal); color: var(--signal-ink); }
-:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+::selection { background: var(--signal); color: var(--paper); }
+:focus-visible { outline: 2px solid var(--signal-text); outline-offset: 3px; }
 img, canvas, svg { display: block; max-width: 100%; }
-h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+button { -webkit-tap-highlight-color: transparent; }
+
+@media (max-width: 760px) {
+  :root { --header-h: 58px; }
+  body { font-size: 15px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
+/* embedded live card preview */
+html, body { min-height: 100%; }
+.embed-stage { min-height: 100dvh !important; }
+.embed-stage > div:nth-child(2) { padding: clamp(14px, 3vw, 26px) !important; }
+.embed-stage > div:last-child { display: none; }
+.embed-frame { overflow: hidden; }
+body:has(.embed-frame) { overflow: hidden; background: var(--bg); }

@@ -1,6 +1,8 @@
 import raw from '../data/specimens.json';
-import librariesRaw from '../data/libraries.json';
-import type { Specimen, SpecimenMeta } from './types';
+import { specimenMeta, libraries, formatCount } from './meta';
+import type { Specimen } from './types';
+
+export { specimenMeta, libraries, formatCount };
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const withBase = (path: string) => (path.startsWith('/') ? BASE + path : path);
@@ -10,8 +12,6 @@ export const specimens = (raw.records as Specimen[]).map((record) => ({
   thumb: withBase(record.thumb),
   preview: withBase(record.preview),
 }));
-export const specimenMeta = raw.meta as SpecimenMeta;
-export const libraries = librariesRaw as Record<string, { label: string; license: string; url: string; accent: string }>;
 
 export const byId = new Map(specimens.map((record) => [record.id, record]));
 
@@ -49,7 +49,3 @@ export const ROUTE_IDS = [
 
 export const routeSpecimens = ROUTE_IDS.map(getSpecimen).filter(Boolean) as Specimen[];
 export const featuredSpecimens = HOME_FEATURED.map(getSpecimen).filter(Boolean) as Specimen[];
-
-export function formatCount(n: number) {
-  return n.toLocaleString('en-US');
-}

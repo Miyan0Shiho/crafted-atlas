@@ -1,5 +1,5 @@
 import { lazy, Suspense, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Header } from '../components/Header/Header';
 import { Footer } from '../components/Footer/Footer';
 import { SpecimenCard } from '../components/SpecimenCard/SpecimenCard';
@@ -7,6 +7,9 @@ import { Stage } from '../crafted/Stage';
 import { loadFamilyComponent } from '../crafted/registry';
 import { useReducedMotion } from '../crafted/hooks';
 import familyMeta from '../data/family-meta.json';
+import { routeStudies } from '../data/route';
+import { useI18n } from '../lib/i18n';
+import { behaviorLabel, workCopy, workDetails } from '../lib/copy';
 import { formatCount, getSpecimen, libraries, neighbours, specimenMeta, specimens } from '../lib/specimens';
 import styles from './SpecimenPage.module.css';
 
@@ -14,6 +17,9 @@ const cx = (...values: Array<string | false | undefined>) => values.filter(Boole
 
 export function SpecimenPage() {
   const { id } = useParams();
+  const { lang } = useI18n();
+  const location = useLocation();
+  const navigate = useNavigate();
   const specimen = getSpecimen(id);
   const reduced = useReducedMotion();
   const [variant, setVariant] = useState(specimen?.variety || '');
@@ -22,37 +28,44 @@ export function SpecimenPage() {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [copied, setCopied] = useState(false);
 
-  if (!specimen) {
+  const isCrafted = specimen?.origin === 'crafted';
+  const meta = (familyMeta as any[]).find((item) => item.id === specimen?.family);
+  const lib = specimen?.library ? libraries[specimen.library] : null;
+  const related = specimen ? specimens.filter((record) => record.category === specimen.category && record.id !== specimen.id).slice(0, 4) : [];
+  const nav = specimen ? neighbours(specimen.id) : { prev: undefined, next: undefined };
+  const copy = specimen ? workCopy(specimen, lang) : null;
+  const study = routeStudies.find((item) => item.id === specimen?.id);
+  const sourcePath = 'https://github.com/Miyan0Shiho/crafted-atlas/blob/main/src/crafted/families/' + (specimen?.family || '') + '/index.tsx';
+  const details = specimen ? workDetails(specimen, lang) : null;
+  const useText = copy ? (lang === 'zh' ? copy.use.replace(/^适合/, '') : copy.use.replace(/^For /, '')) : '';
+
+  const LazyFamily = useMemo(
+    () => (isCrafted && specimen ? lazy(async () => ({ default: await loadFamilyComponent(specimen.family) })) : null),
+    [isCrafted, specimen],
+  );
+
+  if (!specimen || !copy) {
     return (
       <div className="site">
         <Header />
         <main className="wrap" style={{ minHeight: '62vh', paddingBlock: 120 }}>
-          <p className="eyebrow">404 / SPECIMEN NOT FOUND</p>
-          <h1 className="display" style={{ fontSize: 'clamp(48px, 8vw, 120px)', marginTop: 20 }}>这件标本不存在。</h1>
-          <Link to="/atlas" className="btn" style={{ marginTop: 30 }}>回到图鉴</Link>
+          <p className="eyebrow">{lang === 'zh' ? '404 / 没有这件作品' : '404 / specimen not found'}</p>
+          <h1 className="display" style={{ fontSize: 'clamp(40px, 6vw, 72px)', marginTop: 20 }}>
+            {lang === 'zh' ? '这件作品不存在。' : 'This specimen does not exist.'}
+          </h1>
+          <Link to="/atlas" className="btn" style={{ marginTop: 28 }}>{lang === 'zh' ? '回到图鉴' : 'Back to the atlas'}</Link>
         </main>
         <Footer />
       </div>
     );
   }
 
-  const isCrafted = specimen.origin === 'crafted';
-  const displayTitle = isCrafted ? specimen.title : specimen.en;
-  const meta = (familyMeta as any[]).find((item) => item.id === specimen.family);
-  const lib = specimen.library ? libraries[specimen.library] : null;
-  const related = specimens.filter((record) => record.category === specimen.category && record.id !== specimen.id).slice(0, 4);
-  const nav = neighbours(specimen.id);
-
-  const LazyFamily = useMemo(
-    () => (isCrafted ? lazy(async () => ({ default: await loadFamilyComponent(specimen.family) })) : null),
-    [isCrafted, specimen.family],
-  );
-
   const behaviors = meta?.behaviors || [];
   const materials = meta?.materials || [];
   const currentBehavior = behaviors.find((item: any) => item.key === variant);
   const currentMaterial = materials.find((item: any) => item.key === tone);
-  const sourcePath = 'https://github.com/Miyan0Shiho/crafted-atlas/blob/main/src/crafted/families/' + specimen.family + '/index.tsx';
+  const origin = isCrafted ? (lang === 'zh' ? '手作版本' : 'Crafted edition') : (lang === 'zh' ? '来源重写' : 'Rewritten source');
+  const libraryName = isCrafted ? 'CRAFTED ATLAS' : (lib?.label || specimen.libraryLabel);
 
   const copyPrompt = async () => {
     try {
@@ -65,6 +78,13 @@ export function SpecimenPage() {
   };
 
   const replayDemo = () => setReplay((value) => value + 1);
+  const goBack = () => {
+    if (location.state && (location.state as { from?: string }).from) navigate(-1);
+    else navigate('/atlas');
+  };
+  const instruction = study?.instruction || (isCrafted
+    ? (lang === 'zh' ? '切换行为与材质，或直接在画面里操作。' : 'Switch behaviour and material, or use the scene directly.')
+    : (lang === 'zh' ? '在预览里直接操作；需要对照时打开原件。' : 'Use the preview directly, or open the original to compare.'));
 
   return (
     <div className="site">
@@ -73,33 +93,38 @@ export function SpecimenPage() {
         <section className={styles.head}>
           <div className="wrap">
             <div className={styles.crumbs}>
-              <Link to="/atlas">ATLAS</Link>
+              <button type="button" onClick={goBack} className={styles.back}>← {lang === 'zh' ? '返回' : 'Back'}</button>
+              <Link to="/atlas">{lang === 'zh' ? '图鉴' : 'Atlas'}</Link>
               <span>/</span>
-              <span>{specimen.categoryTitle}</span>
-              <span>/</span>
-              <span>{specimen.originLabel}</span>
+              <Link to={'/atlas?category=' + specimen.category}>{copy.category}</Link>
               <span className={styles.crumbNo}>№{String(specimen.no).padStart(4, '0')}</span>
             </div>
-            <div className={styles.titleGrid}>
-              <div>
+            <div className={styles.headGrid}>
+              <div className={styles.headMain}>
                 <div className={styles.kicker}>
-                  <span className={cx(styles.originTag, isCrafted ? styles.crafted : styles.source)}>{specimen.originLabel}</span>
-                  <span>{specimen.categoryTitle}</span>
+                  <span className={cx(styles.originTag, isCrafted ? styles.crafted : styles.source)}>{origin}</span>
+                  <span>{copy.category}</span>
                   <span>·</span>
-                  <span>{specimen.license}</span>
+                  <span>{libraryName}</span>
+                  <span>·</span>
+                  <span>{isCrafted ? (lang === 'zh' ? 'MIT · 本站原创' : 'MIT · this site') : specimen.license}</span>
                 </div>
-                <h1 className={styles.title}>{displayTitle}</h1>
-                <p className={styles.en}>{isCrafted ? specimen.en : specimen.categoryTitle + ' / ' + specimen.libraryLabel}</p>
+                <h1 className={styles.title}>{copy.title}</h1>
+                <p className={styles.desc}>{copy.description}</p>
+                <p className={styles.use}><b>{lang === 'zh' ? '适合' : 'Typically used in'}</b>{lang === 'en' ? ' ' : ''}{useText}</p>
               </div>
-              <div className={styles.headMeta}>
-                <p>{specimen.note}</p>
-                <div className={styles.metaRows}>
-                  <span><b>FAMILY</b>{specimen.familyTitle}</span>
-                  <span><b>BEHAVIOUR</b>{currentBehavior?.label || specimen.varietyLabel}</span>
-                  <span><b>MATERIAL</b>{currentMaterial?.label || specimen.materialLabel}</span>
-                  <span><b>ORIGIN</b>{isCrafted ? Math.round(specimenMeta.crafted / 10) + '-family crafted system' : specimen.libraryLabel}</span>
+              <aside className={styles.headAside}>
+                <div className={styles.headActions}>
+                  <a className="btn" href={specimen.preview} target="_blank" rel="noreferrer">{lang === 'zh' ? '单独打开预览' : 'Open preview'} <span aria-hidden="true">↗</span></a>
+                  <button type="button" className={styles.copyBtn} onClick={copyPrompt}>{copied ? (lang === 'zh' ? '已复制' : 'Copied') : (lang === 'zh' ? '复制提示词' : 'Copy prompt')}</button>
                 </div>
-              </div>
+                <dl className={styles.quickMeta}>
+                  <div><dt>{lang === 'zh' ? '编号' : 'No.'}</dt><dd>№{String(specimen.no).padStart(4, '0')}</dd></div>
+                  <div><dt>{lang === 'zh' ? '行为' : 'Behaviour'}</dt><dd>{behaviorLabel(variant, currentBehavior?.label || specimen.varietyLabel, lang)}</dd></div>
+                  <div><dt>{lang === 'zh' ? '材质' : 'Material'}</dt><dd>{lang === 'zh' ? (currentMaterial?.label || specimen.materialLabel) : (currentMaterial?.en || specimen.materialLabel)}</dd></div>
+                  <div><dt>{lang === 'zh' ? '来源' : 'Source'}</dt><dd>{libraryName}</dd></div>
+                </dl>
+              </aside>
             </div>
           </div>
         </section>
@@ -109,46 +134,55 @@ export function SpecimenPage() {
             <div className={styles.stageBar}>
               <div className={styles.stageStatus}>
                 <i />
-                <span>LIVE SPECIMEN</span>
-                <span className={styles.stageDim}>{isCrafted ? 'CRAFTED / INLINE' : 'SOURCE / ISOLATED IFRAME'}</span>
+                <span>{lang === 'zh' ? '实时预览' : 'Live preview'}</span>
+                <span className={styles.stageDim}>{isCrafted ? (lang === 'zh' ? '本站手作' : 'crafted inline') : (lang === 'zh' ? '隔离运行' : 'isolated iframe')}</span>
               </div>
               <div className={styles.stageActions}>
                 {isCrafted ? (
                   <>
-                    <div className={styles.segmented} role="group" aria-label="行为切换">
-                      {behaviors.map((item: any) => (
-                        <button key={item.key} type="button" aria-pressed={variant === item.key} className={variant === item.key ? styles.segActive : ''} onClick={() => { setVariant(item.key); replayDemo(); }}>
-                          {item.label}
-                        </button>
-                      ))}
+                    <div className={styles.segGroup}>
+                      <span className={styles.segLabel}>{lang === 'zh' ? '行为' : 'Behaviour'}</span>
+                      <div className={styles.segmented} role="group" aria-label={lang === 'zh' ? '切换行为' : 'Switch behaviour'}>
+                        {behaviors.map((item: any) => (
+                          <button key={item.key} type="button" aria-pressed={variant === item.key} className={variant === item.key ? styles.segActive : ''} onClick={() => { setVariant(item.key); replayDemo(); }}>
+                            {behaviorLabel(item.key, item.label, lang)}
+                          </button>
+                        ))}
+                      </div>
                     </div>
-                    <div className={styles.segmented} role="group" aria-label="材质切换">
-                      {materials.map((item: any) => (
-                        <button key={item.key} type="button" aria-pressed={tone === item.key} className={tone === item.key ? styles.segActive : ''} onClick={() => { setTone(item.key); replayDemo(); }}>
-                          {item.label}
-                        </button>
-                      ))}
+                    <div className={styles.segGroup}>
+                      <span className={styles.segLabel}>{lang === 'zh' ? '材质' : 'Material'}</span>
+                      <div className={styles.segmented} role="group" aria-label={lang === 'zh' ? '切换材质' : 'Switch material'}>
+                        {materials.map((item: any) => (
+                          <button key={item.key} type="button" aria-pressed={tone === item.key} className={tone === item.key ? styles.segActive : ''} onClick={() => { setTone(item.key); replayDemo(); }}>
+                            {lang === 'zh' ? item.label : item.en}
+                          </button>
+                        ))}
+                      </div>
                     </div>
                   </>
                 ) : (
-                  <div className={styles.segmented} role="group" aria-label="预览明暗">
-                    <button type="button" aria-pressed={theme === 'light'} className={theme === 'light' ? styles.segActive : ''} onClick={() => setTheme('light')}>LIGHT</button>
-                    <button type="button" aria-pressed={theme === 'dark'} className={theme === 'dark' ? styles.segActive : ''} onClick={() => setTheme('dark')}>DARK</button>
+                  <div className={styles.segGroup}>
+                    <span className={styles.segLabel}>{lang === 'zh' ? '预览' : 'Preview'}</span>
+                    <div className={styles.segmented} role="group" aria-label={lang === 'zh' ? '预览明暗' : 'Preview theme'}>
+                      <button type="button" aria-pressed={theme === 'light'} className={theme === 'light' ? styles.segActive : ''} onClick={() => setTheme('light')}>{lang === 'zh' ? '浅色' : 'Light'}</button>
+                      <button type="button" aria-pressed={theme === 'dark'} className={theme === 'dark' ? styles.segActive : ''} onClick={() => setTheme('dark')}>{lang === 'zh' ? '深色' : 'Dark'}</button>
+                    </div>
                   </div>
                 )}
-                <button type="button" className={styles.replayBtn} onClick={replayDemo}>REPLAY ↻</button>
-                <a className={styles.rawLink} href={specimen.preview} target="_blank" rel="noreferrer">RAW ↗</a>
+                <button type="button" className={styles.replayBtn} onClick={replayDemo}>{lang === 'zh' ? '重播 ↻' : 'Replay ↻'}</button>
+                <a className={styles.rawLink} href={specimen.preview} target="_blank" rel="noreferrer">{lang === 'zh' ? '原始页面' : 'Raw'} ↗</a>
               </div>
             </div>
 
-            <div className={styles.stageFrame}>
+            <div className={styles.stageFrame} style={{ viewTransitionName: 'specimen-' + specimen.id }}>
               {isCrafted && LazyFamily ? (
-                <Suspense fallback={<div className={styles.loading}>装载组件…</div>}>
+                <Suspense fallback={<div className={styles.loading}>{lang === 'zh' ? '正在装载组件…' : 'Loading component…'}</div>}>
                   <Stage
                     key={variant + tone + replay}
                     tone={tone}
-                    label={'CRAFTED / ' + (meta?.title || specimen.familyTitle)}
-                    sublabel={(currentBehavior?.label || variant) + ' · ' + (currentMaterial?.label || tone)}
+                    label={'CRAFTED / ' + (lang === 'zh' ? (meta?.title || specimen.familyTitle) : (meta?.en || specimen.familyEn || specimen.familyTitle))}
+                    sublabel={behaviorLabel(variant, currentBehavior?.label || variant, lang) + ' · ' + (lang === 'zh' ? (currentMaterial?.label || tone) : (currentMaterial?.en || tone))}
                   >
                     <LazyFamily variant={variant} tone={tone} reduced={reduced} seed={specimen.no} />
                   </Stage>
@@ -158,68 +192,63 @@ export function SpecimenPage() {
                   key={theme + replay}
                   className={styles.iframe}
                   src={specimen.preview + '&theme=' + theme + '&replay=' + replay}
-                  title={specimen.title + ' 实时预览'}
+                  title={copy.title + (lang === 'zh' ? ' 实时预览' : ' live preview')}
                   loading="eager"
                 />
               )}
             </div>
 
             <div className={styles.stageFoot}>
-              <span>{isCrafted ? '切换行为与材质，组件会重新挂载；状态不会互相污染。' : '来源组件在隔离 iframe 中运行，样式不会污染本站。'}</span>
-              <span>{isCrafted ? 'CRAFTED EDITION' : 'REWRITTEN SOURCE'} / {formatCount(specimenMeta.total)} TOTAL</span>
+              <span>{instruction}</span>
+              <span>{isCrafted ? (lang === 'zh' ? '手作版本' : 'Crafted edition') : (lang === 'zh' ? '来源重写' : 'Rewritten source')} / {formatCount(specimenMeta.total)} {lang === 'zh' ? '件' : 'total'}</span>
             </div>
           </div>
         </section>
 
-        <section className={styles.body}>
+        <section className={styles.info}>
           <div className="wrap">
-            <div className={styles.bodyGrid}>
-              <div className={styles.noteCol}>
-                <span className="eyebrow">FIELD NOTE</span>
-                <h2>它解决什么。</h2>
-                <p className={styles.bigNote}>{specimen.note}</p>
-                <p className={styles.bodyText}>
-                  {isCrafted
-                    ? '这是 ' + Math.round(specimenMeta.crafted / 10) + ' 个组件族里的一件手作版本。五组行为与两种材质由同一套 token 驱动；切换只改变参数与渲染路径，不复制整份代码。'
-                    : '这件来源组件保留了原始交互与命名，我们把它重排到本站的 token 与字体环境里，并补上键盘、减少动态与窄屏检查。许可证与原件链接保留在右侧。'}
-                </p>
-                <div className={styles.promptBox}>
-                  <div className={styles.promptHead}>
-                    <span>PROMPT / 可直接交给 AI</span>
-                    <button type="button" onClick={copyPrompt}>{copied ? '已复制' : '复制提示词'}</button>
+            <div className={styles.infoGrid}>
+              <article className={styles.noteCol}>
+                <span className="eyebrow">{lang === 'zh' ? '这件作品' : 'The work'}</span>
+                <h2>{lang === 'zh' ? '这一版的差别。' : 'What this edition changes.'}</h2>
+                <p className={styles.bigNote}>{details?.materialNote}</p>
+                <p className={styles.bodyText}>{details?.implementation}</p>
+                <details className={styles.promptBox}>
+                  <summary>{lang === 'zh' ? '查看提示词，交给 AI 复现' : 'Read the prompt for AI recreation'}</summary>
+                  <div className={styles.promptBody}>
+                    <p>{specimen.prompt}</p>
+                    <button type="button" onClick={copyPrompt}>{copied ? (lang === 'zh' ? '已复制' : 'Copied') : (lang === 'zh' ? '复制提示词' : 'Copy prompt')}</button>
                   </div>
-                  <p>{specimen.prompt}</p>
-                </div>
-              </div>
+                </details>
+              </article>
 
               <aside className={styles.dataCol}>
                 <div className={styles.dataBlock}>
-                  <span className="eyebrow">SPECIMEN DATA</span>
+                  <span className="eyebrow">{lang === 'zh' ? '作品数据' : 'Specimen data'}</span>
                   <dl>
-                    <div><dt>编号</dt><dd>№{String(specimen.no).padStart(4, '0')}</dd></div>
-                    <div><dt>来源</dt><dd>{isCrafted ? 'CRAFTED ATLAS' : specimen.libraryLabel}</dd></div>
-                    <div><dt>类别</dt><dd>{specimen.categoryTitle}</dd></div>
-                    <div><dt>行为</dt><dd>{currentBehavior?.label || specimen.varietyLabel}</dd></div>
-                    <div><dt>材质</dt><dd>{currentMaterial?.label || specimen.materialLabel}</dd></div>
-                    <div><dt>许可</dt><dd>{specimen.license}</dd></div>
+                    <div><dt>{lang === 'zh' ? '编号' : 'No.'}</dt><dd>№{String(specimen.no).padStart(4, '0')}</dd></div>
+                    <div><dt>{lang === 'zh' ? '类别' : 'Category'}</dt><dd>{copy.category}</dd></div>
+                    <div><dt>{lang === 'zh' ? '行为' : 'Behaviour'}</dt><dd>{behaviorLabel(variant, currentBehavior?.label || specimen.varietyLabel, lang)}</dd></div>
+                    <div><dt>{lang === 'zh' ? '材质' : 'Material'}</dt><dd>{lang === 'zh' ? (currentMaterial?.label || specimen.materialLabel) : (currentMaterial?.en || specimen.materialLabel)}</dd></div>
+                    <div><dt>{lang === 'zh' ? '来源' : 'Source'}</dt><dd>{libraryName}</dd></div>
+                    <div><dt>{lang === 'zh' ? '许可' : 'License'}</dt><dd>{specimen.license}</dd></div>
                   </dl>
                 </div>
                 <div className={styles.linkBlock}>
-                  <span className="eyebrow">SOURCE</span>
+                  <span className="eyebrow">{lang === 'zh' ? '源码与原件' : 'Code and original'}</span>
                   {isCrafted ? (
-                    <a href={sourcePath} target="_blank" rel="noreferrer">在 GitHub 读组件源码 ↗</a>
+                    <a href={sourcePath} target="_blank" rel="noreferrer">{lang === 'zh' ? '在 GitHub 读组件源码' : 'Read the source on GitHub'} ↗</a>
                   ) : (
                     <>
-                      <a href={specimen.sourceUrl} target="_blank" rel="noreferrer">打开 {specimen.libraryLabel} 原件 ↗</a>
-                      <a href={sourcePath} target="_blank" rel="noreferrer">读重写记录 ↗</a>
+                      <a href={specimen.sourceUrl} target="_blank" rel="noreferrer">{lang === 'zh' ? '打开原件' : 'Open the original'} ↗</a>
+                      <a href={sourcePath} target="_blank" rel="noreferrer">{lang === 'zh' ? '读重写记录' : 'Read the rewrite notes'} ↗</a>
                     </>
                   )}
-                  <a href={specimen.preview} target="_blank" rel="noreferrer">单独打开预览 ↗</a>
+                  <a href={specimen.preview} target="_blank" rel="noreferrer">{lang === 'zh' ? '在新标签打开预览' : 'Open preview in a new tab'} ↗</a>
                 </div>
                 <div className={styles.copyBlock}>
-                  <span className="eyebrow">COPY</span>
-                  <button type="button" onClick={copyPrompt}>{copied ? '已复制提示词' : '复制提示词'}</button>
-                  <span className={styles.copyHint}>代码与安装方式见仓库 README。</span>
+                  <button type="button" onClick={copyPrompt}>{copied ? (lang === 'zh' ? '已复制提示词' : 'Prompt copied') : (lang === 'zh' ? '复制提示词' : 'Copy prompt')}</button>
+                  <span className={styles.copyHint}>{lang === 'zh' ? '代码与安装方式见仓库 README。' : 'Code and setup live in the repository README.'}</span>
                 </div>
               </aside>
             </div>
@@ -230,10 +259,10 @@ export function SpecimenPage() {
           <div className="wrap">
             <div className={styles.relatedHead}>
               <div>
-                <span className="eyebrow">MORE IN {specimen.categoryTitle.toUpperCase()}</span>
-                <h2>同类标本。</h2>
+                <span className="eyebrow">{lang === 'zh' ? '同一类别的其他作品' : 'More in this category'}</span>
+                <h2>{lang === 'zh' ? '接着看这几件。' : 'Keep looking.'}</h2>
               </div>
-              <Link to={'/atlas?category=' + specimen.category} className="link-arrow">筛出全部 <span>→</span></Link>
+              <Link to={'/atlas?category=' + specimen.category} className="link-arrow">{lang === 'zh' ? '筛出全部' : 'See all'} <span aria-hidden="true">→</span></Link>
             </div>
             <div className={styles.relatedGrid}>
               {related.map((record, index) => <SpecimenCard key={record.id} specimen={record} index={index} />)}
@@ -241,17 +270,17 @@ export function SpecimenPage() {
           </div>
         </section>
 
-        <nav className={styles.pager} aria-label="上一件与下一件">
+        <nav className={styles.pager} aria-label={lang === 'zh' ? '上一件与下一件' : 'Previous and next'}>
           {nav.prev ? (
-            <Link to={'/s/' + nav.prev.id} className={styles.pagerItem}>
-              <span>← PREV / {String(nav.prev.no).padStart(4, '0')}</span>
-              <b>{nav.prev.title}</b>
+            <Link to={'/s/' + nav.prev.id} state={{ from: location.pathname }} className={styles.pagerItem}>
+              <span>← {lang === 'zh' ? '上一件' : 'Previous'} / {String(nav.prev.no).padStart(4, '0')}</span>
+              <b>{workCopy(nav.prev, lang).title}</b>
             </Link>
           ) : <span />}
           {nav.next ? (
-            <Link to={'/s/' + nav.next.id} className={cx(styles.pagerItem, styles.pagerNext)}>
-              <span>NEXT / {String(nav.next.no).padStart(4, '0')} →</span>
-              <b>{nav.next.title}</b>
+            <Link to={'/s/' + nav.next.id} state={{ from: location.pathname }} className={cx(styles.pagerItem, styles.pagerNext)}>
+              <span>{lang === 'zh' ? '下一件' : 'Next'} / {String(nav.next.no).padStart(4, '0')} →</span>
+              <b>{workCopy(nav.next, lang).title}</b>
             </Link>
           ) : <span />}
         </nav>

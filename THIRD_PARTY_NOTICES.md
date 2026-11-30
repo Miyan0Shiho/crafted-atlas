@@ -4,13 +4,13 @@
 
 | 来源 / Library | 标本 / Specimens | 仓库记录的许可证 / Recorded license | 上游 / Upstream |
 | --- | ---: | --- | --- |
-| React Bits | 215 | MIT + Commons Clause | https://reactbits.dev |
-| Cult UI | 140 | MIT | https://www.cult-ui.com |
-| SmoothUI | 150 | MIT | https://smoothui.dev |
-| Magic UI | 100 | MIT | https://magicui.design |
-| Kokonut UI | 70 | MIT | https://kokonutui.com |
-| Motion Primitives | 25 | MIT | https://motion-primitives.com |
-| Motif | 30 | MIT | https://motif.sweetretry.com |
+| React Bits | 212 | MIT + Commons Clause | https://reactbits.dev |
+| Cult UI | 122 | MIT | https://www.cult-ui.com |
+| SmoothUI | 144 | MIT | https://smoothui.dev |
+| Magic UI | 99 | MIT | https://magicui.design |
+| Kokonut UI | 69 | MIT | https://kokonutui.com |
+| Motion Primitives | 24 | MIT | https://motion-primitives.com |
+| Motif | 29 | MIT | https://motif.sweetretry.com |
 
 ## React Bits
 
@@ -31,3 +31,28 @@ Keep original copyright and license notices with redistributed code. Site-level 
 本次未在 preview 或 public 下找到独立命名的 LICENSE 或 NOTICE 文件集合，也未核对每个上游的版本、提交与权利人全文。发布前仍需完成逐文件来源与许可证文本归档。此表不能证明所有依赖、字体、图像或 vendor 文件已完成权利审计。
 
 package.json 和 pnpm-lock.yaml 中的其他依赖仍适用各自许可证；它们不包含在“七个来源库”的统计中。原创部分的许可范围见 [LICENSE](LICENSE)。
+
+## 展示摄影 / Showcase photography
+
+`src/assets/showcase/` 中的四张照片用于手作版本「首屏 / 画廊」与「项目卡」的示例场景，不作为第三方组件库的一部分分发。照片来自 Unsplash，遵循 [Unsplash License](https://unsplash.com/license)。
+
+| 文件 / File | 来源 / Source |
+| --- | --- |
+| hero-mist.webp | https://images.unsplash.com/photo-1470770841072-f978cf4d019e |
+| hero-river.webp | https://images.unsplash.com/photo-1441974231531-c6227db76b6e |
+| hero-peak.webp | https://images.unsplash.com/photo-1464822759023-fed622ff2c3b |
+| project-river.webp | https://images.unsplash.com/photo-1545893835-abaa50cbe628 |
+
+Unsplash 不要求署名；这里保留来源，方便替换与复查。若将这些示例用于商业发布，请按 Unsplash License 自行复核图片的使用范围。
+
+The four photographs under `src/assets/showcase/` illustrate the crafted hero gallery and project card. They come from Unsplash under the Unsplash License and are not distributed as part of any source library.
+
+## 字体 / Fonts
+
+`src/assets/fonts/` 自托管四份拉丁字形子集，均来自 Google Fonts，遵循 SIL Open Font License 1.1：
+
+- Geist — Vercel / Basement Studio
+- Instrument Serif — Rodrigo Fuenzalida
+- JetBrains Mono — JetBrains
+
+中文与日文回退到系统宋体与苹方，不随站点分发。

@@ -3,6 +3,9 @@ import type { CSSProperties, ReactNode } from 'react';
 import type { CraftedProps } from '../../types';
 import { usePointer } from '../../hooks';
 import styles from './index.module.css';
+import mistArt from '../../../assets/showcase/hero-mist.webp';
+import riverArt from '../../../assets/showcase/hero-river.webp';
+import peakArt from '../../../assets/showcase/hero-peak.webp';
 
 const NAV = ['方法', '案例', '关于'];
 const SLOGANS = [
@@ -10,6 +13,7 @@ const SLOGANS = [
   '不追热点，只把每件小事做完整。',
   '让想法先站稳，再被更多人看见。',
 ];
+const ART = [mistArt, riverArt, peakArt];
 const WORKS = [
   { title: '雾中取景', meta: '视觉研究 · 2026 春', cls: 'artMist' },
   { title: '沿溪而行', meta: '行走档案 · 12 期', cls: 'artRiver' },
@@ -188,6 +192,7 @@ function GalleryHero({ reduced }: { reduced: boolean }) {
               type="button"
               className={[styles.deckCard, styles[item.cls], offset === 0 ? styles.deckActive : ''].join(' ')}
               data-offset={offset}
+              style={{ '--art': 'url(' + ART[index] + ')' } as CSSProperties}
               onClick={() => setActive((v) => (v + 1) % WORKS.length)}
               aria-label={'查看作品：' + item.title}
             >

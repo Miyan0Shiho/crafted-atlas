@@ -3,6 +3,7 @@ import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, PointerEvent a
 import type { CraftedProps } from '../../types';
 import { usePointer } from '../../hooks';
 import styles from './index.module.css';
+import projectArt from '../../../assets/showcase/project-river.webp';
 
 type Project = {
   index: string;
@@ -90,7 +91,7 @@ const HINTS: Record<string, string> = {
 
 function Shell({ variant, children, hint }: { variant: string; children: ReactNode; hint: string }) {
   return (
-    <div className={styles.root} data-variant={variant}>
+    <div className={styles.root} data-variant={variant} style={{ '--cover': 'url(' + projectArt + ')' } as CSSProperties}>
       <header className={styles.meta}>
         <span>PROJECTS / 2024—2025</span>
         <span>07 / 12</span>

@@ -27,11 +27,12 @@ The planned matrix contains 650 editions. The shipped catalog contains 370. Sour
 
 ## 怎么看 / Explore
 
-- **Sphere**：首页将同一目录中的 280 件抽样缩略图排成可拖动球体。点击卡片进入标本。
-- **Route**：`/#/route` 按字、质、动、应、构组织十件可操作的学习标本。
-- **Atlas**：`/#/atlas` 支持搜索、来源、类别和库筛选，每次增加 48 件卡片。
-- **Specimen**：`/#/s/:id` 展示预览、行为、材质、提示词及许可证。
-- **Sources / About**：`/#/sources` 和 `/#/about` 说明来源与方法。
+- **Sphere**：首页将 280 件精选作品排成可拖动球体。悬停会稳定并展开下方展签，可按文字、表面、动效、回应、构图筛选；点击进入标本。
+- **Route**：`/#/route` 按字、质、动、应、构组织十件可操作的学习标本，索引会跟随滚动。
+- **Atlas**：`/#/atlas` 支持搜索、方向、来源、类别和库筛选；卡片悬停播放实时动效，触屏可点“动效”播放；每次增加 36 件。
+- **Specimen**：`/#/s/:id` 先给预览、行为与材质切换，再展开说明、提示词、来源和许可证。
+- **Sources / About**：`/#/sources` 和 `/#/about` 说明七个来源库、重写边界与方法。
+- **Language**：页头可在中文与英文之间切换；中文页面的导航、标题、说明和操作不混用英文。
 
 Rotate the sphere, follow the ten-study route, or filter the full atlas. Crafted details support behavior and material selection.
 
@@ -81,7 +82,7 @@ React 19、TypeScript、Vite、CSS Modules 和 Three.js。站点、来源预览�
 
 ## 性能证据 / Performance evidence
 
-当前球体为 280 个实例，共享一张 908,286 字节的 WebP 纹理。渲染像素比限制为 1.75；离屏或文档隐藏时跳过渲染。图鉴从 48 张卡片开始，图片使用延迟加载；路线中的演示接近视口时才加载。
+当前球体为 280 个实例，共享一张约 1.13 MB 的 WebP 纹理。渲染像素比限制为 2；离屏或隐藏时跳过渲染。图鉴从 36 张卡片开始，列表预览按需挂载，悬停/聚焦才播放；页面路由按需加载，页脚与“关于”只读取轻量计数数据。
 
 这些是实现与文件检查结果。仓库没有可用于声明全设备帧率、Lighthouse 分数、Core Web Vitals 或性能提升百分比的测量证据。
 
@@ -89,12 +90,17 @@ These are implementation facts, not benchmark results. No cross-device performan
 
 ## 已知边界 / Known limits
 
-- 38 个计划族未进入公开目录。
+- 28 个计划族未进入公开目录。
 - 来源预览 QA 有大量失败，尚未通过验收，详见验证文档。
 - iframe 提供文档与样式隔离，当前没有 sandbox，不是安全隔离边界。
 - 来源缩略图脚本依赖仓库外旧目录；球体生成脚本使用 macOS 系统字体路径。
-- 部分 package scripts 指向缺失文件，不能据脚本名称推断检查已完成。已有 manifest 单测、Atlas e2e 与 GitHub Actions 配置，本次未核实它们的运行结果。
+- 部分 package scripts 指向缺失文件，不能据脚本名称推断检查已完成。已有 manifest 单测、8 条 Atlas e2e 与 GitHub Actions 配置；本地运行结果见 [验证记录](docs/verification.md)。
+- 部分来源预览会向控制台输出第三方 React 警告（例如在渲染中插入 script）；它们来自预览组件，不影响站点外壳。
 - 全量键盘、读屏、减少动态、跨浏览器和真实移动设备验收仍需补充。
+
+## 展示摄影 / Showcase photography
+
+`src/assets/showcase/` 的四张照片用于手作场景示例，来自 Unsplash，按 Unsplash License 使用；来源记录见 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)。字体为自托管 OFL 子集。
 
 ## 许可证与致谢 / License and credits
 
