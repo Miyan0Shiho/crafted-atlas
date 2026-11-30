@@ -11,17 +11,24 @@ const base = process.env.QA_BASE_URL || 'http://127.0.0.1:4179';
 const reportPath = path.join(root, 'scripts/qa-report.json');
 const report = { crafted: { total: crafted.length, passed: 0, failed: [] }, source: { total: source.length, passed: 0, failed: [] } };
 const retryOnly = process.argv.includes('--retry-failed');
+const selectedIds = new Set((process.argv.find(arg => arg.startsWith('--ids='))?.slice(6) || '').split(',').filter(Boolean));
 const sourceOnly = process.argv.includes('--source-only');
 let pending = null;
 if (retryOnly) {
   const prior = await read('scripts/qa-report.json');
-  pending = new Set([...prior.crafted.failed, ...prior.source.failed].map(item => item.id));
-  for (const kind of ['crafted', 'source']) report[kind] = { ...prior[kind], failed: [] };
+  pending = new Set([...prior.crafted.failed, ...prior.source.failed].map(item => item.id).filter(id => !selectedIds.size || selectedIds.has(id)));
+  for (const kind of ['crafted', 'source']) report[kind] = { ...prior[kind], failed: prior[kind].failed.filter(item => !pending.has(item.id)) };
 }
 if (sourceOnly) report.crafted = (await read('scripts/qa-report.json')).crafted;
 const jobs = [...(sourceOnly ? [] : crafted).map(item => ({ kind: 'crafted', item })), ...source.map(item => ({ kind: 'source', item }))].filter(job => !pending || pending.has(job.item.id));
 const viewports = [{ width: 390, height: 844 }, { width: 1280, height: 800 }];
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
+let writes = Promise.resolve();
+function saveReport() {
+  const snapshot = JSON.stringify(report, null, 2) + '\n';
+  writes = writes.then(() => writeFile(reportPath, snapshot));
+  return writes;
+}
 let cursor = 0;
 let complete = 0;
 function deadline(promise, ms, label) {
@@ -73,7 +80,7 @@ async function worker() {
     else report[kind].passed++;
     complete++;
     if (complete % 25 === 0 || complete === jobs.length) {
-      await writeFile(reportPath, JSON.stringify(report, null, 2) + '\n');
+      await saveReport();
       console.log(`${complete}/${jobs.length} checked; crafted ${report.crafted.passed} passed / ${report.crafted.failed.length} failed; source ${report.source.passed} passed / ${report.source.failed.length} failed`);
     }
   }
@@ -82,7 +89,7 @@ async function worker() {
 try { await Promise.all(Array.from({ length: 5 }, worker)); }
 finally { await browser.close(); }
 for (const result of Object.values(report)) result.failed.sort((a, b) => a.id.localeCompare(b.id));
-await writeFile(reportPath, JSON.stringify(report, null, 2) + '\n');
+await saveReport();
 console.log(JSON.stringify({ crafted: { total: report.crafted.total, passed: report.crafted.passed, failed: report.crafted.failed.length }, source: { total: report.source.total, passed: report.source.passed, failed: report.source.failed.length } }, null, 2));
 console.log(`Report: ${reportPath}`);
 process.exitCode = report.crafted.failed.length || report.source.failed.length ? 1 : 0;

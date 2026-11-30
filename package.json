@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "A living atlas of interface behavior: 1,100 specimens, 370 crafted editions, 730 rewritten open-source components.",
+  "description": "A living atlas of interface behavior: 1,069 specimens, 370 crafted editions, 699 rewritten open-source components.",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 4179",
     "build": "tsc --noEmit && vite build",

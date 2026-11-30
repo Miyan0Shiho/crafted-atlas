@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.dirname(fileURLToPath(import.meta.url));
+const project = path.resolve(root, '..');
+const qa = JSON.parse(fs.readFileSync(path.join(project, 'scripts/qa-report.json'), 'utf8'));
+const failed = new Map((qa.source?.failed || []).map((f) => [f.id, f.reason]));
+const selectionPath = path.join(project, 'src/data/source-selection.json');
+const selection = JSON.parse(fs.readFileSync(selectionPath, 'utf8'));
+const kept = selection.records.filter((r) => !failed.has(r.id));
+const excluded = selection.records.filter((r) => failed.has(r.id)).map((r) => ({ id: r.id, title: r.title, reason: failed.get(r.id) }));
+const backup = selection.records;
+fs.writeFileSync(path.join(project, 'scripts/excluded-source-qa.json'), JSON.stringify({ count: excluded.length, excluded }, null, 2) + '\n');
+fs.writeFileSync(selectionPath, JSON.stringify({ ...selection, generatedAt: new Date().toISOString(), total: kept.length, records: kept }, null, 2) + '\n');
+console.log('kept', kept.length, 'excluded', excluded.length);

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:00:25.025Z",
-  "total": 730,
+  "generatedAt": "2026-11-30T10:49:44.259Z",
+  "total": 699,
   "records": [
     {
       "id": "reactbits--voice-pill",
@@ -2243,52 +2243,6 @@
       "deps": 1
     },
     {
-      "id": "reactbits--pixel-trail",
-      "no": 50,
-      "lib": "reactbits",
-      "name": "PixelTrail",
-      "title": "光亮的像素在光标后融成黏液拖尾，会变色滴落",
-      "en": "PixelTrail",
-      "description": "光亮的像素在光标后融成黏液拖尾，会变色滴落",
-      "descriptionEn": "Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips.",
-      "category": "media",
-      "kind": "组件",
-      "tags": [
-        "粒子",
-        "指针跟随"
-      ],
-      "variants": [
-        {
-          "name": "PixelTrail-JS-CSS",
-          "entry": "vendor/reactbits/PixelTrail-JS-CSS/PixelTrail.jsx",
-          "ts": false,
-          "css": true
-        },
-        {
-          "name": "PixelTrail-JS-TW",
-          "entry": "vendor/reactbits/PixelTrail-JS-TW/PixelTrail/PixelTrail.jsx",
-          "ts": false,
-          "css": false
-        },
-        {
-          "name": "PixelTrail-TS-CSS",
-          "entry": "vendor/reactbits/PixelTrail-TS-CSS/PixelTrail.tsx",
-          "ts": true,
-          "css": true
-        },
-        {
-          "name": "PixelTrail-TS-TW",
-          "entry": "vendor/reactbits/PixelTrail-TS-TW/PixelTrail/PixelTrail.tsx",
-          "ts": true,
-          "css": false
-        }
-      ],
-      "thumbSource": "preview/library/shots/reactbits--pixel-trail.png",
-      "entry": "preview/library/entries/reactbits--pixel-trail.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "reactbits--scroll-reveal",
       "no": 51,
       "lib": "reactbits",
@@ -3293,52 +3247,6 @@
       "entry": "preview/library/entries/reactbits--glide-select.tsx",
       "source": "",
       "deps": 2
-    },
-    {
-      "id": "reactbits--model-viewer",
-      "no": 73,
-      "lib": "reactbits",
-      "name": "ModelViewer",
-      "title": "产品级 3D 模型查看器，自动取景，浮在柔和阴影上",
-      "en": "ModelViewer",
-      "description": "产品级 3D 模型查看器，自动取景，浮在柔和阴影上",
-      "descriptionEn": "A product-style 3D model viewer that frames itself and floats over a soft shadow.",
-      "category": "media",
-      "kind": "组件",
-      "tags": [
-        "AI 界面",
-        "3D"
-      ],
-      "variants": [
-        {
-          "name": "ModelViewer-JS-CSS",
-          "entry": "vendor/reactbits/ModelViewer-JS-CSS/ModelViewer/ModelViewer.jsx",
-          "ts": false,
-          "css": true
-        },
-        {
-          "name": "ModelViewer-JS-TW",
-          "entry": "vendor/reactbits/ModelViewer-JS-TW/ModelViewer/ModelViewer.jsx",
-          "ts": false,
-          "css": false
-        },
-        {
-          "name": "ModelViewer-TS-CSS",
-          "entry": "vendor/reactbits/ModelViewer-TS-CSS/ModelViewer/ModelViewer.tsx",
-          "ts": true,
-          "css": true
-        },
-        {
-          "name": "ModelViewer-TS-TW",
-          "entry": "vendor/reactbits/ModelViewer-TS-TW/ModelViewer/ModelViewer.tsx",
-          "ts": true,
-          "css": false
-        }
-      ],
-      "thumbSource": "preview/library/shots/reactbits--model-viewer.png",
-      "entry": "preview/library/entries/reactbits--model-viewer.tsx",
-      "source": "",
-      "deps": 3
     },
     {
       "id": "reactbits--halftone-reveal",
@@ -8377,52 +8285,6 @@
       "deps": 0
     },
     {
-      "id": "reactbits--ribbons",
-      "no": 184,
-      "lib": "reactbits",
-      "name": "Ribbons",
-      "title": "弹性带跟随光标，有透镜、彗星、均匀等形态",
-      "en": "Ribbons",
-      "description": "弹性带跟随光标，有透镜、彗星、均匀等形态",
-      "descriptionEn": "Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave.",
-      "category": "backdrop",
-      "kind": "组件",
-      "tags": [
-        "粒子",
-        "声音"
-      ],
-      "variants": [
-        {
-          "name": "Ribbons-JS-CSS",
-          "entry": "vendor/reactbits/Ribbons-JS-CSS/Ribbons.jsx",
-          "ts": false,
-          "css": true
-        },
-        {
-          "name": "Ribbons-JS-TW",
-          "entry": "vendor/reactbits/Ribbons-JS-TW/Ribbons/Ribbons.jsx",
-          "ts": false,
-          "css": false
-        },
-        {
-          "name": "Ribbons-TS-CSS",
-          "entry": "vendor/reactbits/Ribbons-TS-CSS/Ribbons.tsx",
-          "ts": true,
-          "css": true
-        },
-        {
-          "name": "Ribbons-TS-TW",
-          "entry": "vendor/reactbits/Ribbons-TS-TW/Ribbons/Ribbons.tsx",
-          "ts": true,
-          "css": false
-        }
-      ],
-      "thumbSource": "preview/library/shots/reactbits--ribbons.png",
-      "entry": "preview/library/entries/reactbits--ribbons.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "reactbits--pixel-snow",
       "no": 185,
       "lib": "reactbits",
@@ -9866,31 +9728,6 @@
       "deps": 0
     },
     {
-      "id": "cult-ui--squiggle-arrow",
-      "no": 217,
-      "lib": "cult-ui",
-      "name": "squiggle-arrow",
-      "title": "手绘感的弯曲箭头，方向、尺寸与样式可配",
-      "en": "squiggle-arrow",
-      "description": "手绘感的弯曲箭头，方向、尺寸与样式可配",
-      "descriptionEn": "A playful, hand-drawn squiggly arrow component with customizable variants, directions, and sizes",
-      "category": "backdrop",
-      "kind": "基础控件",
-      "tags": [],
-      "variants": [
-        {
-          "name": "squiggle-arrow",
-          "entry": "vendor/cult-ui/registry/default/ui/squiggle-arrow.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--squiggle-arrow.png",
-      "entry": "preview/library/entries/cult-ui--squiggle-arrow.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "cult-ui--cosmic-button",
       "no": 218,
       "lib": "cult-ui",
@@ -9915,34 +9752,6 @@
       ],
       "thumbSource": "preview/library/shots/cult-ui--cosmic-button.png",
       "entry": "preview/library/entries/cult-ui--cosmic-button.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
-      "id": "cult-ui--analytics-chart",
-      "no": 219,
-      "lib": "cult-ui",
-      "name": "analytics-chart",
-      "title": "Vercel 风格渐变折线图，配浮动数据卡",
-      "en": "analytics-chart",
-      "description": "Vercel 风格渐变折线图，配浮动数据卡",
-      "descriptionEn": "Vercel-style gradient line chart with floating tooltip cards",
-      "category": "data",
-      "kind": "基础控件",
-      "tags": [
-        "数据",
-        "卡片"
-      ],
-      "variants": [
-        {
-          "name": "analytics-chart",
-          "entry": "vendor/cult-ui/registry/default/ui/analytics-chart.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--analytics-chart.png",
-      "entry": "preview/library/entries/cult-ui--analytics-chart.tsx",
       "source": "",
       "deps": 0
     },
@@ -10281,33 +10090,6 @@
       "deps": 2
     },
     {
-      "id": "cult-ui--illustration-graph",
-      "no": 232,
-      "lib": "cult-ui",
-      "name": "illustration-graph",
-      "title": "关系图插画",
-      "en": "illustration-graph",
-      "description": "关系图插画",
-      "descriptionEn": "Graph illustration component",
-      "category": "data",
-      "kind": "基础控件",
-      "tags": [
-        "数据"
-      ],
-      "variants": [
-        {
-          "name": "illustration-graph",
-          "entry": "vendor/cult-ui/registry/default/ui/illustration-graph.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--illustration-graph.png",
-      "entry": "preview/library/entries/cult-ui--illustration-graph.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "cult-ui--folded-card",
       "no": 233,
       "lib": "cult-ui",
@@ -10453,33 +10235,6 @@
       "entry": "preview/library/entries/cult-ui--security-checkpoint.tsx",
       "source": "",
       "deps": 0
-    },
-    {
-      "id": "cult-ui--morph-surface",
-      "no": 238,
-      "lib": "cult-ui",
-      "name": "morph-surface",
-      "title": "形变表面，尺寸与内容可配",
-      "en": "morph-surface",
-      "description": "形变表面，尺寸与内容可配",
-      "descriptionEn": "A morphing surface component with smooth animations, customizable dimensions, and configurable content",
-      "category": "motion",
-      "kind": "基础控件",
-      "tags": [
-        "卡片"
-      ],
-      "variants": [
-        {
-          "name": "morph-surface",
-          "entry": "vendor/cult-ui/registry/default/ui/morph-surface.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--morph-surface.png",
-      "entry": "preview/library/entries/cult-ui--morph-surface.tsx",
-      "source": "",
-      "deps": 1
     },
     {
       "id": "cult-ui--dock",
@@ -10836,33 +10591,6 @@
       "entry": "preview/library/entries/cult-ui--expandable.tsx",
       "source": "",
       "deps": 2
-    },
-    {
-      "id": "cult-ui--tabs-illustration-vercel",
-      "no": 252,
-      "lib": "cult-ui",
-      "name": "tabs-illustration-vercel",
-      "title": "带 Vercel 风格插画的标签页",
-      "en": "tabs-illustration-vercel",
-      "description": "带 Vercel 风格插画的标签页",
-      "descriptionEn": "Tabs with Vercel-style illustrations",
-      "category": "nav",
-      "kind": "基础控件",
-      "tags": [
-        "标签页"
-      ],
-      "variants": [
-        {
-          "name": "tabs-illustration-vercel",
-          "entry": "vendor/cult-ui/registry/default/ui/tabs-illustration-vercel.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--tabs-illustration-vercel.png",
-      "entry": "preview/library/entries/cult-ui--tabs-illustration-vercel.tsx",
-      "source": "",
-      "deps": 0
     },
     {
       "id": "cult-ui--floating-panel",
@@ -11492,61 +11220,6 @@
       "deps": 2
     },
     {
-      "id": "cult-ui--mock-browser-window",
-      "no": 275,
-      "lib": "cult-ui",
-      "name": "mock-browser-window",
-      "title": "浏览器窗口模型，Chrome 与 Safari 样式，侧栏可配",
-      "en": "mock-browser-window",
-      "description": "浏览器窗口模型，Chrome 与 Safari 样式，侧栏可配",
-      "descriptionEn": "A customizable browser window mockup component with support for Chrome, Safari, and generic styles, customizable sidebars, and themes",
-      "category": "layout",
-      "kind": "基础控件",
-      "tags": [
-        "导航菜单",
-        "开关"
-      ],
-      "variants": [
-        {
-          "name": "mock-browser-window",
-          "entry": "vendor/cult-ui/registry/default/ui/mock-browser-window.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--mock-browser-window.png",
-      "entry": "preview/library/entries/cult-ui--mock-browser-window.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
-      "id": "cult-ui--illustration-fluid-rendering",
-      "no": 276,
-      "lib": "cult-ui",
-      "name": "illustration-fluid-rendering",
-      "title": "流体渲染插画",
-      "en": "illustration-fluid-rendering",
-      "description": "流体渲染插画",
-      "descriptionEn": "Fluid rendering illustration",
-      "category": "media",
-      "kind": "基础控件",
-      "tags": [
-        "液态材质"
-      ],
-      "variants": [
-        {
-          "name": "illustration-fluid-rendering",
-          "entry": "vendor/cult-ui/registry/default/ui/illustration-fluid-rendering.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--illustration-fluid-rendering.png",
-      "entry": "preview/library/entries/cult-ui--illustration-fluid-rendering.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "cult-ui--direction-aware-tabs",
       "no": 277,
       "lib": "cult-ui",
@@ -11828,62 +11501,6 @@
       "deps": 2
     },
     {
-      "id": "cult-ui--apple-keyboard",
-      "no": 287,
-      "lib": "cult-ui",
-      "name": "apple-keyboard",
-      "title": "紧凑的 Apple 风格键盘，按键有标注并带媒体键行",
-      "en": "apple-keyboard",
-      "description": "紧凑的 Apple 风格键盘，按键有标注并带媒体键行",
-      "descriptionEn": "Compact Apple-style keyboard with labeled keys and media row",
-      "category": "layout",
-      "kind": "基础控件",
-      "tags": [
-        "看板",
-        "标记"
-      ],
-      "variants": [
-        {
-          "name": "apple-keyboard",
-          "entry": "vendor/cult-ui/registry/default/ui/apple-keyboard.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--apple-keyboard.png",
-      "entry": "preview/library/entries/cult-ui--apple-keyboard.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
-      "id": "cult-ui--illustration-globe-vercel",
-      "no": 288,
-      "lib": "cult-ui",
-      "name": "illustration-globe-vercel",
-      "title": "全球部署插画",
-      "en": "illustration-globe-vercel",
-      "description": "全球部署插画",
-      "descriptionEn": "Globe deployment illustration",
-      "category": "media",
-      "kind": "基础控件",
-      "tags": [
-        "3D",
-        "地图"
-      ],
-      "variants": [
-        {
-          "name": "illustration-globe-vercel",
-          "entry": "vendor/cult-ui/registry/default/ui/illustration-globe-vercel.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--illustration-globe-vercel.png",
-      "entry": "preview/library/entries/cult-ui--illustration-globe-vercel.tsx",
-      "source": "",
-      "deps": 0
-    },
-    {
       "id": "cult-ui--toolbar-expandable",
       "no": 289,
       "lib": "cult-ui",
@@ -11993,33 +11610,6 @@
       "entry": "preview/library/entries/cult-ui--prompt-library.tsx",
       "source": "",
       "deps": 2
-    },
-    {
-      "id": "cult-ui--merging-bubbles",
-      "no": 293,
-      "lib": "cult-ui",
-      "name": "merging-bubbles",
-      "title": "融合气泡可视化",
-      "en": "merging-bubbles",
-      "description": "融合气泡可视化",
-      "descriptionEn": "Merging bubbles visualization",
-      "category": "backdrop",
-      "kind": "基础控件",
-      "tags": [
-        "对话"
-      ],
-      "variants": [
-        {
-          "name": "merging-bubbles",
-          "entry": "vendor/cult-ui/registry/default/ui/merging-bubbles.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--merging-bubbles.png",
-      "entry": "preview/library/entries/cult-ui--merging-bubbles.tsx",
-      "source": "",
-      "deps": 0
     },
     {
       "id": "cult-ui--bg-animate-button",
@@ -12217,34 +11807,6 @@
       "entry": "preview/library/entries/cult-ui--text-gif.tsx",
       "source": "",
       "deps": 1
-    },
-    {
-      "id": "cult-ui--fluid-ai-workloads",
-      "no": 301,
-      "lib": "cult-ui",
-      "name": "fluid-ai-workloads",
-      "title": "AI 负载状态的流体可视化",
-      "en": "fluid-ai-workloads",
-      "description": "AI 负载状态的流体可视化",
-      "descriptionEn": "Fluid visualization for AI workload states",
-      "category": "ai",
-      "kind": "基础控件",
-      "tags": [
-        "液态材质",
-        "AI 界面"
-      ],
-      "variants": [
-        {
-          "name": "fluid-ai-workloads",
-          "entry": "vendor/cult-ui/registry/default/ui/fluid-ai-workloads.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--fluid-ai-workloads.png",
-      "entry": "preview/library/entries/cult-ui--fluid-ai-workloads.tsx",
-      "source": "",
-      "deps": 0
     },
     {
       "id": "cult-ui--texture-overlay",
@@ -12451,34 +12013,6 @@
       "deps": 0
     },
     {
-      "id": "cult-ui--code-block",
-      "no": 309,
-      "lib": "cult-ui",
-      "name": "code-block",
-      "title": "代码块组件，带标签页、复制与过渡",
-      "en": "code-block",
-      "description": "代码块组件，带标签页、复制与过渡",
-      "descriptionEn": "A beautiful code block component with tabs, copy functionality, and smooth animations",
-      "category": "text",
-      "kind": "基础控件",
-      "tags": [
-        "代码",
-        "文字"
-      ],
-      "variants": [
-        {
-          "name": "code-block",
-          "entry": "vendor/cult-ui/registry/default/ui/code-block.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--code-block.png",
-      "entry": "preview/library/entries/cult-ui--code-block.tsx",
-      "source": "",
-      "deps": 2
-    },
-    {
       "id": "cult-ui--ai-blob-warp",
       "no": 310,
       "lib": "cult-ui",
@@ -12533,34 +12067,6 @@
       "entry": "preview/library/entries/cult-ui--bg-animated-fractal-dot-grid.tsx",
       "source": "",
       "deps": 1
-    },
-    {
-      "id": "cult-ui--metal-button",
-      "no": 312,
-      "lib": "cult-ui",
-      "name": "metal-button",
-      "title": "包了 MetalFx 的按钮，环形液态金属流动",
-      "en": "metal-button",
-      "description": "包了 MetalFx 的按钮，环形液态金属流动",
-      "descriptionEn": "Shadcn Button wrapped in MetalFx: animated liquid metal ring with text and icon variants",
-      "category": "button",
-      "kind": "基础控件",
-      "tags": [
-        "按钮",
-        "液态材质"
-      ],
-      "variants": [
-        {
-          "name": "metal-button",
-          "entry": "vendor/cult-ui/registry/default/ui/metal-button.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--metal-button.png",
-      "entry": "preview/library/entries/cult-ui--metal-button.tsx",
-      "source": "",
-      "deps": 2
     },
     {
       "id": "cult-ui--poll-widget",
@@ -13011,33 +12517,6 @@
       "deps": 1
     },
     {
-      "id": "cult-ui--apple-pro-display-xdr",
-      "no": 329,
-      "lib": "cult-ui",
-      "name": "apple-pro-display-xdr",
-      "title": "Studio Display 风格铝框，可切屏幕模式并带 macOS 程序坞",
-      "en": "apple-pro-display-xdr",
-      "description": "Studio Display 风格铝框，可切屏幕模式并带 macOS 程序坞",
-      "descriptionEn": "Studio Display–style aluminum frame, screen modes, and interactive macOS dock",
-      "category": "layout",
-      "kind": "基础控件",
-      "tags": [
-        "程序坞"
-      ],
-      "variants": [
-        {
-          "name": "apple-pro-display-xdr",
-          "entry": "vendor/cult-ui/registry/default/ui/apple-pro-display-xdr.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--apple-pro-display-xdr.png",
-      "entry": "preview/library/entries/cult-ui--apple-pro-display-xdr.tsx",
-      "source": "",
-      "deps": 2
-    },
-    {
       "id": "cult-ui--fluted-glass",
       "no": 330,
       "lib": "cult-ui",
@@ -13120,33 +12599,6 @@
       "entry": "preview/library/entries/cult-ui--three-d-carousel.tsx",
       "source": "",
       "deps": 1
-    },
-    {
-      "id": "cult-ui--apple-watch-ultra",
-      "no": 333,
-      "lib": "cult-ui",
-      "name": "apple-watch-ultra",
-      "title": "Watch Ultra 风格表壳，含复杂功能、表冠与操作按钮",
-      "en": "apple-watch-ultra",
-      "description": "Watch Ultra 风格表壳，含复杂功能、表冠与操作按钮",
-      "descriptionEn": "Watch Ultra–style case, complications, crown, and action button",
-      "category": "layout",
-      "kind": "基础控件",
-      "tags": [
-        "按钮"
-      ],
-      "variants": [
-        {
-          "name": "apple-watch-ultra",
-          "entry": "vendor/cult-ui/registry/default/ui/apple-watch-ultra.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--apple-watch-ultra.png",
-      "entry": "preview/library/entries/cult-ui--apple-watch-ultra.tsx",
-      "source": "",
-      "deps": 2
     },
     {
       "id": "cult-ui--svg-shapes-animated",
@@ -13374,66 +12826,6 @@
       "deps": 2
     },
     {
-      "id": "cult-ui--youtube-video-player",
-      "no": 342,
-      "lib": "cult-ui",
-      "name": "youtube-video-player",
-      "title": "YouTube 播放器，带自定义控件与过渡",
-      "en": "youtube-video-player",
-      "description": "YouTube 播放器，带自定义控件与过渡",
-      "descriptionEn": "YouTube video player component with custom controls and smooth animations",
-      "category": "media",
-      "kind": "基础控件",
-      "tags": [
-        "视频"
-      ],
-      "variants": [
-        {
-          "name": "youtube-video-player",
-          "entry": "vendor/cult-ui/registry/default/ui/youtube-video-player.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--youtube-video-player.png",
-      "entry": "preview/library/entries/cult-ui--youtube-video-player.tsx",
-      "source": "",
-      "deps": 2
-    },
-    {
-      "id": "cult-ui--halo-search",
-      "no": 343,
-      "lib": "cult-ui",
-      "name": "halo-search",
-      "title": "已弃用别名：等同 halo-search，请直接引用新入口",
-      "en": "halo-search",
-      "description": "已弃用别名：等同 halo-search，请直接引用新入口",
-      "descriptionEn": "Deprecated alias for halo-search. Prefer npx shadcn add https://cult-ui.com/r/halo-search.json",
-      "category": "backdrop",
-      "kind": "基础控件",
-      "tags": [
-        "搜索"
-      ],
-      "variants": [
-        {
-          "name": "halo-search",
-          "entry": "vendor/cult-ui/registry/default/ui/halo-search.tsx",
-          "ts": true,
-          "css": null
-        },
-        {
-          "name": "animated-search",
-          "entry": null,
-          "ts": false,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--halo-search.png",
-      "entry": "preview/library/entries/cult-ui--halo-search.tsx",
-      "source": "",
-      "deps": 2
-    },
-    {
       "id": "cult-ui--organic-card-small",
       "no": 344,
       "lib": "cult-ui",
@@ -13460,34 +12852,6 @@
       "entry": "preview/library/entries/cult-ui--organic-card-small.tsx",
       "source": "",
       "deps": 2
-    },
-    {
-      "id": "cult-ui--globe",
-      "no": 345,
-      "lib": "cult-ui",
-      "name": "globe",
-      "title": "COBE 驱动的 3D 地球，含标记、弧线与 DOM 叠层",
-      "en": "globe",
-      "description": "COBE 驱动的 3D 地球，含标记、弧线与 DOM 叠层",
-      "descriptionEn": "COBE-powered 3D globe with showcase presets, markers, arcs, DOM overlays, and theme-aware styling",
-      "category": "media",
-      "kind": "基础控件",
-      "tags": [
-        "3D",
-        "地图"
-      ],
-      "variants": [
-        {
-          "name": "globe",
-          "entry": "vendor/cult-ui/registry/default/ui/globe.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/cult-ui--globe.png",
-      "entry": "preview/library/entries/cult-ui--globe.tsx",
-      "source": "",
-      "deps": 3
     },
     {
       "id": "cult-ui--feature-carousel",
@@ -14202,33 +13566,6 @@
       "deps": 1
     },
     {
-      "id": "smoothui--contribution-graph",
-      "no": 372,
-      "lib": "smoothui",
-      "name": "contribution-graph",
-      "title": "贡献度格子图",
-      "en": "Contribution Graph",
-      "description": "贡献度格子图",
-      "descriptionEn": "A ContributionGraph component for SmoothUI.",
-      "category": "data",
-      "kind": "基础控件",
-      "tags": [
-        "数据"
-      ],
-      "variants": [
-        {
-          "name": "contribution-graph",
-          "entry": "vendor/smoothui/components/smoothui/contribution-graph/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--contribution-graph.png",
-      "entry": "preview/library/entries/smoothui--contribution-graph.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
       "id": "smoothui--animated-avatar-group",
       "no": 373,
       "lib": "smoothui",
@@ -14360,33 +13697,6 @@
       ],
       "thumbSource": "preview/library/shots/smoothui--cursor-follow.png",
       "entry": "preview/library/entries/smoothui--cursor-follow.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
-      "id": "smoothui--fade-through",
-      "no": 378,
-      "lib": "smoothui",
-      "name": "fade-through",
-      "title": "文字交叉淡出淡入的转场",
-      "en": "Fade Through",
-      "description": "文字交叉淡出淡入的转场",
-      "descriptionEn": "A FadeThrough text animation component for SmoothUI.",
-      "category": "motion",
-      "kind": "基础控件",
-      "tags": [
-        "文字"
-      ],
-      "variants": [
-        {
-          "name": "fade-through",
-          "entry": "vendor/smoothui/components/smoothui/fade-through/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--fade-through.png",
-      "entry": "preview/library/entries/smoothui--fade-through.tsx",
       "source": "",
       "deps": 1
     },
@@ -14632,34 +13942,6 @@
       ],
       "thumbSource": "preview/library/shots/smoothui--badge.png",
       "entry": "preview/library/entries/smoothui--badge.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
-      "id": "smoothui--exposure-slider",
-      "no": 388,
-      "lib": "smoothui",
-      "name": "exposure-slider",
-      "title": "iOS 风格曝光滑杆，带刻度与进度环",
-      "en": "Exposure Slider",
-      "description": "iOS 风格曝光滑杆，带刻度与进度环",
-      "descriptionEn": "iOS-style exposure slider with draggable ticker and progress ring",
-      "category": "form",
-      "kind": "基础控件",
-      "tags": [
-        "轮播",
-        "加载"
-      ],
-      "variants": [
-        {
-          "name": "exposure-slider",
-          "entry": "vendor/smoothui/components/smoothui/exposure-slider/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--exposure-slider.png",
-      "entry": "preview/library/entries/smoothui--exposure-slider.tsx",
       "source": "",
       "deps": 1
     },
@@ -16136,33 +15418,6 @@
       "deps": 0
     },
     {
-      "id": "smoothui--shared-axis-x",
-      "no": 443,
-      "lib": "smoothui",
-      "name": "shared-axis-x",
-      "title": "文字沿 X 轴共享轴过渡",
-      "en": "Shared Axis X",
-      "description": "文字沿 X 轴共享轴过渡",
-      "descriptionEn": "A SharedAxisX text animation component for SmoothUI.",
-      "category": "motion",
-      "kind": "基础控件",
-      "tags": [
-        "文字"
-      ],
-      "variants": [
-        {
-          "name": "shared-axis-x",
-          "entry": "vendor/smoothui/components/smoothui/shared-axis-x/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--shared-axis-x.png",
-      "entry": "preview/library/entries/smoothui--shared-axis-x.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
       "id": "smoothui--toolbar",
       "no": 444,
       "lib": "smoothui",
@@ -16484,33 +15739,6 @@
       "entry": "preview/library/entries/smoothui--shader-reveal-luma-transition.tsx",
       "source": "",
       "deps": 0
-    },
-    {
-      "id": "smoothui--shared-axis-y",
-      "no": 456,
-      "lib": "smoothui",
-      "name": "shared-axis-y",
-      "title": "文字沿 Y 轴共享轴过渡",
-      "en": "Shared Axis Y",
-      "description": "文字沿 Y 轴共享轴过渡",
-      "descriptionEn": "A SharedAxisY text animation component for SmoothUI.",
-      "category": "motion",
-      "kind": "基础控件",
-      "tags": [
-        "文字"
-      ],
-      "variants": [
-        {
-          "name": "shared-axis-y",
-          "entry": "vendor/smoothui/components/smoothui/shared-axis-y/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--shared-axis-y.png",
-      "entry": "preview/library/entries/smoothui--shared-axis-y.tsx",
-      "source": "",
-      "deps": 1
     },
     {
       "id": "smoothui--breadcrumb",
@@ -16843,33 +16071,6 @@
       "entry": "preview/library/entries/smoothui--shader-reveal-noise-transition.tsx",
       "source": "",
       "deps": 0
-    },
-    {
-      "id": "smoothui--shared-axis-z",
-      "no": 469,
-      "lib": "smoothui",
-      "name": "shared-axis-z",
-      "title": "文字沿 Z 轴共享轴过渡",
-      "en": "Shared Axis Z",
-      "description": "文字沿 Z 轴共享轴过渡",
-      "descriptionEn": "A SharedAxisZ text animation component for SmoothUI.",
-      "category": "motion",
-      "kind": "基础控件",
-      "tags": [
-        "文字"
-      ],
-      "variants": [
-        {
-          "name": "shared-axis-z",
-          "entry": "vendor/smoothui/components/smoothui/shared-axis-z/index.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/smoothui--shared-axis-z.png",
-      "entry": "preview/library/entries/smoothui--shared-axis-z.tsx",
-      "source": "",
-      "deps": 1
     },
     {
       "id": "smoothui--pagination",
@@ -20570,34 +19771,6 @@
       "deps": 1
     },
     {
-      "id": "magicui--warp-background",
-      "no": 605,
-      "lib": "magicui",
-      "name": "warp-background",
-      "title": "卡片背景有时空扭曲效果",
-      "en": "Warp Background",
-      "description": "卡片背景有时空扭曲效果",
-      "descriptionEn": "A card with a time warping background effect.",
-      "category": "backdrop",
-      "kind": "基础控件",
-      "tags": [
-        "背景",
-        "卡片"
-      ],
-      "variants": [
-        {
-          "name": "warp-background",
-          "entry": "vendor/magicui/registry/magicui/warp-background.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/magicui--warp-background.png",
-      "entry": "preview/library/entries/magicui--warp-background.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
       "id": "kokonut--ai-context-meter",
       "no": 606,
       "lib": "kokonut",
@@ -20837,33 +20010,6 @@
       "entry": "preview/library/entries/kokonut--activity-terrain.tsx",
       "source": "",
       "deps": 0
-    },
-    {
-      "id": "kokonut--morphic-navbar",
-      "no": 615,
-      "lib": "kokonut",
-      "name": "morphic-navbar",
-      "title": "形变导航栏",
-      "en": "morphic-navbar",
-      "description": "",
-      "descriptionEn": "",
-      "category": "nav",
-      "kind": "组件",
-      "tags": [
-        "导航菜单"
-      ],
-      "variants": [
-        {
-          "name": "morphic-navbar",
-          "entry": "vendor/kokonut/components/kokonutui/morphic-navbar.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/kokonut--morphic-navbar.png",
-      "entry": "preview/library/entries/kokonut--morphic-navbar.tsx",
-      "source": "",
-      "deps": 1
     },
     {
       "id": "kokonut--morph-popover",
@@ -22814,33 +21960,6 @@
       "deps": 2
     },
     {
-      "id": "motion-primitives--carousel",
-      "no": 688,
-      "lib": "motion-primitives",
-      "name": "carousel",
-      "title": "轮播",
-      "en": "carousel",
-      "description": "",
-      "descriptionEn": "",
-      "category": "display",
-      "kind": "基础控件",
-      "tags": [
-        "轮播"
-      ],
-      "variants": [
-        {
-          "name": "carousel",
-          "entry": "vendor/motion-primitives/components/ui/carousel.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/motion-primitives--carousel.png",
-      "entry": "preview/library/entries/motion-primitives--carousel.tsx",
-      "source": "",
-      "deps": 1
-    },
-    {
       "id": "motion-primitives--image-comparison",
       "no": 689,
       "lib": "motion-primitives",
@@ -23352,33 +22471,6 @@
       "entry": "preview/library/entries/motif--thinking-block.tsx",
       "source": "",
       "deps": 3
-    },
-    {
-      "id": "motif--flow-edge",
-      "no": 708,
-      "lib": "motif",
-      "name": "flow-edge",
-      "title": "贝塞尔连线，任务进行时有一段光脉冲从一端流到另一端",
-      "en": "Flow Edge",
-      "description": "贝塞尔连线，任务进行时有一段光脉冲从一端流到另一端",
-      "descriptionEn": "A bezier connector that carries a pulse of light from one end to the other while work is in flight — bright in the middle, faded at both ends — and rests as a plain line when it is not.",
-      "category": "media",
-      "kind": "基础控件",
-      "tags": [
-        "光效"
-      ],
-      "variants": [
-        {
-          "name": "flow-edge",
-          "entry": "vendor/motif/ui/motif/flow-edge.tsx",
-          "ts": true,
-          "css": null
-        }
-      ],
-      "thumbSource": "preview/library/shots/motif--flow-edge.png",
-      "entry": "preview/library/entries/motif--flow-edge.tsx",
-      "source": "",
-      "deps": 1
     },
     {
       "id": "motif--scroll-rail",

@@ -15,13 +15,13 @@ An interactive atlas of interface behavior, combining original crafted editions 
 
 | 内容 / Content | 数量 / Count |
 | --- | ---: |
-| 标本 / Specimens | 1,100 |
+| 标本 / Specimens | 1,069 |
 | 手作版本 / Crafted editions | 370 |
-| 来源改写 / Rewritten source specimens | 730 |
+| 来源改写 / Rewritten source specimens | 699 |
 | 来源库 / Source libraries | 7 |
 | 已发布手作族 / Shipped crafted families | 37 |
 
-设计矩阵是 65 族 × 5 行为 × 2 材质，共 650 个计划版本。当前发布 37 族，另外 28 族仍在规划矩阵中。`REWRITTEN` 是目录中的来源分类，不表示 730 件都已通过完整交互或无障碍验收。以 `src/data/specimens.json` 的 manifest 为唯一事实来源。
+设计矩阵是 65 族 × 5 行为 × 2 材质，共 650 个计划版本。当前发布 37 族，另外 28 族仍在规划矩阵中。`REWRITTEN` 是目录中的来源分类，不表示 699 件都已通过完整交互或无障碍验收。以 `src/data/specimens.json` 的 manifest 为唯一事实来源。
 
 The planned matrix contains 650 editions. The shipped catalog contains 370. Source classification does not imply complete behavioral verification.
 
@@ -81,7 +81,7 @@ React 19、TypeScript、Vite、CSS Modules 和 Three.js。站点、来源预览�
 
 ## 性能证据 / Performance evidence
 
-当前球体为 280 个实例，共享一张 916,640 字节的 WebP 纹理。渲染像素比限制为 1.75；离屏或文档隐藏时跳过渲染。图鉴从 48 张卡片开始，图片使用延迟加载；路线中的演示接近视口时才加载。
+当前球体为 280 个实例，共享一张 908,286 字节的 WebP 纹理。渲染像素比限制为 1.75；离屏或文档隐藏时跳过渲染。图鉴从 48 张卡片开始，图片使用延迟加载；路线中的演示接近视口时才加载。
 
 这些是实现与文件检查结果。仓库没有可用于声明全设备帧率、Lighthouse 分数、Core Web Vitals 或性能提升百分比的测量证据。
 

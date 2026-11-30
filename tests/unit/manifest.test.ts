@@ -1,14 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { specimens, specimenMeta, libraries } from '../../src/lib/specimens';
 describe('specimen manifest contract', () => {
-  it('contains 1100 unique records with the declared origin totals', () => {
-    expect(specimens).toHaveLength(1100);
-    expect(new Set(specimens.map(r => r.id)).size).toBe(1100);
-    for (const [origin, count] of [['crafted', 370], ['source', 730]] as const) {
+  it('contains 1069 unique records with the declared origin totals', () => {
+    expect(specimens).toHaveLength(1069);
+    expect(new Set(specimens.map(r => r.id)).size).toBe(1069);
+    for (const [origin, count] of [['crafted', 370], ['source', 699]] as const) {
       expect(specimens.filter(r => r.origin === origin)).toHaveLength(count);
       expect(specimenMeta[origin]).toBe(count);
     }
-    expect(specimenMeta.total).toBe(1100);
+    expect(specimenMeta.total).toBe(1069);
   });
   it('provides thumbnail, preview, license and searchable text for every record', () => {
     for (const record of specimens) for (const field of ['thumb', 'preview', 'license', 'search'] as const) {
